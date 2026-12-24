@@ -4,7 +4,7 @@
   <meta charset="UTF-8" /><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src-attr 'none'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://cdn.jsdelivr.net; style-src 'unsafe-inline'; img-src data: blob:; font-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="description" content="畫草圖、預覽鉤織模型與逐圈跟鉤；資料保存在目前瀏覽器，織圖草案需自行確認。"><meta name="theme-color" content="#FFF8EA"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Crect%20width%3D%22128%22%20height%3D%22128%22%20rx%3D%2228%22%20fill%3D%22%23fff5dc%22%2F%3E%3Ccircle%20cx%3D%2264%22%20cy%3D%2264%22%20r%3D%2240%22%20fill%3D%22%23b48be3%22%20stroke%3D%22%235b3b28%22%20stroke-width%3D%226%22%2F%3E%3Cpath%20d%3D%22M32%2045%20Q80%2040%2090%2085%20M30%2065%20Q75%2053%2085%2098%20M45%2028%20Q45%2090%2075%20102%22%20fill%3D%22none%22%20stroke%3D%22%23fff5dc%22%20stroke-width%3D%226%22%2F%3E%3C%2Fsvg%3E"><link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Crect%20width%3D%22128%22%20height%3D%22128%22%20rx%3D%2228%22%20fill%3D%22%23fff5dc%22%2F%3E%3Ccircle%20cx%3D%2264%22%20cy%3D%2264%22%20r%3D%2240%22%20fill%3D%22%23b48be3%22%20stroke%3D%22%235b3b28%22%20stroke-width%3D%226%22%2F%3E%3Cpath%20d%3D%22M32%2045%20Q80%2040%2090%2085%20M30%2065%20Q75%2053%2085%2098%20M45%2028%20Q45%2090%2075%20102%22%20fill%3D%22none%22%20stroke%3D%22%23fff5dc%22%20stroke-width%3D%226%22%2F%3E%3C%2Fsvg%3E">
-  <title>Crochet3D Studio v7 — 草圖自動算針與 3D 鉤織模擬器</title>
+  <title>Crochet3D Studio v8 — 草圖自動算針與 3D 鉤織模擬器</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script>
     tailwind.config = {
@@ -645,7 +645,18 @@
 
     .works-label{display:flex;align-items:center;gap:4px;min-width:0;font-size:13px}#saved-works{min-width:0;max-width:150px;height:40px;border:2px solid var(--ink);border-radius:12px;background:var(--cream);font:inherit}#follow-progress{display:block;margin-top:8px;line-height:1.5}#follow-scroll>label:first-child{display:flex;align-items:center;gap:8px}#follow-assembly li{margin:12px 0}body.following #toast{top:50px;bottom:auto;pointer-events:none} @media(max-width:420px){#mode-switch{gap:5px}#saved-works{max-width:135px}}
   </style>
-</head>
+<style>﻿:root{--ink:#151B24;--paper:#fff;--blue:#144D88;--line:#A8B8CA;--muted:#4D5968}html,body{margin:0;width:100%;height:100%;background:#fff!important;color:#151B24;font:18px/1.5 'Microsoft JhengHei',sans-serif!important;overflow:auto!important}body{display:block!important}body>header,body>#mode-switch,body>#follow-panel,body>#workspace{display:none!important}body.v8-advanced>#workspace{display:flex!important;height:calc(100dvh - 76px);margin:0 auto;max-width:1440px}#stage-deco,#quest-hud,#round-status,#preset-dock,.logo-badge{display:none!important}#viewport-pane{background:#fff!important}#v8-app{max-width:960px;margin:auto;padding:0 24px 24px;min-height:100dvh;display:flex;flex-direction:column;font-size:18px}#v8-app *{box-sizing:border-box}#v8-app button,#v8-app a,#v8-app select{font:inherit;min-height:48px;border-radius:3px;box-shadow:none}#v8-app button{cursor:pointer}#v8-app button:focus-visible,#v8-app a:focus-visible,#v8-app select:focus-visible{outline:3px solid #144D88;outline-offset:2px}#v8-app button:active{background:#E5EEF8}#v8-app button.primary:active{background:#103D6B}#v8-app .top{height:64px;display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid #151B24;gap:8px;flex-shrink:0}#v8-app .top button{background:none;border:0;color:#144D88;padding:0 4px}#v8-app h1{font-size:34px;line-height:1.3;font-weight:800;letter-spacing:-1px;margin:20px 0 10px}#v8-app h2{font-size:24px;margin:14px 0 8px}#v8-app p{margin:0 0 8px}#v8-app .muted,#v8-app .label{font-size:16px;color:#4D5968}#v8-app .rail{display:flex;gap:14px;border-left:4px solid #144D88;padding-left:14px;align-items:center;margin:20px 0 0;color:#144D88;font-size:16px}#v8-app .rail strong{font-size:32px}#v8-app .primary{width:100%;min-height:64px;border:0;background:#144D88;color:#fff;font-weight:700;font-size:22px;padding:12px 16px}#v8-app .secondary{width:100%;min-height:56px;border:1px solid #144D88;background:#fff;color:#144D88;text-align:left;padding:10px 16px;margin-top:12px}#v8-app .link{display:inline-flex;align-items:center;justify-content:center;border:0;background:none;color:#144D88;text-decoration:underline;padding:4px 0}#v8-app .bottom{margin-top:auto;padding-top:20px;flex-shrink:0}#v8-app .hero{display:grid;grid-template-columns:100px minmax(0,1fr);align-items:center;min-height:240px;border-bottom:1px solid #A8B8CA;margin:10px 0 18px}#v8-app .hero img{width:100%;height:270px;object-fit:contain}#v8-app .big{font-size:80px;line-height:1.1;font-weight:700;color:#144D88;font-variant-numeric:tabular-nums;letter-spacing:-4px}#v8-app .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0 18px}#v8-app .tile{height:130px;min-width:0;border:1px solid #144D88;background:#fff;color:#151B24;padding:3px;font-size:16px;position:relative}#v8-app .tile img{width:100%;height:88px;display:block;object-fit:contain}#v8-app .selected{border:3px solid #144D88!important;background:#E5EEF8!important;font-weight:700}#v8-app .tile .tick{position:absolute;top:2px;right:5px;color:#144D88}#v8-app .sizes{display:flex;gap:8px;margin:10px 0 12px}#v8-app .sizes button{flex:1;min-width:0;min-height:64px;border:1px solid #144D88;background:#fff;font-size:16px;padding:4px}#v8-app .note{border-left:3px solid #144D88;padding-left:12px;font-size:16px;color:#4D5968}#v8-app .material{display:grid;grid-template-columns:32px 1fr;gap:10px;padding:12px 0;border-bottom:1px solid #A8B8CA;min-height:75px}#v8-app .material>span{color:#144D88;font-size:22px}#v8-app .material p{font-size:16px;color:#4D5968;margin:0}#v8-app .time{padding:14px 16px;background:#E5EEF8;margin-top:20px}#v8-app .time strong{font-size:30px;color:#144D88}#v8-app .followhead{display:flex;gap:10px;align-items:baseline;margin-top:10px}#v8-app .model{display:grid;grid-template-columns:100px minmax(0,1fr);height:200px;align-items:center;border-block:1px solid #A8B8CA;margin:8px 0 12px}#v8-app .model img{width:100%;height:195px;object-fit:contain}#v8-app .action{width:100%;min-height:56px;text-align:left;padding:8px 12px;background:#E5EEF8;border:0;color:#144D88;font-size:24px;font-weight:bold}#v8-app .instruction{font-size:24px;font-weight:700;line-height:1.5;margin-top:10px;overflow-wrap:anywhere}#v8-app .counter{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px}#v8-app .counter button{width:64px;border:1px solid #144D88;color:#144D88;background:#fff;font-size:24px}#v8-app .tools{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}#v8-app .tools label{min-height:48px;display:flex;align-items:center;gap:8px;font-size:16px}#v8-app input[type=checkbox]{width:24px;height:24px}#v8-app .steps{list-style:none;margin:18px 0;padding:0}#v8-app .steps li{display:grid;grid-template-columns:38px 1fr;gap:10px;border-top:1px solid #A8B8CA;padding:14px 0}#v8-app .steps b{color:#144D88;font-size:24px}#v8-app .video{background:#E5EEF8;border-left:4px solid #144D88;padding:12px 14px;margin:12px 0}#v8-app a{color:#144D88;overflow-wrap:anywhere}#v8-app .lesson-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:16px}#v8-app .lesson-tabs button{border:1px solid #144D88;background:#fff;color:#144D88;font-size:16px}#v8-app details{margin:12px 0}#v8-app summary{min-height:48px;cursor:pointer;color:#144D88;display:flex;align-items:center}#v8-app select{width:100%;max-width:100%;border:1px solid #144D88;background:#fff;padding:8px;font-size:16px}body.v8-advanced #v8-app{min-height:0;height:76px;padding-bottom:0}body.v8-advanced #v8-app .top{height:64px}#v8-app .wide-only{display:none}
+.g-btn,.round-row,.part-tab,#settings-drawer button,#sketch-modal button{border-radius:3px!important;box-shadow:none!important}#settings-drawer,#sketch-modal{font-family:'Microsoft JhengHei',sans-serif!important}#settings-drawer .drawer-panel,#sketch-modal .sketch-shell{background:#fff!important;border-radius:3px!important;color:#151B24!important}#settings-drawer button,#sketch-modal button{min-height:48px;font-size:16px!important}#sketch-modal .g-btn,#settings-drawer .g-btn{background:#fff!important;color:#144D88!important;border:1px solid #144D88!important}#sketch-modal #btn-generate-from-sketch{min-height:56px;background:#144D88!important;color:#fff!important}#pattern-pane,#part-tabs,#pattern-list,#tools-bar{background:#fff!important}#pattern-pane button{min-height:48px;font-size:16px!important}#pattern-pane{font-size:16px}#playback-bar{background:#fff!important;box-shadow:none!important;border:1px solid #A8B8CA!important}#camera-dock button{background:#fff!important;box-shadow:none!important;border:1px solid #144D88!important}#storage-warning{position:relative!important;inset:auto!important;font-size:16px!important;margin:12px!important;border-radius:3px!important}#toast{border-radius:3px!important;background:#144D88!important;color:#fff!important}
+@media(min-width:760px){#v8-app{max-width:820px}.v8-content{max-width:650px;width:100%;margin-inline:auto}#v8-app .bottom{width:100%;max-width:650px;margin-inline:auto}#v8-app .hero{grid-template-columns:180px 1fr;min-height:290px}#v8-app .hero img{height:320px}#v8-app .grid{grid-template-columns:repeat(6,minmax(0,1fr))}#v8-app .model{height:230px;grid-template-columns:180px 1fr}#v8-app .model img{height:225px}}
+@media(max-height:500px) and (min-width:600px){#v8-app{min-height:100dvh}.v8-content{max-width:750px}#v8-app .hero{min-height:180px;grid-template-columns:150px 1fr}#v8-app .hero img{height:180px}#v8-app .bottom{padding-top:12px}#v8-app .model{height:180px}#v8-app .model img{height:175px}}
+#progress-card,#quest-card,#preset-col{display:none!important}.g-btn,.tool-btn,.paw-btn,.cta-tile,.g-select,.g-textarea,.g-pop{background:#fff!important;color:#144D88!important;border:1px solid #144D88!important;border-radius:3px!important;box-shadow:none!important;text-shadow:none!important}.g-btn .tx,.g-outline{text-shadow:none!important;-webkit-text-stroke:0!important;color:inherit!important}.g-btn:hover,.tool-btn:hover{background:#E5EEF8!important}#tool-col{top:12px!important;right:12px!important}#tool-col button{min-width:48px;min-height:48px}#stage-bottom{background:#fff!important;padding:8px!important;bottom:8px!important;border-top:1px solid #A8B8CA}#stage-bottom .cta-tile{min-height:56px}#edit-target{background:#E5EEF8!important;color:#151B24!important;font-size:16px!important}#pattern-pane .pattern-toolbar,#pattern-pane .toolbar-row,#pattern-pane .round-row{background:#fff!important}#pattern-pane .round-row.is-active{background:#E5EEF8!important}#settings-drawer p,#settings-drawer label,#settings-drawer span,#settings-drawer select,#settings-drawer input,#sketch-modal p,#sketch-modal label,#sketch-modal select,#sketch-modal input,#sketch-modal .text-xs,#sketch-modal .text-sm{font-size:16px!important}#settings-drawer h2,#sketch-modal h2{font-size:24px!important}#settings-drawer .drawer-panel{max-height:100dvh;overflow:auto}#settings-drawer .text-stage-muted,#sketch-modal .text-stage-muted{color:#4D5968!important}#sketch-modal .sketch-shell{border:1px solid #A8B8CA!important}#sketch-modal button .tx{color:inherit!important}#sketch-modal .sketch-toolbar button{min-width:48px}#pattern-pane textarea{font-size:16px!important}#v8-app .video p{font-size:16px}#v8-app .steps{margin-top:12px}#v8-app .steps li{padding:11px 0}#v8-app .video .link{min-height:48px}#v8-app .rail span{white-space:nowrap}#settings-drawer .drawer-title{font-size:24px!important}#sketch-modal.touch-mode #sketch-options{bottom:170px;max-height:calc(100dvh - 240px);overflow:auto}
+#sketch-modal .sketch-tool,#sketch-modal .sketch-tool.active,#sketch-modal .sketch-tool.is-active,#sketch-modal .g-btn.is-active{background:#fff!important;color:#144D88!important;border:1px solid #144D88!important;border-radius:3px!important}#sketch-modal .sketch-tool.active,#sketch-modal .sketch-tool.is-active{background:#E5EEF8!important;border:3px solid #144D88!important}#sketch-canvas-box{border:1px solid #A8B8CA!important;border-radius:3px!important;background:#fff!important}#sketch-modal .sketch-shell>div,#sketch-modal .sketch-shell>header,#sketch-modal .sketch-shell>footer{background-color:#fff!important}#pattern-pane>div,#pattern-pane>footer,#part-tabs,#pattern-list-wrap,#divider-bar{background:#fff!important;border-color:#A8B8CA!important}#divider-bar{height:48px!important;flex-basis:48px!important}#pattern-pane .part-tab{border:1px solid #144D88!important;border-radius:3px!important;min-height:48px;color:#144D88!important}#pattern-pane .round-row{border-color:#A8B8CA!important;color:#151B24!important}#pattern-pane .round-row .round-tag{border:0!important;border-radius:0!important;background:#E5EEF8!important}#stage-bottom>div{background:#fff!important;border:0!important;box-shadow:none!important}#stage-bottom #btn-open-sketch{display:none!important}#stage-bottom{right:8px!important;left:8px!important}#tool-col{display:grid!important;grid-template-columns:repeat(3,48px)!important;top:8px!important;right:8px!important;gap:4px!important}#tool-col .tool-btn{width:48px!important;height:48px!important}#v8-app .top{font-size:16px}#v8-app .top button{min-width:48px}#sketch-modal .sketch-shell #draft-status{font-size:16px!important;color:#4D5968!important}#sketch-modal .sketch-tool{min-width:48px!important}#v8-app .model{height:180px}#v8-app .model img{height:175px}
+#v8-app .hero img{height:230px}#v8-app .hero{min-height:230px}#sketch-modal button[data-stool]{background:#fff!important;color:#144D88!important;border:1px solid #144D88!important}#sketch-modal button[data-stool].active,#sketch-modal button[data-stool].is-active{background:#E5EEF8!important;border:3px solid #144D88!important}#pattern-pane .round-row span,#pattern-pane .round-row b,#pattern-pane .part-tab span,#pattern-pane .part-tab b{font-size:16px!important}
+html{height:auto!important;min-height:100%;overflow:auto!important}body{height:auto!important;min-height:100dvh;overflow:visible!important}
+html,body{width:auto!important;min-width:0!important}
+</style><style id="t12-copy-style">
+#v8-app .instruction{font-size:22px;overflow-wrap:break-word}#v8-app .standard{font-size:16px;overflow-wrap:anywhere}#v8-app .stitch-actions{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}#v8-app .stitch-actions .action{width:auto;flex:1 1 140px;font-size:18px;min-height:48px;padding:8px}#v8-app .model{grid-template-columns:128px minmax(0,1fr)}#v8-app .model p{white-space:nowrap;font-size:16px;letter-spacing:0}#v8-app .time strong{font-size:24px;display:block;line-height:1.5;white-space:pre-line}
+</style><style id="t13-ui-style">#v8-app textarea,#v8-app input:not([type=checkbox]){display:block;width:100%;max-width:100%;font:16px/1.5 'Microsoft JhengHei',sans-serif;padding:10px;border:1px solid #A8B8CA;border-radius:3px;background:white;color:#151B24}#v8-app textarea{resize:vertical}#v8-app pre{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.5 sans-serif}#v8-app .import-row{border-top:1px solid #A8B8CA;padding:12px 0;overflow-wrap:anywhere}#v8-app .import-error{color:#9A241B;background:#FFF3ED;padding:10px;border-left:4px solid #9A241B;font-size:16px;overflow-wrap:anywhere}#v8-app .import-part{margin-top:20px}#v8-app .import-accept{display:flex;gap:10px;align-items:center;padding:12px 0;font-size:16px}#v8-app button:disabled{opacity:.5;cursor:not-allowed}#v8-app .grid{grid-template-columns:repeat(3,minmax(0,1fr))}#v8-app .source-credit{font-size:16px;overflow-wrap:anywhere}</style></head>
 <body class="flex flex-col h-screen w-screen overflow-hidden antialiased">
 
   <!-- ===================================================================== -->
@@ -1041,6 +1052,7 @@
       'SL':     { consume: 1, produce: 1, h: 0.50, yarn: 0.6, kind: 'sc' }
     };
 
+    Object.assign(STITCH_DEFS,{TRINC:{consume:1,produce:3,h:1,yarn:3,kind:'inc'},TRDEC:{consume:3,produce:1,h:1,yarn:1.6,kind:'dec'}});
     const HOOK_SPECS = {
       '2.5': { cm: 0.39, yarnM: 0.026, gPerM: 0.30 },
       '3.0': { cm: 0.45, yarnM: 0.032, gPerM: 0.38 },
@@ -1051,52 +1063,52 @@
     // Multi-part presets (Pear generated from a new sketch by the built-in solver; untested draft.)
     const PRESETS = {
   "pear": {
-    "name": "工具生成梨子 Pear（草案）",
+    "name": "圓腹西洋梨 Pear（工具設計草案）",
     "parts": [
       {
         "id": "pear",
         "name": "Pear",
-        "color": "#9BD61E",
+        "color": "#B4CF45",
         "shapeType": "round",
         "rounds": [
           "sc 6",
-          "inc 6",
-          "sc, inc, sc, inc, sc, inc, sc, inc, sc, inc, sc, inc",
-          "sc, inc, sc 2, inc, sc 2, inc, sc 2, inc, sc 2, inc, sc 2, inc, sc",
-          "sc 3, inc, sc 3, inc, sc 3, inc, sc 3, inc, sc 3, inc, sc 3, inc",
-          "sc 3, inc, sc 5, inc, sc 5, inc, sc 5, inc, sc 5, inc, sc 2",
-          "sc 17, inc, sc 16, inc",
-          "sc 37",
-          "sc 37",
-          "sc 37",
-          "sc 17, invdec, sc 16, invdec",
-          "sc 4, invdec, sc 7, invdec, sc 7, invdec, sc 6, invdec, sc 3",
-          "sc 5, invdec, sc 4, invdec, sc 4, invdec, sc 4, invdec, sc 4, invdec",
-          "sc 3, invdec, sc 4, invdec, sc 5, invdec, sc 4, invdec, sc 2",
-          "sc 4, invdec, sc 3, invdec, sc 4, invdec, sc 3, invdec",
+          "sc, inc 2, sc, inc 2",
+          "sc, inc, sc, inc, sc, inc, sc, inc, sc, inc",
+          "sc, inc, sc 2, inc, sc 2, inc, sc 2, inc, sc 2, inc, sc",
+          "sc 3, inc, sc 3, inc, sc 3, inc, sc 3, inc, sc 3, inc",
+          "sc 4, inc, sc 5, inc, sc 5, inc, sc 5, inc, sc 2",
+          "sc 9, inc, sc 9, inc, sc 8, inc",
+          "sc 9, inc, sc 15, inc, sc 6",
+          "sc 33, inc",
+          "sc 35",
+          "sc 33, invdec",
+          "sc 9, invdec, sc 15, invdec, sc 6",
+          "sc 9, invdec, sc 9, invdec, sc 8, invdec",
+          "sc 5, invdec, sc 8, invdec, sc 7, invdec, sc 3",
+          "sc 7, invdec, sc 7, invdec, sc 6, invdec",
+          "sc 4, invdec, sc 6, invdec, sc 5, invdec, sc 2",
+          "sc 8, invdec, sc 8, invdec",
           "sc 4, invdec, sc 7, invdec, sc 3",
-          "sc 6, invdec, sc 6, invdec",
-          "sc 8, invdec, sc 4",
-          "sc 11, invdec",
-          "sc 7, invdec, sc 3",
-          "sc 9, invdec",
+          "sc 14, invdec",
+          "sc 9, invdec, sc 4",
+          "sc 12, invdec",
+          "sc 7, invdec, sc 4",
+          "sc 4, invdec, sc 4, invdec",
           "sc 2, invdec, sc 3, invdec, sc",
-          "sc, invdec, sc, invdec 2",
-          "sc 3, inc, sc"
+          "sc 2, invdec, sc 2, invdec"
         ]
       },
       {
         "id": "stem",
         "name": "Stem",
-        "color": "#7A4322",
+        "color": "#795039",
         "shapeType": "round",
         "attach": {
           "targetId": "pear",
-          "round": 24,
+          "round": 25,
           "stitch": 0,
-          "mode": "top-center",
-          "tiltDeg": 0,
-          "note": "工具生成梨子草案：縫至梨子主體 R24；位置依 attach，縫法待確認。"
+          "tiltDeg": -8,
+          "mode": "top-center"
         },
         "rounds": [
           "sc 6",
@@ -1108,234 +1120,355 @@
       {
         "id": "leaf",
         "name": "Leaf",
-        "color": "#58A126",
+        "color": "#589344",
         "shapeType": "leaf",
         "attach": {
           "targetId": "pear",
           "round": 24,
-          "stitch": 4,
-          "mode": "side-lean",
-          "tiltDeg": 48,
-          "note": "工具生成梨子草案：縫至梨子主體 R24；位置依 attach，縫法待確認。"
+          "stitch": 5,
+          "tiltDeg": 65,
+          "mode": "side-lean"
         },
         "rounds": [
-          "sc 5",
-          "sc, inc, sc, inc 2",
-          "sc 7, inc",
-          "sc 5, invdec, sc 2",
-          "sc, invdec, sc, invdec 2"
+          "sc 4",
+          "sc, inc, sc, inc",
+          "sc 2, inc, sc 2, inc",
+          "sc 2, inc, sc 3, inc, sc",
+          "sc 10",
+          "sc 2, invdec, sc 3, invdec, sc",
+          "sc 2, invdec, sc 2, invdec",
+          "sc, invdec, sc, invdec"
         ]
       }
     ]
   },
   "bee": {
-    "name": "條紋小蜜蜂 Bee",
+    "name": "圓胖條紋蜜蜂 Bee（工具設計草案）",
     "parts": [
       {
         "id": "body",
         "name": "Bee Body",
-        "color": "#EAB64D",
+        "color": "#F4C54B",
         "shapeType": "round",
         "rounds": [
-          "sc 6 @#EAB64D",
-          "inc 6",
-          "(sc 1, inc)*6",
-          "(sc 2, inc)*6",
-          "sc 24",
-          "sc 24 @#2D2B2A",
-          "sc 24",
-          "sc 24 @#EAB64D",
-          "sc 24",
-          "sc 24 @#2D2B2A",
-          "sc 24",
-          "(sc 2, invdec)*6 @#EAB64D",
-          "(sc 1, invdec)*6",
-          "invdec 6"
+          "sc 6 @#F4C54B",
+          "sc, inc 2, sc, inc 2 @#F4C54B",
+          "sc, inc, sc, inc, sc, inc, sc, inc, sc, inc @#F4C54B",
+          "sc, inc, sc 2, inc, sc 2, inc, sc 2, inc, sc 2, inc, sc @#F4C54B",
+          "sc 4, inc, sc 4, inc, sc 4, inc, sc 4, inc @#F4C54B",
+          "sc 4, inc, sc 7, inc, sc 7, inc, sc 3 @#35302E",
+          "sc 13, inc, sc 12, inc @#35302E",
+          "sc 19, inc, sc 9 @#F4C54B",
+          "sc 30 @#F4C54B",
+          "sc 19, invdec, sc 9 @#F4C54B",
+          "sc 13, invdec, sc 12, invdec @#35302E",
+          "sc 4, invdec, sc 7, invdec, sc 7, invdec, sc 3 @#35302E",
+          "sc 4, invdec, sc 4, invdec, sc 4, invdec, sc 4, invdec @#F4C54B",
+          "sc, invdec, sc 2, invdec, sc 2, invdec, sc 2, invdec, sc 2, invdec, sc @#F4C54B",
+          "sc, invdec, sc, invdec, sc, invdec, sc, invdec, sc, invdec @#F4C54B",
+          "sc, invdec 2, sc, invdec 2 @#F4C54B"
         ]
       },
       {
         "id": "wingL",
         "name": "Wing L",
-        "color": "#F2E9D8",
+        "color": "#F5F0DF",
         "shapeType": "leaf",
         "attach": {
           "targetId": "body",
-          "round": 8,
-          "stitch": 6,
-          "mode": "side-lean",
-          "tiltDeg": 65,
-          "note": "sew to Bee Body R8, stitch 6, left side"
+          "round": 9,
+          "stitch": 25,
+          "tiltDeg": 55,
+          "mode": "side-lean"
         },
         "rounds": [
-          "sc 6",
-          "sc, inc, sc 2, inc, sc",
-          "sc 8",
-          "sc, invdec, sc, invdec 2"
+          "sc 4",
+          "sc, inc, sc, inc",
+          "sc, inc, sc, inc, sc, inc",
+          "sc, inc, sc 2, inc, sc 2, inc, sc",
+          "sc 5, inc, sc 5, inc",
+          "sc 14",
+          "sc 5, invdec, sc 5, invdec",
+          "sc, invdec, sc 2, invdec, sc 2, invdec, sc",
+          "sc, invdec, sc, invdec, sc, invdec",
+          "sc, invdec, sc, invdec"
         ]
       },
       {
         "id": "wingR",
         "name": "Wing R",
-        "color": "#F2E9D8",
+        "color": "#F5F0DF",
         "shapeType": "leaf",
         "attach": {
           "targetId": "body",
-          "round": 8,
-          "stitch": 18,
-          "mode": "side-lean",
-          "tiltDeg": 65,
-          "note": "sew to Bee Body R8, stitch 18, right side"
+          "round": 9,
+          "stitch": 10,
+          "tiltDeg": 55,
+          "mode": "side-lean"
         },
         "rounds": [
-          "sc 6",
-          "sc, inc, sc 2, inc, sc",
-          "sc 8",
-          "sc, invdec, sc, invdec 2"
+          "sc 4",
+          "sc, inc, sc, inc",
+          "sc, inc, sc, inc, sc, inc",
+          "sc, inc, sc 2, inc, sc 2, inc, sc",
+          "sc 5, inc, sc 5, inc",
+          "sc 14",
+          "sc 5, invdec, sc 5, invdec",
+          "sc, invdec, sc 2, invdec, sc 2, invdec, sc",
+          "sc, invdec, sc, invdec, sc, invdec",
+          "sc, invdec, sc, invdec"
         ]
       }
     ]
   },
   "mushroom": {
-    "name": "紅白小蘑菇 Mushroom",
+    "name": "圓頂紅菇 Mushroom（工具設計草案）",
     "parts": [
       {
         "id": "stalk",
         "name": "Stalk",
-        "color": "#F2E9D8",
+        "color": "#F1E6CD",
         "shapeType": "round",
         "rounds": [
           "sc 6",
-          "inc 6",
-          "(sc 1, inc)*6",
-          "sc 18",
-          "sc 7, invdec, sc 7, invdec",
-          "sc 4, invdec, sc 6, invdec, sc 2",
-          "sc 14",
-          "sc 14"
+          "sc, inc 2, sc, inc 2",
+          "sc 2, inc, sc, inc, sc 2, inc, sc, inc",
+          "sc 4, inc, sc 6, inc, sc 2",
+          "sc 16",
+          "sc 9, invdec, sc 5",
+          "sc 13, invdec",
+          "sc 8, invdec, sc 4",
+          "sc 11, invdec",
+          "sc 12"
         ]
       },
       {
         "id": "cap",
         "name": "Cap",
-        "color": "#CE4233",
+        "color": "#C94D45",
         "shapeType": "round",
         "attach": {
           "targetId": "stalk",
-          "round": 7,
+          "round": 9,
           "stitch": 0,
-          "mode": "cap-top",
           "tiltDeg": 0,
-          "note": "sew Cap centre onto Stalk R7-R8"
+          "mode": "cap-top"
         },
         "rounds": [
           "sc 6",
           "inc 6",
-          "(sc 1, inc)*6",
-          "(sc 2, inc)*6",
-          "(sc 3, inc)*6",
-          "sc 30",
-          "sc 30",
-          "(sc 3, invdec)*6",
-          "(sc 2, invdec)*6"
+          "sc, inc, sc, inc, sc, inc, sc, inc, sc, inc, sc, inc",
+          "sc, inc, sc 2, inc, sc 2, inc, sc 2, inc, sc 2, inc, sc 2, inc, sc",
+          "sc 3, inc, sc 3, inc, sc 3, inc, sc 3, inc, sc 3, inc, sc 3, inc",
+          "sc 2, inc, sc 4, inc, sc 4, inc, sc 4, inc, sc 4, inc, sc 4, inc, sc 2",
+          "sc 17, inc, sc 17, inc",
+          "sc 38",
+          "sc 36, invdec",
+          "sc 10, invdec, sc 16, invdec, sc 7",
+          "sc 7, invdec, sc 7, invdec, sc 7, invdec, sc 6, invdec",
+          "sc 3, invdec, sc 4, invdec, sc 4, invdec, sc 4, invdec, sc 4, invdec, sc 2",
+          "sc 3, invdec, sc 2, invdec, sc 2, invdec, sc 3, invdec, sc 2, invdec, sc 2, invdec",
+          "sc, invdec, sc, invdec, sc, invdec, sc, invdec, sc, invdec, sc, invdec 2",
+          "sc, invdec 6",
+          "sc, invdec 3"
         ]
       }
     ]
   },
   "bunny": {
-    "name": "垂耳小兔頭 Bunny",
+    "name": "方塊兔 · CraftyBunnyBun",
     "parts": [
       {
-        "id": "head",
-        "name": "Head",
-        "color": "#F2E9D8",
+        "id": "cubeBunny-body",
+        "name": "方塊兔身體",
+        "userNamed": true,
+        "color": "#BFA5DD",
+        "shapeType": "cube-bunny",
+        "patternSource": "craftybunnybun-cube-v1",
+        "cubeRole": "body",
+        "rounds": [
+          "sc 4",
+          "trinc 4",
+          "sc, trinc, (sc 2, trinc)*3, sc",
+          "sc 2, trinc, (sc 4, trinc)*3, sc 2",
+          "sc 3, trinc, (sc 6, trinc)*3, sc 3",
+          "sc 4, trinc, (sc 8, trinc)*3, sc 4",
+          "sc 5, dec, (sc 9, dec)*3, sc 4",
+          "sc 40",
+          "sc 40",
+          "sc 40",
+          "sc 40",
+          "sc 40",
+          "sc 40",
+          "sc 4, trdec, (sc 7, trdec)*3, sc 3",
+          "sc 3, trdec, (sc 5, trdec)*3, sc 2",
+          "sc 2, trdec, (sc 3, trdec)*3, sc",
+          "(sc, trdec)*4"
+        ]
+      },
+      {
+        "id": "cubeBunny-leg0",
+        "name": "腳 1",
+        "userNamed": true,
+        "color": "#BFA5DD",
         "shapeType": "round",
+        "patternSource": "craftybunnybun-cube-v1",
+        "cubeRole": "leg0",
+        "rounds": [
+          "sc 5",
+          "inc 5",
+          "sc 10",
+          "sc 10",
+          "sc 10",
+          "sc 10",
+          "sc 10"
+        ]
+      },
+      {
+        "id": "cubeBunny-leg1",
+        "name": "腳 2",
+        "userNamed": true,
+        "color": "#BFA5DD",
+        "shapeType": "round",
+        "patternSource": "craftybunnybun-cube-v1",
+        "cubeRole": "leg1",
+        "rounds": [
+          "sc 5",
+          "inc 5",
+          "sc 10",
+          "sc 10",
+          "sc 10",
+          "sc 10",
+          "sc 10"
+        ]
+      },
+      {
+        "id": "cubeBunny-leg2",
+        "name": "腳 3",
+        "userNamed": true,
+        "color": "#BFA5DD",
+        "shapeType": "round",
+        "patternSource": "craftybunnybun-cube-v1",
+        "cubeRole": "leg2",
+        "rounds": [
+          "sc 5",
+          "inc 5",
+          "sc 10",
+          "sc 10",
+          "sc 10",
+          "sc 10",
+          "sc 10"
+        ]
+      },
+      {
+        "id": "cubeBunny-leg3",
+        "name": "腳 4",
+        "userNamed": true,
+        "color": "#BFA5DD",
+        "shapeType": "round",
+        "patternSource": "craftybunnybun-cube-v1",
+        "cubeRole": "leg3",
+        "rounds": [
+          "sc 5",
+          "inc 5",
+          "sc 10",
+          "sc 10",
+          "sc 10",
+          "sc 10",
+          "sc 10"
+        ]
+      },
+      {
+        "id": "cubeBunny-earL",
+        "name": "左耳",
+        "userNamed": true,
+        "color": "#BFA5DD",
+        "shapeType": "leaf",
+        "patternSource": "craftybunnybun-cube-v1",
+        "cubeRole": "earL",
         "rounds": [
           "sc 6",
           "inc 6",
-          "(sc 1, inc)*6",
-          "(sc 2, inc)*6",
-          "(sc 3, inc)*6",
-          "sc 30",
-          "sc 30",
-          "sc 30",
-          "sc 30",
-          "(sc 3, invdec)*6",
-          "(sc 2, invdec)*6",
-          "(sc 1, invdec)*6",
-          "invdec 6"
+          "(inc, sc)*6",
+          "sc 18",
+          "sc 18",
+          "sc 18",
+          "sc 18",
+          "sc 18",
+          "sc 18",
+          "(dec, sc 4)*3",
+          "(dec, sc 3)*3"
         ]
       },
       {
-        "id": "earL",
-        "name": "Ear L",
-        "color": "#E297A2",
-        "shapeType": "round",
-        "attach": {
-          "targetId": "head",
-          "round": 11,
-          "stitch": 3,
-          "mode": "side-lean",
-          "tiltDeg": 22,
-          "note": "sew to Head R11, stitch 3, tilting left"
-        },
+        "id": "cubeBunny-earR",
+        "name": "右耳",
+        "userNamed": true,
+        "color": "#BFA5DD",
+        "shapeType": "leaf",
+        "patternSource": "craftybunnybun-cube-v1",
+        "cubeRole": "earR",
         "rounds": [
           "sc 6",
-          "sc, inc, sc 2, inc, sc",
-          "sc 8",
-          "sc 8",
-          "sc 8",
-          "sc, invdec, sc 2, invdec, sc",
-          "sc 6"
+          "inc 6",
+          "(inc, sc)*6",
+          "sc 18",
+          "sc 18",
+          "sc 18",
+          "sc 18",
+          "sc 18",
+          "sc 18",
+          "(dec, sc 4)*3",
+          "(dec, sc 3)*3"
         ]
       },
       {
-        "id": "earR",
-        "name": "Ear R",
-        "color": "#E297A2",
+        "id": "cubeBunny-tail",
+        "name": "尾巴",
+        "userNamed": true,
+        "color": "#BFA5DD",
         "shapeType": "round",
-        "attach": {
-          "targetId": "head",
-          "round": 11,
-          "stitch": 9,
-          "mode": "side-lean",
-          "tiltDeg": 22,
-          "note": "sew to Head R11, stitch 9, tilting right"
-        },
+        "patternSource": "craftybunnybun-cube-v1",
+        "cubeRole": "tail",
         "rounds": [
           "sc 6",
-          "sc, inc, sc 2, inc, sc",
-          "sc 8",
-          "sc 8",
-          "sc 8",
-          "sc, invdec, sc 2, invdec, sc",
-          "sc 6"
+          "inc 6",
+          "sc 12",
+          "dec 6"
         ]
       }
     ]
   },
   "vase": {
-    "name": "曲線花瓶 Vase",
+    "name": "窄頸圓腹花瓶 Vase（工具設計草案）",
     "parts": [
       {
         "id": "vase",
         "name": "Vase",
-        "color": "#548CC7",
+        "color": "#72A6AA",
         "shapeType": "round",
         "rounds": [
           "sc 6",
-          "inc 6",
-          "(sc 1, inc)*6",
-          "(sc 2, inc)*6",
-          "(sc 3, inc)*6",
+          "sc, inc 2, sc, inc 2",
+          "sc, inc, sc, inc, sc, inc, sc, inc, sc, inc",
+          "sc, inc, sc 2, inc, sc 2, inc, sc 2, inc, sc 2, inc, sc",
+          "sc 4, inc, sc 4, inc, sc 4, inc, sc 4, inc",
+          "sc 4, inc, sc 7, inc, sc 7, inc, sc 3",
+          "sc 13, inc, sc 12, inc",
+          "sc 19, inc, sc 9",
           "sc 30",
-          "sc 30",
-          "(sc 3, invdec)*6",
-          "(sc 2, invdec)*6",
-          "sc 18",
-          "sc 7, invdec, sc 7, invdec",
-          "sc 16",
-          "sc 7, inc, sc 7, inc",
-          "(sc 5, inc)*3"
+          "sc 19, invdec, sc 9",
+          "sc 13, invdec, sc 12, invdec",
+          "sc 4, invdec, sc 7, invdec, sc 7, invdec, sc 3",
+          "sc 4, invdec, sc 4, invdec, sc 4, invdec, sc 4, invdec",
+          "sc 3, invdec, sc 5, invdec, sc 4, invdec, sc 2",
+          "sc 7, invdec, sc 6, invdec",
+          "sc 9, invdec, sc 4",
+          "sc 14",
+          "sc 14",
+          "sc 13, inc",
+          "sc 4, inc, sc 6, inc, sc 3",
+          "sc 8, inc, sc 7, inc"
         ]
       }
     ]
@@ -1383,7 +1516,7 @@
     function performUndo() {
       if (state.undoStack.length === 0) return showToast('沒有可復原的操作');
       follow.editBefore=null; follow.editIndex=null;
-      const snap = JSON.parse(state.undoStack.pop());
+      const snap = JSON.parse(state.undoStack.pop());if(snap.importContext){const c=snap.importContext;state.workId=c.workId;state.presetKey=c.presetKey;state.activePartId=c.activePartId;state.activeRoundIdx=c.activeRoundIdx;Object.assign(follow,c.follow);}
       state.parts = Array.isArray(snap) ? snap : snap.parts;
       if (!Array.isArray(snap)) {
         state.checkedRounds = new Set(snap.checked || []);
@@ -1842,7 +1975,7 @@
         });
       });
 
-      return { part, nodes, roundMeta };
+      return t13CubeTopology({ part, nodes, roundMeta });
     }
 
     // Build plump, chunky 3D stitch geometry per round (fast, solid inner+outer volume!)
@@ -2044,6 +2177,7 @@
       });
     }
 
+    function t13PositionImported(){let offset=0;for(const cp of state.compiledParts){if(!cp.part.imported)continue;const box=new THREE.Box3().setFromObject(cp.group),width=Math.max(2,box.max.x-box.min.x);cp.group.position.x=offset-box.min.x;offset+=width+3;}}
     function disposeRootGroup() {
       while (rootGroup.children.length > 0) {
         const ch = rootGroup.children[0];
@@ -2071,7 +2205,7 @@
         state.compiledParts.push(cp);
       });
 
-      positionAttachedParts();
+      positionAttachedParts();t13PositionImported();t13PositionCube();t13AddFaces();
       state.totalSteps = totalSteps;
       if (resetToFull || state.visibleStep > totalSteps) {
         state.visibleStep = totalSteps;
@@ -2100,30 +2234,30 @@
     function savedArray(v,max){if(!Array.isArray(v)||v.length>max)throw Error('陣列超過上限或格式不符');return v;}
     function savedPoint(v){if(!v||typeof v!=='object')throw Error('座標格式不符');return {x:savedNumber(v.x,-10000,10000,260),y:savedNumber(v.y,-10000,10000,260)};}
     function savedFollow(v={}){return {mode:v.mode===true,part:v.part==null?null:savedText(v.part,120),round:savedNumber(v.round,0,119,0,true),count:savedNumber(v.count,0,100000,0,true),signature:savedText(v.signature,200000,'')};}
-    function validateParts(parts){let rounds=0,nodes=0;const ids=new Set();return savedArray(parts,12).map(p=>{if(!p||typeof p!=='object')throw Error('零件格式不符');const id=savedText(p.id,120);if(!id||ids.has(id))throw Error('零件識別重複或空白');ids.add(id);const r=savedArray(p.rounds,120).map(v=>{const raw=savedText(v,3000);nodes+=parseRoundString(raw,'#000000').produce;return raw;});rounds+=r.length;if(!r.length||rounds>600||nodes>12000)throw Error('最多 600 圈及 12000 針');const out={id,name:savedText(p.name,120),color:savedColor(p.color),shapeType:savedText(p.shapeType,40,'round'),rounds:r};if(p.userNamed!==undefined)out.userNamed=p.userNamed===true;if(p.attach){const a=p.attach;out.attach={targetId:savedText(a.targetId,120),round:savedNumber(a.round,1,120,1,true),stitch:savedNumber(a.stitch,0,1200,0,true),mode:savedText(a.mode,40,'side'),tiltDeg:savedNumber(a.tiltDeg,-360,360,0),note:savedText(a.note,1000)};}return out;});}
+    function validateParts(parts){let rounds=0,nodes=0;const ids=new Set();return savedArray(parts,12).map(p=>{if(!p||typeof p!=='object')throw Error('零件格式不符');const id=savedText(p.id,120);if(!id||ids.has(id))throw Error('零件識別重複或空白');ids.add(id);const r=savedArray(p.rounds,120).map(v=>{const raw=savedText(v,3000);nodes+=parseRoundString(raw,'#000000').produce;return raw;});rounds+=r.length;if(!r.length||rounds>600||nodes>12000)throw Error('最多 600 圈及 12000 針');const out={id,name:savedText(p.name,120),color:savedColor(p.color),shapeType:savedText(p.shapeType,40,'round'),rounds:r};if(p.patternSource==='craftybunnybun-cube-v1'){out.patternSource=p.patternSource;if(['body','leg0','leg1','leg2','leg3','earL','earR','tail'].includes(p.cubeRole))out.cubeRole=p.cubeRole;}if(p.userNamed!==undefined)out.userNamed=p.userNamed===true;if(p.imported){const m=p.imported;out.imported={units:m.units==='UK'?'UK':'US',notes:savedText(m.notes,40000),rows:savedArray(m.rows,120).map(r=>({raw:savedText(r.raw,1000),canonical:savedText(r.canonical,3000)}))};}if(p.attach){const a=p.attach;out.attach={targetId:savedText(a.targetId,120),round:savedNumber(a.round,1,120,1,true),stitch:savedNumber(a.stitch,0,1200,0,true),mode:savedText(a.mode,40,'side'),tiltDeg:savedNumber(a.tiltDeg,-360,360,0),note:savedText(a.note,1000)};}return out;});}
     function validateSaved(key,v){if(!v||typeof v!=='object'||Array.isArray(v))throw Error('存檔格式不符');
-      if(key==='crochet3d-sketch-v7'){
+      if(key==='crochet3d-sketch-v8'){
         let points=0;const pointList=a=>{const out=savedArray(a,20000).map(savedPoint);points+=out.length;if(points>20000)throw Error('草圖最多 20000 點');return out;};
         const out={strokes:savedArray(v.strokes,200).map(s=>({partKey:['body','stem','leaf'].includes(s.partKey)?s.partKey:'body',color:savedColor(s.color),pts:pointList(s.pts)})),startPt:savedPoint(v.startPt),endPt:savedPoint(v.endPt),photoSilhouette:v.photoSilhouette?pointList(v.photoSilhouette):null,photoThreshold:savedNumber(v.photoThreshold,0,255,145,true),targetRounds:savedNumber(v.targetRounds,10,34,21,true),widthScale:savedNumber(v.widthScale,.7,1.35,1)};
         if(v.photoData){const d=savedText(v.photoData,7*1024*1024);if(!/^data:image\/(png|jpeg|webp|gif);base64,[A-Za-z0-9+/]*={0,2}$/.test(d))throw Error('照片僅限圖片 data URL');out.photoData=d;}return out;
       }
-      if(key==='crochet3d-follow-v7')return savedFollow(v);
+      if(key==='crochet3d-follow-v8')return savedFollow(v);
       const parts=validateParts(v.parts);if(!parts.length)throw Error('沒有零件');
       const checked=savedArray(v.checked||[],600).map(x=>savedText(x,140)).filter(x=>parts.some(p=>p.rounds.some((_,i)=>x===p.id+':'+i)));
       const out={parts,checked,activePartId:savedText(v.activePartId,120,parts[0].id)};
-      if(key.startsWith('crochet3d-work-v7:')){out.follow=savedFollow(v.follow||{});return out;}
+      if(key.startsWith('crochet3d-work-v8:')){out.follow=savedFollow(v.follow||{});if(v.settings)out.settings={hookSize:savedNumber(v.settings.hookSize,1,20,3).toFixed(1)};return out;}
       out.presetKey=savedText(v.presetKey,120);out.workId=savedText(v.workId,120);const t=v.settings||{};
-      out.settings={hookSize:savedNumber(t.hookSize,1,20,3),stitchStyle:['plump','cross'].includes(t.stitchStyle)?t.stitchStyle:'plump',thickness:savedNumber(t.thickness,.8,1.45,1),playSpeed:savedNumber(t.playSpeed,.5,10,2),showGrid:t.showGrid!==false};return out;
+      out.settings={hookSize:savedNumber(t.hookSize,1,20,3).toFixed(1),stitchStyle:['plump','cross'].includes(t.stitchStyle)?t.stitchStyle:'plump',thickness:savedNumber(t.thickness,.8,1.45,1),playSpeed:savedNumber(t.playSpeed,.5,10,2),showGrid:t.showGrid!==false};return out;
     }
     const safeStore=(()=>{
       const scope='crochet3d-studio:'+encodeURIComponent(new URL('.',location.href).pathname)+':';
-      const blocked=new Set();const allowed=k=>/^crochet3d-(studio-v[67]|sketch-v7|follow-v7|work-v7:[^\r\n]{1,120})$/.test(k);
+      let allBlocked=false;const blocked=new Set();const allowed=k=>/^crochet3d-(studio-v8|sketch-v8|follow-v8|work-v8:[^\r\n]{1,120})$/.test(k);
       const physical=k=>scope+k.slice(10);
       function getItem(k){if(!allowed(k))return null;try{const raw=localStorage.getItem(physical(k))??localStorage.getItem(k);if(raw===null)return null;if(raw.length>8*1024*1024)throw Error('存檔超過 8 MB');return JSON.stringify(validateSaved(k,JSON.parse(raw)));}catch(e){blocked.add(k);storageWarning();return null;}}
-      return {block(k){if(allowed(k))blocked.add(k);},unblock(k){if(allowed(k))blocked.delete(k);},physical,getItem,setItem(k,raw){if(!allowed(k))throw Error('非本工具儲存鍵');if(blocked.has(k))throw Error('保留異常原始資料，暫停覆寫');if(raw.length>8*1024*1024)throw Error('存檔超過 8 MB');validateSaved(k,JSON.parse(raw));localStorage.setItem(physical(k),raw);},keys(){return [...new Set(Object.keys(localStorage).flatMap(k=>k.startsWith(scope)?['crochet3d-'+k.slice(scope.length)]:[k]).filter(k=>allowed(k)))];}};
+      return {blockAll(){allBlocked=true;},block(k){if(allowed(k))blocked.add(k);},unblock(k){if(allowed(k))blocked.delete(k);},physical,getItem,setItem(k,raw){if(!allowed(k))throw Error('非本工具儲存鍵');if(allBlocked||blocked.has(k))throw Error('保留異常原始資料，暫停覆寫');if(raw.length>8*1024*1024)throw Error('存檔超過 8 MB');validateSaved(k,JSON.parse(raw));localStorage.setItem(physical(k),raw);},keys(){return [...new Set(Object.keys(localStorage).flatMap(k=>k.startsWith(scope)?['crochet3d-'+k.slice(scope.length)]:[k]).filter(k=>allowed(k)))];}};
     })();
 
-    const SAVE_KEY = 'crochet3d-studio-v7';
+    const SAVE_KEY = 'crochet3d-studio-v8';
     let saveTimer = null;
 
     function scheduleSave() {
@@ -2152,7 +2286,7 @@
 
     function loadSavedProject() {
       try {
-        const saved = JSON.parse(safeStore.getItem(SAVE_KEY) || safeStore.getItem('crochet3d-studio-v6') || 'null');
+        const saved = JSON.parse(safeStore.getItem(SAVE_KEY) || 'null');
         if (!saved || !Array.isArray(saved.parts) || !saved.parts.length) return false;
         if (!saved.parts.every(p => p && p.id && Array.isArray(p.rounds))) return false;
         state.parts = saved.parts;state.workId=saved.workId;
@@ -2416,7 +2550,7 @@
 
     // Apply visibility up to state.visibleStep & highlight current round in UI
     function applyGrowthVisibility() {
-      const step = Math.round(state.visibleStep);
+      t13FaceVisibility();const step = Math.round(state.visibleStep);
       const slider = document.getElementById('growth-slider');
       slider.max = Math.max(1, state.totalSteps);
       slider.value = step;
@@ -2638,7 +2772,7 @@
 
     function validatePart(part) {
       const issues=[];let previous=0;
-      part.rounds.forEach((raw,i)=>{const m=parseRoundString(raw,part.color);
+      part.rounds.forEach((raw,i)=>{const m=parseRoundString(raw,part.color);try{const strict=readImportRound(raw,previous);if(strict.unknown.length)issues.push('R'+(i+1)+' 有字看不懂：'+strict.unknown.join('、'));if(strict.consume!==m.consume||strict.produce!==m.produce)issues.push('R'+(i+1)+' 語法有歧義，保留舊算法結果；請用貼上織圖核對');}catch(e){issues.push('R'+(i+1)+' 無法完整辨識：'+e.message);}
         if(!m.produce)issues.push(`R${i+1} 沒有可辨識針法`);
         if(i&&m.consume!==previous)issues.push(`R${i+1} 消耗 ${m.consume} 針，上圈 ${previous} 針`);
         previous=m.produce;
@@ -2663,10 +2797,10 @@
       return `約略估算，未經試片校正：鉤針 ${state.hookSize} mm，模型 1 單位約 ${spec.cm} cm（外觀尺寸另乘 1.05），每線量單位 ${spec.yarnM} m、每米 ${spec.gPerM} g；工時假設每分鐘 18 針，至少 5 分鐘，不含組裝與藏線。材質、手勢與密度會改變結果。`;
     }
     function buildPatternText() {
-      let out='# Crochet3D Studio v7 織圖草案（尚未實體試鉤）\n\n'+estimateAssumptions()+'\n';
+      let out='# Crochet3D Studio v8 織圖草案（尚未實體試鉤）\n\n'+estimateAssumptions()+'\n';
       out+='材料：依上述假設備線、鉤針、記號扣、縫針；是否塞棉依用途決定。\n針法：sc／X＝短針；inc／V＝同一針鉤 2 短針；invdec／A＝2 針併 1 隱形減針；hdc＝中長針；dc＝長針；ch＝鎖針；sl＝引拔針。\n';
       out+='編號：每圈起針記號為第 1 針；合計指該圈產生的針數。\n起針與圈接法：本工具以圓形短針模型推算；R1 的 sc N 可作環起針 N 針的候選方案，螺旋鉤或引拔合圈、立針與葉片平面結構須內容審核／試鉤確認，未確定前請勿視為完整成品教程。\n\n';
-      let total=0;
+      if(isCube())out+=CUBE_CREDIT+'\n'+CUBE_URL+'\n'+CUBE_LICENSE+'\n'+CUBE_NOTE+'\n'+CUBE_ASSEMBLY+'\n';if(v8Shape()==='bee')out+=BEE_FACE+'\n';out+='trinc＝同一針鉤 3 短針；trdec＝3 針合成 1 短針。\n';let total=0;
       for(const p of state.parts){out+=`=== ${p.name} (${p.color}) ===\n起針：R1 如下；環起針方式待確認。\n`;let subtotal=0;
         p.rounds.forEach((r,i)=>{const m=parseRoundString(r,p.color);subtotal+=m.produce;out+=`R${i+1}: ${r}（合計 ${m.produce} 針）\n`;});
         out+=`零件總針數：${subtotal}\n`;
@@ -2677,7 +2811,7 @@
       out+=`全作品總針數：${total}\n\n=== 組裝定位 ===\n`;
       for(const p of state.parts.filter(p=>p.attach))out+=`${p.name}：${assemblyText(p)}\n`;
       if(!state.parts.some(p=>p.attach))out+='無配件縫合位置。\n';
-      return out;
+      if(state.parts.some(p=>p.imported)){out+='\n=== 貼上織圖原文與核對 ===\n位置請看原織圖；3D 為並排示意。\n';for(const p of state.parts.filter(p=>p.imported)){out+='零件：'+p.name+'\n'+p.imported.notes+'\n';p.rounds.forEach((r,i)=>{out+='R'+(i+1)+' 原文：'+(p.imported.rows[i]?.raw||'此圈後加')+'\n';const issues=t13ImportIssues(p,i);if(issues.length)out+='提醒：'+issues.join('；')+'\n';});}}return out;
     }
 
 
@@ -2751,7 +2885,7 @@
       widthScale: 1.0
     };
 
-    const SKETCH_KEY='crochet3d-sketch-v7';
+    const SKETCH_KEY='crochet3d-sketch-v8';
     function sketchSnapshot(){return {strokes:JSON.parse(JSON.stringify(sketch.strokes)),startPt:{...sketch.startPt},endPt:{...sketch.endPt},photoSilhouette:sketch.photoSilhouette?JSON.parse(JSON.stringify(sketch.photoSilhouette)):null,photoImg:sketch.photoImg,photoThreshold:sketch.photoThreshold,targetRounds:sketch.targetRounds,widthScale:sketch.widthScale};}
     function restoreSketch(snap){Object.assign(sketch,snap);invalidateSketch();document.getElementById('photo-controls').classList.toggle('hidden',!sketch.photoImg);document.getElementById('sketch-rounds-slider').value=sketch.targetRounds;document.getElementById('sketch-rounds-val').textContent=sketch.targetRounds+' 圈';document.getElementById('sketch-width-slider').value=sketch.widthScale;document.getElementById('sketch-width-val').textContent=sketch.widthScale.toFixed(2)+'x';document.getElementById('photo-thresh-slider').value=sketch.photoThreshold;document.getElementById('photo-thresh-val').textContent=sketch.photoThreshold;renderSketchCanvas();updateSketchMathPreview();saveSketch();}
     function rememberSketch(snap=sketchSnapshot()){sketch.history.push(snap);if(sketch.history.length>30)sketch.history.shift();sketch.future=[];}
@@ -3421,7 +3555,7 @@
         if (lines.length) {
           part.rounds = lines;
           rebuildProject(false, true);
-          showToast(`已更新 ${part.name} 織圖`);
+          const problems=validatePart(part);let warning=document.getElementById('raw-import-warning');if(!warning){warning=document.createElement('p');warning.id='raw-import-warning';warning.className='pattern-warning';document.getElementById('pattern-raw-wrap').append(warning);}warning.textContent=problems.length?'請核對：'+problems.join('；'):'';showToast(problems.length?'織圖有問題，請看文字欄下方提醒':`已更新 ${part.name} 織圖`);
         }
       });
 
@@ -3589,7 +3723,7 @@
         const issues=res.parts.flatMap(validatePart);if(issues.length)return showToast('針數需修正：'+issues.join('；'));
         invalidateSketch();saveSketch();
         pushUndo();
-        archiveWork();state.workId="custom_"+Date.now();
+        archiveWork();follow.editBefore=null;follow.editIndex=null;state.workId="custom_"+Date.now();
         state.parts = res.parts;
         state.activePartId = state.parts[0].id;
         state.activeRoundIdx = 0;
@@ -3607,7 +3741,8 @@
         syncPlayButtons();
         syncAutoRotateBtn();
         applyGrowthVisibility();
-        showToast(`✨ 已自動算針生成 ${res.parts.length} 個零件、共 ${state.totalSteps} 圈！`);
+        showToast(`已生成 ${res.parts.length} 個零件、共 ${state.totalSteps} 圈`);
+        if(v8.ready){state.autoRotate=false;state.isPlaying=false;v8.route='prepare';v8Render();}
       });
 
       // Settings Drawer
@@ -3670,7 +3805,7 @@
       });
 
       document.getElementById('btn-export-obj').addEventListener('click', () => {
-        let out = `# Crochet3D Studio v7 Multi-Part OBJ\n`;
+        let out = `# Crochet3D Studio v8 Multi-Part OBJ\n`;
         let vOffset = 1;
         state.compiledParts.forEach(cp => {
           cp.group.updateMatrixWorld(true);
@@ -3689,7 +3824,7 @@
             vOffset += pos.count;
           });
         });
-        downloadBlob(out, `crochet3d-v6-${Date.now()}.obj`, 'text/plain;charset=utf-8');
+        downloadBlob(out, `crochet3d-v8-${Date.now()}.obj`, 'text/plain;charset=utf-8');
         showToast('已匯出多零件 3D 模型 (.obj)');
       });
 
@@ -3720,10 +3855,10 @@
     function loadPreset(key) {
       if(state.parts.length) archiveWork();
       follow.editBefore=null;follow.editIndex=null;
-      let stored;try{stored=JSON.parse(safeStore.getItem("crochet3d-work-v7:"+key));}catch{}
-      if(stored){state.parts=stored.parts;state.checkedRounds=new Set(stored.checked);state.presetKey=key;state.activePartId=stored.activePartId||stored.parts[0].id;Object.assign(follow,stored.follow||{});state.undoStack=[];rebuildProject(true,true);syncPresetTiles();return;}
+      let stored;try{stored=JSON.parse(safeStore.getItem("crochet3d-work-v8:"+key));}catch{}
+      if(stored){state.workId=key;if(stored.settings&&HOOK_SPECS[stored.settings.hookSize]){state.hookSize=stored.settings.hookSize;document.getElementById("hook-select").value=state.hookSize;}state.parts=stored.parts;state.checkedRounds=new Set(stored.checked);state.presetKey=key;state.activePartId=stored.activePartId||stored.parts[0].id;Object.assign(follow,stored.follow||{});state.undoStack=[];rebuildProject(true,true);syncPresetTiles();return;}
       const preset = PRESETS[key] || PRESETS.pear;
-      follow.part=null;follow.round=0;follow.count=0;state.undoStack=[];
+      state.workId='';follow.part=null;follow.round=0;follow.count=0;state.undoStack=[];
       state.parts = JSON.parse(JSON.stringify(preset.parts));
       state.activePartId = state.parts[0].id;
       state.activeRoundIdx = state.parts[0].rounds.length - 1;
@@ -3766,8 +3901,8 @@
     if(new URLSearchParams(location.search).has('test')) window.__crochet={state,sketch,PRESETS,parseRoundString,validatePart,formatBalancedRound,solveCrochetPatternFromSketch,loadDemoSketch,loadPreset,buildPatternText,assemblyText,attachmentLocation,sketchTransform,sketchPosition,renderSketchCanvas,saveSketch,saveProject,performUndo,loadSavedProject,animate};
     const follow={mode:false,part:null,round:0,count:0,signature:'',dirty:true,lock:null,wantLock:false};
     function followSignature(){return JSON.stringify(state.parts.map(p=>[p.id,p.rounds]));}
-    function saveFollow(){try{safeStore.setItem('crochet3d-follow-v7',JSON.stringify({mode:follow.mode,part:follow.part,round:follow.round,count:follow.count,signature:follow.signature}));saveProject();}catch{}}
-    function archiveWork(){if(!state.parts.length)return;try{safeStore.setItem('crochet3d-work-v7:'+(state.presetKey||state.workId||'custom'),JSON.stringify({parts:state.parts,checked:[...state.checkedRounds],activePartId:state.activePartId,follow:{part:follow.part,round:follow.round,count:follow.count}}));}catch{}}
+    function saveFollow(){try{safeStore.setItem('crochet3d-follow-v8',JSON.stringify({mode:follow.mode,part:follow.part,round:follow.round,count:follow.count,signature:follow.signature}));saveProject();}catch{}}
+    function archiveWork(){if(!state.parts.length)return;try{safeStore.setItem('crochet3d-work-v8:'+(state.workId||state.presetKey||'custom'),JSON.stringify({parts:state.parts,checked:[...state.checkedRounds],activePartId:state.activePartId,settings:{hookSize:state.hookSize},follow:{part:follow.part,round:follow.round,count:follow.count}}));}catch{}}
     function reconcileFollow(){const old=follow.editBefore;if(!old)return;follow.editBefore=null;const cuts=[];for(const p of old.parts){const next=state.parts.find(q=>q.id===p.id);let n=next?0:0;if(next){while(n<Math.min(p.rounds.length,next.rounds.length)&&p.rounds[n]===next.rounds[n])n++;if(n===p.rounds.length&&n===next.rounds.length)continue;}if(follow.editIndex?.id===p.id)n=follow.editIndex.index;cuts.push({id:p.id,name:p.name,index:n});}follow.editIndex=null;
       const removed=old.checked.filter(key=>cuts.some(c=>key.startsWith(c.id+':')&&Number(key.slice(c.id.length+1))>=c.index));
       if(removed.length&&!confirm('修改將取消以下已完成圈：\n'+cuts.map(c=>c.name+'：'+removed.filter(k=>k.startsWith(c.id+':')).map(k=>'R'+(Number(k.slice(c.id.length+1))+1)).join('、')).filter(t=>!t.endsWith('：')).join('\n')+'\n其他零件及修改圈之前的進度保留。是否繼續？')){state.parts=old.parts;state.checkedRounds=new Set(old.checked);state.activePartId=old.part;state.activeRoundIdx=old.round;state.undoStack.pop();follow.cancelToast=true;return;}
@@ -3787,25 +3922,265 @@
       $('follow-notice').textContent='';$('follow-raw-text').textContent=p.rounds[i];
       $('follow-list').innerHTML=p.rounds.map((r,j)=>`<button data-round="${j}">R${j+1}：${escapeHtml(followChinese(r))}（${parseRoundString(r,p.color).produce} 針）</button>`).join('');$('follow-list').querySelectorAll('button').forEach(b=>b.onclick=()=>followJump(p.id,Number(b.dataset.round)));
       const all=state.parts.every(p=>p.rounds.every((_,i)=>state.checkedRounds.has(p.id+':'+i)));$('follow-assembly').hidden=!all;$('follow-assembly').replaceChildren();if(all){const title=document.createElement('h3');title.textContent='組裝定位（順序與針法待確認）';$('follow-assembly').append(title);const list=document.createElement('ul');for(const part of state.parts.filter(p=>p.attach)){const li=document.createElement('li'),target=state.parts.find(p=>p.id===part.attach.targetId);li.textContent=partLabel(part)+'：縫至 '+(target?partLabel(target):'未知零件')+' R'+part.attach.round+'，'+attachmentLocation(part)+'；縫合方向、範圍與實際先後待確認。';list.append(li);}$('follow-assembly').append(list);document.getElementById('toast')?.classList.add('hidden');}
-      const cp=state.compiledParts.find(c=>c.part.id===p.id);state.visibleStep=(cp?.stepOffset||0)+i+1;state.isPlaying=false;state.autoRotate=false;applyGrowthVisibility();renderer.render(scene,camera);$('follow-model').src=renderer.domElement.toDataURL();follow.dirty=false;
+      const cp=state.compiledParts.find(c=>c.part.id===p.id);state.visibleStep=(cp?.stepOffset||0)+i+1;state.isPlaying=false;state.autoRotate=false;applyGrowthVisibility();renderer.render(scene,camera);$('follow-model').src=renderer.domElement.toDataURL();follow.dirty=false;if(v8.ready&&v8.route==='follow')v8RefreshFollow();
     }
     async function followWake(){const el=document.getElementById('follow-wake-note');if(!follow.wantLock||!follow.mode){if(follow.lock)await follow.lock.release();follow.lock=null;el.textContent='常亮已關閉';return;}if(!isSecureContext||!navigator.wakeLock){el.textContent='此連線不支援常亮（需 HTTPS 或 localhost）；請從手機設定調整螢幕關閉時間。';return;}try{follow.lock=await navigator.wakeLock.request('screen');el.textContent='常亮已開啟';follow.lock.addEventListener('release',()=>{follow.lock=null;el.textContent='常亮已釋放';});}catch{el.textContent='無法開啟常亮，請從手機設定調整螢幕關閉時間。';}}
     function setFollow(on){refreshWorkOptions();follow.mode=on;document.body.classList.toggle('following',on);document.getElementById('mode-design').setAttribute('aria-pressed',String(!on));document.getElementById('mode-follow').setAttribute('aria-pressed',String(on));if(on){reconcileFollow();follow.signature=followSignature();renderFollow();}else{renderPatternList();updateProgress();follow.dirty=true;resizeViewport();}saveFollow();followWake();}
     function initFollow(){const bar=document.createElement('nav');bar.id='mode-switch';bar.innerHTML='<button class="g-btn" id="mode-design">設計</button><button class="g-btn" id="mode-follow">跟鉤</button>';document.body.prepend(bar);const works=document.createElement('select');works.id='saved-works';works.setAttribute('aria-label','作品');const wl=document.createElement('label');wl.className='works-label';wl.textContent='作品 ';wl.append(works);bar.append(wl);works.onfocus=refreshWorkOptions;refreshWorkOptions();works.onchange=()=>{if(works.value){loadPreset(works.value);if(follow.mode)renderFollow();}};const panel=document.createElement('section');panel.id='follow-panel';panel.innerHTML=`<div id="follow-scroll"><label>零件 <select id="follow-parts"></select></label> <b id="follow-progress"></b><p id="follow-notice" role="status"></p><div id="follow-before" class="follow-neighbor"></div><article id="follow-current"></article><div id="follow-after" class="follow-neighbor"></div><details id="follow-raw"><summary>原始寫法</summary><div id="follow-raw-text"></div></details><div id="follow-counter"><button id="follow-minus" aria-label="減一針">−</button><strong id="follow-number"></strong><button id="follow-plus" aria-label="加一針"></button></div><p id="follow-count-note" role="status"></p><details><summary>整份織圖／跳圈</summary><div id="follow-list"></div></details><details><summary>目前圈 3D 輔助預覽</summary><img id="follow-model" alt="目前圈累積模型"></details><label><input type="checkbox" id="follow-wake"> 螢幕保持常亮</label><p id="follow-wake-note"></p><p id="follow-assembly" hidden></p></div><footer id="follow-actions"><button id="follow-back">退回一圈</button><button id="follow-next">這圈完成</button></footer>`;document.body.append(panel);
       const $=id=>document.getElementById(id);$('mode-design').onclick=()=>setFollow(false);$('mode-follow').onclick=()=>setFollow(true);$('follow-parts').onchange=e=>followJump(e.target.value,0);$('follow-plus').onclick=()=>{follow.count++;saveFollow();renderFollow();};$('follow-minus').onclick=()=>{follow.count=Math.max(0,follow.count-1);saveFollow();renderFollow();};$('follow-back').onclick=()=>followJump(follow.part,Math.max(0,follow.round-1));$('follow-next').onclick=()=>{const p=state.parts.find(p=>p.id===follow.part);const before=p.rounds.every((_,i)=>state.checkedRounds.has(p.id+':'+i));state.checkedRounds.add(p.id+':'+follow.round);if(!before&&p.rounds.every((_,i)=>state.checkedRounds.has(p.id+':'+i)))showToast('🎉 '+p.name+' 完成！');if(follow.round<p.rounds.length-1)followJump(p.id,follow.round+1);else{const next=state.parts.find(p=>p.rounds.some((_,i)=>!state.checkedRounds.has(p.id+':'+i)));if(next)followJump(next.id,next.rounds.findIndex((_,i)=>!state.checkedRounds.has(next.id+':'+i)));else{saveFollow();renderFollow();}}};$('follow-wake').onchange=e=>{follow.wantLock=e.target.checked;followWake();};document.addEventListener('visibilitychange',()=>{if(!document.hidden&&follow.wantLock)followWake();});
-      try{const saved=JSON.parse(safeStore.getItem('crochet3d-follow-v7'));if(saved)Object.assign(follow,saved);}catch{}reconcileFollow();follow.signature=followSignature();setFollow(follow.mode);if(window.__crochet)Object.assign(window.__crochet,{follow,setFollow,compactRound,rebuildProject,pushUndo,insertRound,deleteRound});
+      try{const saved=JSON.parse(safeStore.getItem('crochet3d-follow-v8'));if(saved)Object.assign(follow,saved);}catch{}reconcileFollow();follow.signature=followSignature();setFollow(follow.mode);if(window.__crochet)Object.assign(window.__crochet,{follow,setFollow,compactRound,rebuildProject,pushUndo,insertRound,deleteRound});
     }
 
-    function refreshWorkOptions(){const select=document.getElementById('saved-works');if(!select)return;const current=state.presetKey||state.workId||'custom';select.replaceChildren();const keys=new Set([current,...safeStore.keys().filter(k=>k.startsWith('crochet3d-work-v7:')).map(k=>k.slice(18))]);for(const key of keys){let data;try{data=JSON.parse(safeStore.getItem('crochet3d-work-v7:'+key));}catch{}const part=key===current?state.parts[0]:data?.parts?.[0];const op=document.createElement('option');op.value=key;op.textContent=part?partLabel(part):key;select.append(op);}select.value=current;}
+    function refreshWorkOptions(){const select=document.getElementById('saved-works');if(!select)return;const current=state.workId||state.presetKey||'custom';select.replaceChildren();const keys=new Set([current,...safeStore.keys().filter(k=>k.startsWith('crochet3d-work-v8:')).map(k=>k.slice(18))]);for(const key of keys){let data;try{data=JSON.parse(safeStore.getItem('crochet3d-work-v8:'+key));}catch{}const part=key===current?state.parts[0]:data?.parts?.[0];const op=document.createElement('option');op.value=key;op.textContent=(key.startsWith('legacy-')?'舊作品 · ':'')+(part?partLabel(part):key);select.append(op);}select.value=current;}
     function compactRound(raw){const m=parseRoundString(raw,'#000000');if(!m.ops.length)return raw;const tokens=m.ops.map(o=>o.sym.toLowerCase());if(tokens.every(t=>t===tokens[0]))return tokens[0]+" "+tokens.length;for(let size=1;size<=tokens.length/2;size++){if(tokens.length%size)continue;if(tokens.every((t,i)=>t===tokens[i%size])){const group=[];for(let i=0;i<size;){let j=i+1;while(j<size&&tokens[j]===tokens[i])j++;group.push(tokens[i]+(j-i>1?' '+(j-i):''));i=j;}return '('+group.join(', ')+')*'+tokens.length/size;}}return raw;}
     function partLabel(p){const names={'Pear':'梨子主體','Stem':'果梗','Leaf':'葉子','Bee Body':'蜜蜂主體','Wing L':'左翅膀','Wing R':'右翅膀','Head':'兔頭','Ear L':'左耳','Ear R':'右耳','Stalk':'菇柄','Cap':'菇傘','Vase':'花瓶'};return p.userNamed?p.name:(names[p.name]||p.name);}
     if(window.__crochet)Object.assign(window.__crochet,{safeStore,validateSaved,validateParts});
+﻿    let migrationFailed=false;
+    function migrateV8(){
+      const scope='crochet3d-studio:'+encodeURIComponent(new URL('.',location.href).pathname)+':',marker=scope+'migration-v8',created=[];
+      try{
+        if(localStorage.getItem(marker)==='complete')return;
+        const read=k=>localStorage.getItem(scope+k.slice(10))??localStorage.getItem(k),pending=new Map();
+        const put=(key,value)=>{validateSaved(key,value);if(localStorage.getItem(safeStore.physical(key))===null&&localStorage.getItem(key)===null&&!pending.has(key))pending.set(key,JSON.stringify(value));};
+        const parse=(key,raw)=>{if(raw.length>8*1024*1024)throw Error('存檔過大');return validateSaved(key,JSON.parse(raw));};
+        let n=0;const oldKeys=[...new Set(Object.keys(localStorage).map(k=>k.startsWith(scope)?'crochet3d-'+k.slice(scope.length):k).filter(k=>k.startsWith('crochet3d-work-v7:')))];
+        for(const key of oldKeys){const raw=read(key);if(raw===null)continue;const id='legacy-v7-'+(++n);put('crochet3d-work-v8:'+id,parse('crochet3d-work-v8:'+id,raw));}
+        const rawFollow=read('crochet3d-follow-v7'),oldFollow=rawFollow===null?null:parse('crochet3d-follow-v8',rawFollow);
+        for(const version of [7,6]){const raw=read('crochet3d-studio-v'+version);if(raw===null)continue;
+          const value=parse('crochet3d-studio-v8',raw),id='legacy-v'+version+'-current';value.presetKey=id;value.workId=id;
+          put('crochet3d-work-v8:'+id,{parts:value.parts,checked:value.checked,activePartId:value.activePartId,settings:value.settings,follow:oldFollow||{part:value.activePartId,round:0,count:0}});
+          put('crochet3d-studio-v8',value);if(oldFollow)put('crochet3d-follow-v8',oldFollow);break;
+        }
+        const rawSketch=read('crochet3d-sketch-v7')??read('crochet3d-sketch-v6');if(rawSketch!==null)put('crochet3d-sketch-v8',parse('crochet3d-sketch-v8',rawSketch));
+        for(const [key,raw]of pending){const physical=safeStore.physical(key);if(localStorage.getItem(physical)!==null||localStorage.getItem(key)!==null)continue;safeStore.setItem(key,raw);created.push([physical,raw]);}localStorage.setItem(marker,'complete');
+      }catch(e){for(const [key,raw] of created){try{if(localStorage.getItem(key)===raw)localStorage.removeItem(key);}catch{}}migrationFailed=true;safeStore.blockAll();storageWarning();document.getElementById('storage-warning').firstChild.textContent='舊資料複製未完成，原資料完整保留；目前暫停自動儲存。請先備份資料，修復後重新開啟。';}
+    }
+
+﻿    const IMPORT_LIMITS={chars:40000,lines:600,parts:12,rounds:120,totalRounds:600,line:1000,ops:600,stitches:12000,depth:8};
+    function readImportRound(raw,previous=0,units='US'){
+      if(typeof raw!=='string'||raw.length>1000)throw Error('每行上限 1000 字');
+      const issues=[],unknown=[];let s=raw.normalize('NFKC'),stated=null,foundation=false;
+      s=s.replace(/^\s*(?:R(?:ound|nd)?\.?\s*\d+(?:\s*[-–~～]\s*(?:R(?:ound|nd)?\.?\s*)?\d+)?|第\s*\d+(?:\s*[-–~～]\s*\d+)?\s*[圈行])\s*[:：.)]?\s*/i,'');
+      s=s.replace(/(?:\((\d+)\)|\[(\d+)\]|(?:共|合計|合计|total[: ]*)\s*(\d+)\s*(?:針|针|sts?)?|[-=]\s*(\d+)\s*(?:stitches|sts?))\s*$/i,(_,a,b,c,d)=>{stated=Number(a||b||c||d);return '';});
+      s=s.replace(/隐/g,'隱').replace(/针/g,'針').replace(/环/g,'環').replace(/钩/g,'鉤').replace(/长/g,'長').replace(/减/g,'減').replace(/重复/g,'重複').replace(/每針鉤\s*1\s*(?:短針|短针)/g,'sc in each st around');
+      s=s.replace(/\b(?:sc in each (?:st|stitch) around|sc around)\b|每(?:個)?針(?:目)?(?:鉤)?(?:1|一)?短針(?:一圈)?/gi,()=>{if(!previous)issues.push('沒有上一圈針數，無法判斷每針短針');return 'sc '+previous;});
+      s=s.replace(/\b(?:magic (?:ring|circle)|MR|MC)\b|環形起針/gi,()=>{foundation=true;return ' RING ';});
+      s=s.replace(/(\d+)\s*[- ]?sc\s+(?:in\s+)?RING/gi,'sc $1').replace(/\b(?:in|into)\s+(?:a\s+|the\s+)?RING\b/gi,'').replace(/RING/g,'');if(foundation&&/^[\s,;:]*\d+[\s,;:]*$/.test(s))s='sc '+s.match(/\d+/)[0];
+      s=s.replace(/\b([23])\s+sc\s+in\s+(?:the\s+)?next\s+(?:stitch|st)\b/gi,(_,n)=>n==='2'?'INC':'TRINC');
+      s=s.replace(/\b([23])\s*[- ]\s*sc\s+inc\b/gi,(_,n)=>n==='2'?'INC':'TRINC').replace(/\bsc2tog\b/gi,'DEC').replace(/\bsc3tog\b/gi,'TRDEC').replace(/\bsl\s+st\b/gi,'SL');
+      // UK terms apply only to the words pasted by the user; symbolic X/V/A remain unchanged.
+      if(units==='UK')s=s.replace(/\b(?:dc|htr|tr)\b/gi,m=>({dc:'SC',htr:'HDC',tr:'DC'}[m.toLowerCase()]));
+      s=s.replace(/隱形減針/g,' INVDEC ').replace(/短針/g,' SC ').replace(/加針/g,' INC ').replace(/減針/g,' DEC ').replace(/中長針/g,' HDC ').replace(/長針/g,' DC ').replace(/鎖針|锁針/g,' CH ').replace(/引拔針/g,' SL ');
+      s=s.replace(/重複\s*(\d+)\s*次|repeat\s*(\d+)\s*times?/gi,(_,a,b)=>' REPEAT '+(a||b));
+      s=s.replace(/\[|（/g,'(').replace(/\]|）/g,')').replace(/[，、;+]/g,',').replace(/×/g,'*');
+      // Asterisk-delimited group: *sc,inc* x 6. Nested groups are handled below, never by the legacy parser.
+      s=s.replace(/\*([^*]+)\*\s*[xX*]\s*(\d+)/g,'($1)*$2');
+      s=s.replace(/\bREPEAT\s+(\d+)\s*$/i,(_,n)=>'*'+n);
+      if(/\*\s*\d+\s*$/.test(s)&&!/[()]/.test(s)&&s.includes(',')){const m=s.match(/^(.*)\*\s*(\d+)\s*$/);s='('+m[1]+')*'+m[2];}
+      s=s.replace(/([)A-Za-z])\s+[xX]\s*(\d+)/g,'$1 * $2').replace(/\)\s*[xX]\s*(\d+)/g,')*$1');
+      const color=(s.match(/@?#[0-9a-fA-F]{6}/g)||[]).at(-1);s=s.replace(/@?#[0-9a-fA-F]{6}/g,'');
+      s=s.replace(/<[^>]*>/g,m=>{unknown.push(m);return ' ';}).replace(/\b[a-z][a-z0-9+.-]*:[^\s,]+/gi,m=>{unknown.push(m);return ' ';});
+      const tokens=s.toUpperCase().match(/[A-Z]+|\d+|[(),*]|[^\sA-Z\d(),*]+/g)||[];let at=0;
+      const aliases={SC:'sc',X:'sc',INC:'inc',V:'inc',DEC:'dec',A:'dec',INVDEC:'invdec',TRINC:'trinc',TRDEC:'trdec',HDC:'hdc',T:'hdc',DC:'dc',F:'dc',CH:'ch',SL:'sl'};
+      function count(){const n=Number(tokens[at++]);if(!Number.isInteger(n)||n<1||n>600)throw Error('數量須介於 1–600');return n;}
+      function seq(depth=0){if(depth>8)throw Error('重複巢狀最多 8 層');const out=[];while(at<tokens.length&&tokens[at]!==')'){
+        if(tokens[at]===','){at++;continue;}let n=1,prefix=false;
+        if(/^\d+$/.test(tokens[at])){n=count();prefix=true;if(tokens[at]==='*')at++;}
+        let item=[];
+        if(tokens[at]==='('){at++;item=seq(depth+1);if(tokens[at++]!==')'){issues.push('括號未配對');break;}if(tokens[at]==='*'){at++;n*=count();}else if(!prefix&&/^\d+$/.test(tokens[at]))n=count();}
+        else{const word=tokens[at++];if(Object.hasOwn(aliases,word)){item=[aliases[word]];if(tokens[at]==='*'){at++;n*=count();}else if(!prefix&&/^\d+$/.test(tokens[at]))n=count();}else{unknown.push(word||'缺少針法');continue;}}
+        if(n*item.length+out.length>600)throw Error('單圈展開上限 600 個針法');for(let j=0;j<n;j++)out.push(...item);
+      }return out;}
+      const ops=seq();if(at!==tokens.length)unknown.push(tokens.slice(at).join(' '));
+      const defs={sc:[1,1],inc:[1,2],dec:[2,1],invdec:[2,1],trinc:[1,3],trdec:[3,1],hdc:[1,1],dc:[1,1],ch:[0,1],sl:[1,1]};
+      let consume=0,produce=0;for(const op of ops){consume+=defs[op][0];produce+=defs[op][1];}if(produce>600)throw Error('單圈產出上限 600 針');
+      if(unknown.length)issues.push('有字看不懂：'+[...new Set(unknown)].join('、'));
+      if(!produce)issues.push('沒有可計算的針法；若照樣使用，本圈不產生模型');
+      if(stated!==null&&stated!==produce)issues.push('算出 '+produce+' 針，原文 '+stated+' 針，相差 '+Math.abs(produce-stated)+' 針');
+      const compact=[];for(let i=0;i<ops.length;){let j=i+1;while(j<ops.length&&ops[j]===ops[i]&&j-i<200)j++;compact.push(ops[i]+(j-i>1?' '+(j-i):''));i=j;}
+      const canonical=(compact.join(', ')||'sc 0')+(color?' '+color:'');if(canonical.length>3000)throw Error('工具格式單圈超過 3000 字');
+      return {raw,canonical,consume,produce,stated,foundation,issues,unknown};
+    }
+    function parseImport(text,units='US'){
+      if(typeof text!=='string'||text.length>40000)throw Error('織圖總長上限 40000 字');const lines=text.split(/\r?\n/);if(lines.length>600)throw Error('最多 600 行');
+      const parts=[];let current=null,notes=[];
+      function part(name='貼上作品',copies=1){if(parts.length+copies>12)throw Error('最多 12 個零件（含做多個）');const p={name,copies,rows:[]};parts.push(p);return p;}
+      for(let li=0;li<lines.length;li++){const raw=lines[li].trim();if(!raw)continue;if(raw.length>1000)throw Error('第 '+(li+1)+' 行超過 1000 字');
+        const label=raw.match(/^(?:R(?:ound|nd)?\.?\s*(\d+)(?:\s*[-–~～]\s*(?:R(?:ound|nd)?\.?\s*)?(\d+))?|第\s*(\d+)(?:\s*[-–~～]\s*(\d+))?\s*[圈行])\s*[:：.)]?/i);
+        const looksRound=/^(?:\(?\s*\d*\s*(?:sc\b|inc\b|dec\b|invdec\b|hdc\b|dc\b|ch\b|sl\b|[XVATF]\b)|magic |MR\b|MC\b|短[針针]|加[針针]|減[針针]|减针|環形|环形|每針|每针)/i.test(raw);
+        if(label||looksRound){if(!current)current=part();const from=label?Number(label[1]||label[3]):current.rows.length+1,to=label?Number(label[2]||label[4]||from):from;
+          if(from<1||to<from||to>120||current.rows.length+to-from+1>120)throw Error('每零件最多 120 圈；圈號範圍須遞增');
+          for(let n=from;n<=to;n++){const row=readImportRound(raw,current.rows.at(-1)?.produce||0,units);row.label=n;row.line=li+1;if(n!==current.rows.length+1)row.issues.push('原文圈號 R'+n+'，此零件目前應接 R'+(current.rows.length+1));current.rows.push(row);}continue;}
+        const heading=raw.match(/^(?:Body|Head|Legs?|Ears?|Tail|身體|身体|頭部?|头部?|耳朵?|腳|脚|尾巴|零件)[^\r\n]*$/i);
+        const next=lines.slice(li+1).find(l=>l.trim());const beforeR1=next&&/^\s*(?:R(?:ound|nd)?\.?\s*1\b|第\s*1\s*圈)/i.test(next);
+        if(heading||(beforeR1&&raw.length<=120&&!/[<>]/.test(raw))){const copy=raw.match(/(?:make|做|製作|制作|[×xX])\s*(\d+)\s*(?:個|个)?/i);const copies=copy?Number(copy[1]):1;if(copies<1||copies>12)throw Error('零件份數上限 12');current=part(raw,copies);}else notes.push(raw);
+      }
+      const expanded=[];let total=0,rounds=0;for(const p of parts){if(!p.rows.length){notes.push(p.name+'（沒有圈數）');continue;}for(let j=0;j<p.copies;j++){if(expanded.length>=12)throw Error('最多 12 個零件');const rows=p.rows.map(r=>({...r,issues:[...r.issues]}));expanded.push({name:p.name+(p.copies>1?' · '+(j+1):''),rows});total+=rows.reduce((s,r)=>s+r.produce,0);rounds+=rows.length;}}
+      if(total>12000||rounds>600)throw Error('最多 600 圈及 12000 針');if(!expanded.length)throw Error('找不到圈數，請用 R1: 或第 1 圈標示');
+      return recheckImport({parts:expanded,notes:notes.join('\n'),units});
+    }
+    function recheckImport(draft){let count=0;for(const part of draft.parts){let prev=0;part.rows.forEach((r,i)=>{r.problems=[...r.issues];if(i&&r.consume!==prev)r.problems.push('需用 '+r.consume+' 針，上圈 '+prev+' 針，相差 '+Math.abs(r.consume-prev)+' 針');if(r.problems.length)count++;prev=r.produce;});}draft.issueCount=count;return draft;}
+
+    const pasted={text:'',units:'US',draft:null,error:'',accept:false,dirty:false};
+    function t13ImportIssues(part,index){if(!part.imported)return [];const entry=part.imported.rows[index];if(!entry)return ['此圈已編輯，請對照原文'];if(entry.canonical!==part.rounds[index])return ['此圈已編輯；原貼上內容不再對應，請重新核對'];try{const prev=index?parseRoundString(part.rounds[index-1],part.color).produce:0,r=readImportRound(entry.raw,prev,part.imported.units);const issues=[...r.issues];if(index&&r.consume!==prev)issues.push('需用 '+r.consume+' 針，上圈 '+prev+' 針，相差 '+Math.abs(r.consume-prev)+' 針');return issues;}catch(e){return ['看不懂原文：'+e.message];}}
+    function t13ImportWarnings(){return state.parts.flatMap(p=>p.rounds.map((_,i)=>({part:p.name,round:i+1,issues:t13ImportIssues(p,i)}))).filter(r=>r.issues.length);}
+    function t13ConfirmImport(){if(!pasted.draft||pasted.error||pasted.dirty)return;recheckImport(pasted.draft);if(pasted.draft.issueCount&&!pasted.accept)return;const stamp=Date.now();
+      const parts=pasted.draft.parts.map((p,i)=>({id:'import-'+stamp+'-'+i,name:p.name||'零件 '+(i+1),userNamed:true,color:YARN_PALETTE[i%YARN_PALETTE.length].hex,shapeType:'round',rounds:p.rows.map(r=>r.canonical),imported:{units:pasted.units,notes:pasted.draft.notes,rows:p.rows.map(r=>({raw:r.raw,canonical:r.canonical}))}}));
+      validateParts(parts);archiveWork();state.undoStack.push(JSON.stringify({parts:state.parts,checked:[...state.checkedRounds],importContext:{workId:state.workId,presetKey:state.presetKey,activePartId:state.activePartId,activeRoundIdx:state.activeRoundIdx,follow:{part:follow.part,round:follow.round,count:follow.count}}}));if(state.undoStack.length>30)state.undoStack.shift();follow.editBefore=null;follow.editIndex=null;state.parts=parts;state.workId='import-'+stamp;state.presetKey='custom';state.checkedRounds=new Set();state.activePartId=parts[0].id;state.activeRoundIdx=0;follow.part=parts[0].id;follow.round=0;follow.count=0;state.isPlaying=false;rebuildProject(true,true);saveProject();saveFollow();v8Go('prepare');
+    }
+    function t13Reparse(){const draft=JSON.parse(JSON.stringify(pasted.draft));if(draft.notes.length+draft.parts.reduce((n,p)=>n+p.name.length+p.rows.reduce((n,r)=>n+r.raw.length,0),0)>40000)throw Error('織圖總長上限 40000 字');let total=0;for(const part of draft.parts){let prev=0;part.rows=part.rows.map(old=>{const r=readImportRound(old.raw,prev,pasted.units);prev=r.produce;total+=r.produce;return {...r,label:old.label,line:old.line};});}if(total>12000)throw Error('全作品最多 12000 針');pasted.accept=false;pasted.draft=recheckImport(draft);pasted.dirty=false;}
+    function t13RenderImport(){const review=v8.route==='import-check',{main,bottom}=v8Shell(review?'檢查每一圈。':'貼上文字織圖。','01');main.append(v8Text('p','文字織圖最準；照片請先用手機文字辨識複製文字。符號圖目前看不懂。別人的織圖只存在你的瀏覽器，請勿公開轉傳。','note'));
+      if(!review){const label=v8Text('label','縮寫慣例'),select=document.createElement('select');select.id='import-units';for(const [value,text]of [['US','美式 US（預設）'],['UK','英式 UK']]){const o=v8Text('option',text);o.value=value;select.append(o);}select.value=pasted.units;select.onchange=()=>{pasted.units=select.value};label.append(select);main.append(label,v8Text('p','英式 dc 是美式短針 sc，英式 tr 是美式長針 dc。請依原織圖選擇。','muted'));const input=document.createElement('textarea');input.id='import-text';input.rows=12;input.value=pasted.text;input.placeholder='Body\nR1: 6 sc in magic ring (6)\nR2: inc x 6 (12)\nR3: (sc, inc) x 6 (18)';input.setAttribute('aria-label','貼上織圖文字');input.oninput=()=>{pasted.text=input.value};main.append(input,v8Text('p','上限：40000 字、600 行、12 零件、每零件 120 圈、每圈 1000 字與 600 針、全作品 12000 針。','muted'));if(pasted.error)main.append(v8Text('p',pasted.error,'import-error'));bottom.append(v8Button('檢查織圖 →',()=>{try{pasted.draft=parseImport(pasted.text,pasted.units);pasted.dirty=false;pasted.error='';pasted.accept=false;v8Go('import-check')}catch(e){pasted.error=e.message;v8Render()}},'primary','v8-main'));return;}
+      const draft=pasted.draft;main.append(v8Text('p',draft.issueCount?'有 '+draft.issueCount+' 圈沒對上；紅字請對照原織圖。':'每圈針數核對通過；3D 僅供示意。',draft.issueCount?'import-error':'note'));if(pasted.error)main.append(v8Text('p',pasted.error,'import-error'));
+      draft.parts.forEach((part,pi)=>{const section=v8Text('section','','import-part'),label=v8Text('label','零件名稱'),name=document.createElement('input');name.value=part.name;name.maxLength=120;name.setAttribute('aria-label','零件 '+(pi+1)+' 名稱');name.onchange=()=>{part.name=name.value};label.append(name);section.append(label);const controls=v8Text('div','','stitch-actions');if(pi)controls.append(v8Button('併入上一零件',()=>{const prior=draft.parts[pi-1];if(prior.rows.length+part.rows.length>120){pasted.error='合併後超過 120 圈';v8Render();return;}prior.rows.push(...part.rows);draft.parts.splice(pi,1);recheckImport(draft);pasted.accept=false;v8Render()},'secondary'));if(draft.parts.length>1)controls.append(v8Button('刪除此零件',()=>{draft.parts.splice(pi,1);recheckImport(draft);pasted.accept=false;v8Render()},'secondary'));section.append(controls);
+        part.rows.forEach((r,ri)=>{const row=v8Text('div','','import-row');row.append(v8Text('h2','R'+(ri+1)));const raw=document.createElement('textarea');raw.value=r.raw;raw.rows=2;raw.setAttribute('aria-label',part.name+' R'+(ri+1)+' 原文');raw.oninput=()=>{r.raw=raw.value;pasted.dirty=true;pasted.accept=false;document.getElementById('import-use').disabled=true;};row.append(v8Text('label','原文（可修改後重算）'),raw,v8Text('p','看懂成：'+r.canonical),v8Text('p','算出 '+r.produce+' 針／原文 '+(r.stated===null?'未寫合計':r.stated+' 針')));r.problems.forEach(s=>row.append(v8Text('p',s,'import-error')));section.append(row)});main.append(section);});
+      if(draft.notes){const note=v8Text('details');note.append(v8Text('summary','原文備註（材料／組裝等）'),v8Text('pre',draft.notes));main.append(note);}main.append(v8Text('p','零件先並排示意，位置請看原織圖。未知字不會被當成已讀懂；若照樣使用，只生成明列的已辨識針法。','note'));
+      bottom.append(v8Button('重算修改的文字',()=>{try{t13Reparse();pasted.error=''}catch(e){pasted.error=e.message;}v8Render()},'secondary','import-recalculate'));if(draft.issueCount){const label=v8Text('label','','import-accept'),check=document.createElement('input');check.type='checkbox';check.checked=pasted.accept;check.onchange=()=>{pasted.accept=check.checked;document.getElementById('import-use').disabled=!check.checked||pasted.dirty||!!pasted.error};label.append(check,document.createTextNode('我知道有 '+draft.issueCount+' 圈沒對上，照樣使用'));bottom.append(label);}const use=v8Button('確認，準備材料 →',t13ConfirmImport,'primary','import-use');use.disabled=!!pasted.error||pasted.dirty||(!!draft.issueCount&&!pasted.accept);bottom.append(use,v8Button('返回修改整份原文',()=>v8Go('import'),'link','v8-main'));
+    }
+    function t13ImportedInfo(main){if(!state.parts.some(p=>p.imported))return;const warnings=t13ImportWarnings();main.append(v8Text('p','貼上織圖 · '+(warnings.length?'有 '+warnings.length+' 圈沒對上':'針數已核對')+'。3D 為示意，零件位置請看原織圖。','note'));const notes=state.parts.find(p=>p.imported)?.imported.notes;if(notes){const d=v8Text('details');d.append(v8Text('summary','原文備註'),v8Text('pre',notes));main.append(d);}}
+
+    const CUBE_CREDIT='織圖作者 CraftyBunnyBun，CC BY-SA 4.0，已改寫成本工具格式';
+    const CUBE_URL='https://www.craftybunnybun.com/cube-bunny-rabbit-amigurumi-pattern';
+    const CUBE_LICENSE='https://creativecommons.org/licenses/by-sa/4.0/';
+    const CUBE_NOTE='原頁允許販售成品，但須清楚標示 CraftyBunnyBun 為織圖設計者。已省略紅蘿蔔；3D 形狀與配件標記為示意。';
+    const FACE_SAFETY='給小小孩請改用縫線繡眼睛，不用塑膠眼睛。';
+    const BEE_FACE='蜜蜂：雙眼裝在主體第 7 與 8 圈之間，左右對稱，兩眼中心相隔約 5 針；先定位，塞棉前固定安全眼背扣，再塞棉及收口。'+FACE_SAFETY;
+    const CUBE_ASSEMBLY='方塊兔：主體填棉；鼻子在 R11–R12 之間的正面中央（依填棉可高一圈）。小於等於 15 mm 的眼睛在 R10–R11 之間，大於 15 mm 的眼睛與鼻同高；每眼距鼻約 2–3 針。先定位，安全眼鼻的背扣須在開口可操作且塞棉前固定，再完成填棉。四腳不填棉，縫在底部；雙耳不填棉，末端壓扁縫合，接在偏前的兩側，耳基橫跨 R4–R6；尾巴填棉並接在後方 R15。'+FACE_SAFETY;
+    function isCube(){return state.parts.some(p=>p.patternSource==='craftybunnybun-cube-v1');}
+    function t13Credit(main,selection=false){if(!(selection?v8.shape==='bunny':isCube()))return;const box=v8Text('div','','source-credit note');box.append(v8Text('p',CUBE_CREDIT),v8Text('p',CUBE_NOTE));for(const [label,url]of [['原織圖',CUBE_URL],['授權 CC BY-SA 4.0',CUBE_LICENSE]]){const a=v8Text('a',label+' ↗','link');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.style.cssText='display:flex;align-items:center;min-height:48px;margin-top:8px';box.append(a);}main.append(box);}
+    function t13CubeTopology(compiled){if(compiled.part.shapeType!=='cube-bunny'||compiled.part.patternSource!=='craftybunnybun-cube-v1')return compiled;const ys=[7,7,6.95,6.9,6.8,6.6,6.2,5.6,5,4.4,3.8,3.2,2.6,2,1.4,.8,.5],rs=[.5,1.4,2.2,2.9,3.5,3.9,3.8,3.8,3.8,3.8,3.8,3.8,3.8,3.3,2.6,1.8,.8];
+      compiled.roundMeta.forEach((m,i)=>{m.y=ys[i]??.5;m.radius=rs[i]??.8;});
+      const curve=[];let distance=0;for(let i=0;i<=512;i++){const angle=i/512*Math.PI*2+Math.PI/4,c=Math.cos(angle),z=Math.sin(angle),v={x:Math.sign(c)*Math.sqrt(Math.abs(c)),z:Math.sign(z)*Math.sqrt(Math.abs(z)),distance};if(i)distance+=Math.hypot(v.x-curve[i-1].x,v.z-curve[i-1].z);v.distance=distance;curve.push(v);}
+      for(const n of compiled.nodes){const r=n.round,m=compiled.roundMeta[r],d=n.idx/n.roundSize*distance;let i=1;while(i<512&&curve[i].distance<d)i++;const a=curve[i-1],b=curve[i],t=(d-a.distance)/(b.distance-a.distance),x=a.x+(b.x-a.x)*t,z=a.z+(b.z-a.z)*t;n.pos.set(x*m.radius,m.y,z*m.radius);n.T.set(b.x-a.x,0,b.z-a.z).normalize();n.B.set(0,-1,0);n.N.set(n.T.z,r<6?.65:r>12?-.5:0,-n.T.x).normalize();n.radius=m.radius;n.theta=Math.atan2(z,x);}return compiled;}
+    function t13PositionCube(){if(!isCube())return;for(const cp of state.compiledParts){const role=cp.part.cubeRole;if(!role||role==='body')continue;const g=cp.group,h=cp.roundMeta.at(-1)?.y||1;if(role.startsWith('ear')){const sign=role==='earL'?-1:1;g.scale.set(.48,.62,.8);g.rotation.z=Math.PI-sign*.12;g.position.set(sign*2.3,7.0+h*.62,1.0);}else if(role.startsWith('leg')){const ix=Number(role.slice(3));g.scale.set(.8,.38,1);g.position.set(ix%2?2.4:-2.4,.15,ix<2?3.0:-2.6);}else if(role==='tail'){g.scale.set(.85,.85,.85);g.position.set(0,.5,-4);}}}
+    function t13AddFaces(){for(const cp of state.compiledParts){const cube=cp.part.cubeRole==='body'&&cp.part.patternSource==='craftybunnybun-cube-v1',bee=cp.part.id==='body'&&state.parts.some(p=>p.id==='wingL')&&!cp.part.imported;if(!cube&&!bee)continue;const marker=new THREE.Group();marker.userData.fromStep=cp.stepOffset+(cube?11:8);marker.userData.accessory=true;
+        const mat=new THREE.MeshStandardMaterial({color:0x111111,roughness:.3,metalness:.05});const add=(x,y,z,r,color)=>{const mesh=new THREE.Mesh(new THREE.SphereGeometry(r,16,12),color?new THREE.MeshStandardMaterial({color,roughness:.7}):mat);mesh.position.set(x,y,z);mesh.scale.z=.55;marker.add(mesh);};
+        if(cube){add(-1.85,4.1,4.05,.46);add(1.85,4.1,4.05,.46);add(0,3.5,4.15,.32,0xE48DAC);}else{const a=cp.roundMeta[6],b=cp.roundMeta[7];if(!a||!b)continue;const radius=(a.radius+b.radius)/2,theta=5*Math.PI/Math.max(1,b.produce);for(const sign of [-1,1])add(sign*Math.sin(theta)*radius,(a.y+b.y)/2+.2,Math.cos(theta)*radius+.35,.60);}
+        cp.group.add(marker);cp.faceMarker=marker;}}
+    function t13FaceVisibility(){for(const cp of state.compiledParts)if(cp.faceMarker)cp.faceMarker.visible=state.visibleStep>=cp.faceMarker.userData.fromStep;}
+
+    const v8={ready:false,route:'home',returnTo:'home',shape:'pear',hook:'3.0',lesson:'sc',thumbs:{},heights:{},busy:false};
+    const V8_NAMES={pear:'梨子',bee:'蜜蜂',mushroom:'蘑菇',bunny:'方塊兔',vase:'花瓶'};
+    const V8_LESSONS={
+      ring:{name:'環形起針',steps:['把線繞成可調整的圈，保留線尾；用手固定交叉處。','鉤針伸入圈內，勾工作線拉出線圈，再鉤一個鎖針固定；這個鎖針不算短針。','依第一圈指定數量，繞住線圈與線尾鉤短針。','確認針數後拉線尾收緊中心，第一針放記號圈；依織圖繼續下一圈。'],source:'https://www.planetjune.com/blog/amigurumi-help/how-to-crochet-a-magic-ring/'},
+      sc:{name:'短針',steps:['從前往後，把鉤針插入上一圈針目頂端的兩條線下方。','繞線，從針目拉出線圈；鉤針上現在有兩個圈。','再次繞線，一次穿過鉤針上的兩個圈。','鉤針剩一個圈，完成一個短針；移到下一個針目。'],source:'https://www.lionbrand.com/pages/learn-glossary-sc'},
+      inc:{name:'加針',steps:['找到織圖指定的下一個針目，先鉤一個完整短針。','先不要移到下一針，再把鉤針插入剛才同一個針目。','在同一個位置再鉤一個短針。','原本一個針目變成兩針；本工具的 inc 指短針加針。'],source:'https://www.lionbrand.com/pages/how-to-crochet-increasing-decreasing'},
+      invdec:{name:'隱形減針',steps:['鉤針穿入下一針的前半針，再穿入再下一針的前半針；此時先不繞線拉圈。','繞線，一次拉過這兩個前半針。','再次繞線，拉過鉤針上剩下的兩個圈。','兩針合成一針；適合正面朝外、連續圈鉤的短針玩偶。'],source:'https://www.planetjune.com/blog/amigurumi-help/how-to-crochet-an-invisible-decrease/'},
+      finish:{name:'收尾',steps:['依作品決定保留開口或束口；需填棉的主體先完成填棉。','剪線並留足夠尾線，把尾線拉過最後線圈固定；需要縫合的零件保留線尾。','封閉小孔時，尾線穿入縫針，依序穿過末圈各針前半針，再拉緊。','把線尾帶入作品內藏好；花瓶口要保持開放，不做束口。'],source:'https://www.planetjune.com/blog/amigurumi-help/ultimate-finish-for-amigurumi/'},
+      sew:{name:'縫合',steps:['依組裝表把配件放在主體指定圈與針位，先固定位置並檢查左右。','縫針穿上配件線尾，從配件與主體交界外側穿入主體。','在配件覆蓋範圍內穿出，再穿過配件邊緣下一針的兩條線。','沿邊緣重複並適度收緊，避免拉變形；確認牢固後固定及藏線。'],source:'https://www.planetjune.com/blog/joining-amigurumi/'}
+    };
+    Object.assign(V8_LESSONS,{
+      dec:{name:'短針減針',steps:['鉤針穿過下一針的兩條頂線，繞線拉出一個圈。','再穿過再下一針的兩條頂線，繞線拉出一個圈。','鉤針上有三個圈；繞線，一次拉過三個圈。','兩個針目合成一針。這是一般短針減針；invdec 則使用前半針。']},
+      hdc:{name:'中長針',steps:['先繞線一次，再把鉤針插入指定針目。','繞線，從針目拉出一個圈。','此時鉤針上有三個圈，再繞線。','一次拉過三個圈，完成一針中長針。']},
+      dc:{name:'長針',steps:['先繞線一次，再把鉤針插入指定針目。','繞線，從針目拉出一個圈；鉤針上有三個圈。','繞線，先拉過前兩個圈。','再繞線，拉過剩下兩個圈，完成一針長針。']},
+      ch:{name:'鎖針',steps:['鉤針上先保留一個工作線圈。','用鉤針勾住工作線。','把工作線拉過鉤針上的圈，完成一針鎖針。','依指定數量重複；鎖針不插入上一圈的針目。']},
+      sl:{name:'引拔針',steps:['鉤針插入指定的下一個針目。','繞線，從針目拉出一個圈。','直接把這個新線圈拉過鉤針上原本的圈。','完成一針引拔針；不要再額外繞線鉤短針。']}
+    });
+    Object.assign(V8_LESSONS,{trinc:{name:'三針加針',steps:['在指定針目先鉤一針短針。','不換針目，同一針目再鉤一針短針。','仍在同一針目，再鉤第三針短針。','一個針目產生三針；完成後才移到下一針目。']},trdec:{name:'三針併一針',steps:['穿過下一針，繞線拉出一圈，先不收完。','穿過第二針，繞線拉出一圈。','穿過第三針，繞線拉出一圈；鉤針上共有四個圈。','繞線，一次拉過四圈，三個針目合成一針。']}});
+    const V8_VIDEOS={
+      ring:{channel:'泰瑞鉤針娃娃 - Amigurumi by TC',url:'https://www.youtube.com/watch?v=82WF4_y1dyE',note:'00:05 起示範環形起針；本工具接續連續圈鉤。'},
+      inc:{channel:'泰瑞鉤針娃娃 - Amigurumi by TC',url:'https://www.youtube.com/watch?v=82WF4_y1dyE&t=316s',note:'05:16 起示範同一針目鉤兩針短針。'},
+      sc:{channel:"Eveline's Crochet",url:'https://www.youtube.com/watch?v=0klKONVSh7k&t=325s',note:'05:25 起看短針操作。影片另含往返鉤、引拔接圈；本工具未寫出的起立針與引拔針不用另加。'},
+      finish:{channel:'GoLai勾來手作',url:'https://www.youtube.com/watch?v=2OeX20AJu_o',note:'示範平面織片收尾、藏線；玩偶束口請看下方文字來源。'},
+      sew:{channel:'TOMO TOMO',url:'https://www.youtube.com/watch?v=2sniwl5rIw4&t=240s',note:'04:00 附近示範配件縫合；本作品的位置依組裝表。'}
+    };
+
+    // Presentation-only reader. Reject unrecognised text; the original parser remains authoritative.
+    function v8PlainRound(raw,first=false){
+      const fallback={ok:false,text:'原寫法：'+raw,lessons:[],consume:null,produce:null};
+      try{
+        const canonical={SC:'sc',X:'sc',INC:'inc',V:'inc',INVDEC:'invdec',TRINC:'trinc',TRDEC:'trdec',DEC:'dec',A:'dec',HDC:'hdc',T:'hdc',DC:'dc',F:'dc',CH:'ch',SL:'sl'};
+        let line=raw.trim().replace(/^(R\d+(?:[-–]R?\d+)?)\s*[:：]\s*/i,'').replace(/\(\d+\)\s*$/,'').trim();
+        const colors=line.match(/@?#[0-9a-fA-F]{6}/g)||[];
+        line=line.replace(/@?#[0-9a-fA-F]{6}/g,'').replace(/（|\[/g,'(').replace(/）|\]/g,')').replace(/[，、+]/g,',').replace(/×/g,'*').toUpperCase();
+        const tokens=line.match(/[A-Z]+|\d+|[(),*]|\S/g)||[];let at=0;
+        const number=()=>{const n=Number(tokens[at++]);if(!Number.isInteger(n)||n<1||n>200)throw Error();return n;};
+        function sequence(depth=0){if(depth>8)throw Error();const nodes=[];while(at<tokens.length&&tokens[at]!==')'){
+          if(tokens[at]===','){at++;continue;}
+          let count=1,prefix=false;if(/^\d+$/.test(tokens[at])){count=number();prefix=true;if(tokens[at]==='*')at++;}
+          if(tokens[at]==='('){at++;const children=sequence(depth+1);if(tokens[at++]!==')'||!children.length)throw Error();if(!prefix){if(tokens[at]==='*')at++;if(/^\d+$/.test(tokens[at]))count=number();}if(count>120)throw Error();nodes.push({children,count});}
+          else{const sym=tokens[at++];if(!canonical[sym])throw Error();if(tokens[at]==='*'){at++;count*=number();}else if(!prefix&&/^\d+$/.test(tokens[at]))count=number();if(count>200)throw Error();nodes.push({sym:canonical[sym],count});}
+        }return nodes;}
+        const nodes=sequence();if(at!==tokens.length||!nodes.length)throw Error();
+        const flat=[];function expand(nodes){for(const n of nodes)for(let k=0;k<n.count;k++){if(n.children)expand(n.children);else flat.push(n.sym);if(flat.length>600)throw Error();}}expand(nodes);
+        const parsed=parseRoundString(raw,'#FFFFFF');if(flat.length!==parsed.ops.length||flat.some((s,i)=>s!==canonical[parsed.ops[i].sym]))throw Error();
+        const units={trinc:[1,3],trdec:[3,1],sc:[1,1],inc:[1,2],invdec:[2,1],dec:[2,1],hdc:[1,1],dc:[1,1],ch:[0,1],sl:[1,1]};
+        const consume=flat.reduce((sum,s)=>sum+units[s][0],0),produce=flat.reduce((sum,s)=>sum+units[s][1],0);
+        if(consume!==parsed.consume||produce!==parsed.produce)throw Error();
+        // A first round other than all short stitches needs an explicit foundation: do not infer it.
+        if(first&&flat.some(s=>s!=='sc'))throw Error();
+        function words(nodes){return nodes.map(n=>{if(n.children)return '重複 '+n.count+' 次：【'+words(n.children)+'】';const count=n.count;
+          if(n.sym==='trinc')return '接下來 '+count+' 個針目，每個鉤 3 針短針（三針加針）。';if(n.sym==='trdec')return '接下來每 3 個針目合鉤成 1 針，做 '+count+' 次（三針併一針）。';if(n.sym==='sc')return count===1?'下一個針目鉤 1 針短針。':'接下來 '+count+' 個針目，每個鉤 1 針短針。';
+          if(n.sym==='inc')return count===1?'下一個針目鉤 2 針短針（加針）。':'接下來 '+count+' 個針目，每個鉤 2 針短針（加針）。';
+          if(n.sym==='invdec'||n.sym==='dec')return '接下來每 2 個針目合鉤成 1 針'+(n.sym==='invdec'?'（只鉤前半針的隱形減針）':'（短針減針）')+'，做 '+count+' 次。';
+          if(n.sym==='ch')return '連續鉤 '+count+' 針鎖針，不用上一圈的針目。';
+          return '接下來 '+count+' 個針目，每個鉤 1 針'+({hdc:'中長針',dc:'長針',sl:'引拔針'}[n.sym])+'。';
+        }).join('');}
+        const color=colors.length?'本圈用線色 '+parsed.color+'。':'';
+        const text=color+(first?'先做環形起針，在環內鉤 '+produce+' 針短針，再拉緊線尾。':words(nodes))+'這圈共 '+produce+' 針。';
+        const lessons=[...(first?['ring']:[]),...['sc','inc','invdec','dec','hdc','dc','ch','sl','trinc','trdec'].filter(s=>flat.includes(s))];
+        return {ok:true,text,lessons,consume,produce};
+      }catch{return fallback;}
+    }
+    function v8WorkName(){if(!isCube()&&v8Shape()==='bunny')return '小兔（舊款）';return V8_NAMES[v8Shape()]||'自訂作品';}
+    function v8Time(stitches,rate){const minutes=Math.max(5,Math.ceil(stitches/rate/5)*5),hours=Math.floor(minutes/60),rest=minutes%60;return (hours?hours+' 小時':'')+(rest?(hours?' ':'')+rest+' 分鐘':'');}
+
+    function v8Image(step=state.totalSteps){
+      const oldStep=state.visibleStep,oldAspect=camera.aspect,oldPos=camera.position.clone(),oldQ=camera.quaternion.clone(),size=renderer.getSize(new THREE.Vector2());
+      const visible=scene.children.filter(o=>o.isMesh||o===gridHelper).map(o=>[o,o.visible]);visible.forEach(([o])=>o.visible=false);
+      state.visibleStep=step;applyGrowthVisibility();rootGroup.updateMatrixWorld(true);
+      const box=new THREE.Box3();state.compiledParts.forEach(cp=>cp.roundMeshes.filter(m=>m.visible).forEach(m=>box.expandByObject(m)));if(box.isEmpty())box.setFromCenterAndSize(new THREE.Vector3(0,2,0),new THREE.Vector3(4,4,4));const dims=box.getSize(new THREE.Vector3()),center=box.getCenter(new THREE.Vector3());
+      renderer.setSize(320,300,false);camera.aspect=320/300;camera.updateProjectionMatrix();
+      const d=Math.max(dims.y,dims.x/1.066,4)*1.85;camera.position.set(center.x+d*.16,center.y+d*.08,center.z+d);camera.lookAt(center);renderer.render(scene,camera);
+      const url=renderer.domElement.toDataURL('image/webp',.74);
+      state.visibleStep=oldStep;applyGrowthVisibility();visible.forEach(([o,v])=>o.visible=v);camera.aspect=oldAspect;camera.position.copy(oldPos);camera.quaternion.copy(oldQ);camera.updateProjectionMatrix();renderer.setSize(size.x,size.y,false);return url;
+    }
+    function v8Metrics(){const box=new THREE.Box3().setFromObject(rootGroup),size=box.getSize(new THREE.Vector3()),spec=HOOK_SPECS[state.hookSize]||HOOK_SPECS['3.0'];let stitches=0,yarn=0;state.compiledParts.forEach(cp=>cp.nodes.forEach(n=>{stitches++;yarn+=n.yarn}));return {height:size.y*spec.cm*1.05,metres:yarn*spec.yarnM,grams:yarn*spec.yarnM*spec.gPerM,minutes:Math.max(5,Math.round(stitches/18)),stitches};}
+    function v8PresetImages(){const old={parts:state.parts,activePartId:state.activePartId,checkedRounds:state.checkedRounds,presetKey:state.presetKey,workId:state.workId,visibleStep:state.visibleStep};v8.busy=true;for(const key of Object.keys(PRESETS)){state.parts=JSON.parse(JSON.stringify(PRESETS[key].parts));state.activePartId=state.parts[0].id;state.checkedRounds=new Set();rebuildProject(true,true);v8.thumbs[key]=v8Image();v8.heights[key]=new THREE.Box3().setFromObject(rootGroup).getSize(new THREE.Vector3()).y;}Object.assign(state,old);rebuildProject(true,true);v8.busy=false;}
+    function v8Shape(){if(isCube())return 'bunny';const ids=state.parts.map(p=>p.id);return ids.includes('pear')?'pear':ids.includes('wingL')?'bee':ids.includes('cap')?'mushroom':ids.includes('earL')?'bunny':ids.includes('vase')?'vase':null;}
+    function v8New(){archiveWork();state.parts=JSON.parse(JSON.stringify(PRESETS[v8.shape].parts));state.workId='new-'+v8.shape+'-'+Date.now();state.presetKey=v8.shape;state.activePartId=state.parts[0].id;state.activeRoundIdx=0;state.checkedRounds=new Set();state.undoStack=[];state.hookSize=v8.hook;document.getElementById('hook-select').value=v8.hook;follow.part=state.parts[0].id;follow.round=0;follow.count=0;follow.editBefore=null;state.isPlaying=false;state.autoRotate=false;rebuildProject(true,true);saveFollow();v8Go('prepare');}
+    function v8Go(route){v8.route=route;document.body.classList.toggle('v8-advanced',route==='advanced');if(route!=='follow'&&follow.mode)setFollow(false);if(route==='follow')setFollow(true);v8Render();window.scrollTo(0,0);}
+    function v8Button(label,fn,cls='secondary',id){const b=document.createElement('button');b.type='button';b.textContent=label;b.className=cls;if(id)b.id=id;b.onclick=fn;return b;}
+    function v8Text(tag,text,cls=''){const el=document.createElement(tag);el.textContent=text;el.className=cls;return el;}
+    function v8Photo(url,alt){const img=document.createElement('img');img.src=url;img.alt=alt;return img;}
+    function v8Shell(title,rail){const root=document.getElementById('v8-app');root.replaceChildren();const top=v8Text('nav','','top');top.append(v8Button(v8.route==='home'?'鉤一個':'‹ 返回',()=>v8Go(v8.route==='lesson'?v8.returnTo:'home'),'link','v8-back'),v8Button('進階',()=>v8Go('advanced'),'link','v8-advanced'));root.append(top);const main=v8Text('section','','v8-content');if(rail){const r=v8Text('div','','rail');r.append(v8Text('strong',rail),v8Text('span','選造型　／　準備　／　跟鉤'));main.append(r)}if(title)main.append(v8Text('h1',title));root.append(main);const bottom=v8Text('footer','','bottom');root.append(bottom);return {root,main,bottom};}
+    function v8Learn(key){v8.returnTo=v8.route;v8.lesson=key;v8Go('lesson');}
+    function v8Render(){if(!v8.ready)return;
+      if(v8.route==='import'||v8.route==='import-check'){t13RenderImport();return;}if(v8.route==='follow'){v8RefreshFollow();return;}
+      const hasProgress=state.checkedRounds.size>0||follow.count>0;
+      if(v8.route==='home'){const {main,bottom}=v8Shell(hasProgress?'接著鉤，\n一次完成一圈。':'從一個外形，\n開始鉤。');main.querySelector('h1').style.whiteSpace='pre-line';main.append(v8Text('p',hasProgress?'從上次的位置繼續。':'選外形，準備材料，再一次鉤一圈。','muted'));const hero=v8Text('div','','hero'),label=v8Text('div');label.append(v8Text('div',hasProgress?'已完成圈數':'從這裡開始','label'),v8Text('div',hasProgress?String(state.checkedRounds.size).padStart(2,'0'):'01','big'),v8Text('div',hasProgress?'／'+state.totalSteps+' 圈':'選一個外形','label'));hero.append(label,v8Photo(v8Image(), '目前作品完整模型'));main.append(hero);main.append(v8Text('h2',(state.workId||state.presetKey||'').startsWith('legacy-')?'舊作品 · '+v8WorkName():v8WorkName()));main.append(v8Text('p','約略高度 '+v8Metrics().height.toFixed(1)+' 公分 · 尚未實體試鉤','muted'));
+        const works=v8Text('details'),summary=v8Text('summary','我的作品');works.append(summary);refreshWorkOptions();const select=document.getElementById('saved-works').cloneNode(true);select.id='v8-works';select.onchange=()=>{loadPreset(select.value);v8Render();};works.append(select);main.append(works);
+        bottom.append(v8Button(hasProgress?'繼續上次 →':'做一個新的 →',()=>hasProgress?v8Go('follow'):v8Go('select'),'primary','v8-main'));if(hasProgress)bottom.append(v8Button('＋ 做一個新的',()=>v8Go('select')));bottom.append(v8Button('學針法',()=>v8Learn('sc'),'link'));return;
+      }
+      if(v8.route==='select'){const {main,bottom}=v8Shell('先選一個外形。','01');main.append(v8Text('p','點選圖片，再選約略完成高度。','muted'));const grid=v8Text('div','','grid');for(const [key,name]of Object.entries(V8_NAMES)){const b=v8Button('',()=>{v8.shape=key;v8Render()},'tile'+(key===v8.shape?' selected':''));b.dataset.shape=key;b.setAttribute('aria-pressed',String(key===v8.shape));b.append(v8Photo(v8.thumbs[key],name+'模型'),document.createTextNode(name));if(key===v8.shape)b.append(v8Text('span','✓','tick'));grid.append(b)}const actions=v8Text('div','','sizes');actions.append(v8Button('自己畫',()=>{document.getElementById('btn-open-sketch').click()},'tile','v8-draw'));actions.append(v8Button('貼上織圖',()=>{pasted.error='';v8Go('import')},'tile','v8-paste'));main.append(grid,actions,v8Text('p','文字織圖最準；照片先用手機文字辨識。符號圖目前看不懂。別人的織圖僅存本機，請勿公開轉傳。','note'),v8Text('h2','約略完成高度'));const sizes=v8Text('div','','sizes');for(const hook of ['2.5','3.0','5.0']){const cm=v8.heights[v8.shape]*HOOK_SPECS[hook].cm*1.05;const b=v8Button('約 '+cm.toFixed(1)+' 公分',()=>{v8.hook=hook;v8Render()},hook===v8.hook?'selected':'');b.dataset.hook=hook;b.setAttribute('aria-pressed',String(hook===v8.hook));sizes.append(b)}main.append(sizes,v8Text('p','同一份織圖，靠線材與鉤針改變大小；目前建議 '+v8.hook+' mm，請配合線標與試片。線粗無法由模型確定。','note'));t13Credit(main,true);bottom.append(v8Button('下一步：準備材料 →',v8New,'primary','v8-main'));return;}
+      if(v8.route==='prepare'){const {main,bottom}=v8Shell('準備好，再開始。','02'),m=v8Metrics();main.append(v8Text('p',v8WorkName()+' · 約 '+m.height.toFixed(1)+' 公分','muted'));const colors=new Set(state.compiledParts.flatMap(p=>p.nodes.map(n=>n.color)));const items=[['毛線',colors.size+' 色；約 '+m.metres.toFixed(1)+' m／'+m.grams.toFixed(0)+' g。線粗依線標搭配鉤針。'],['鉤針',state.hookSize+' mm；以線標與試片為準。'],['填充棉',v8Shape()==='vase'?'花瓶不預設填棉；非盛水容器。':'主體少量分次填入；重量待試鉤。'],['記號圈與縫針','準備記號圈、縫針與剪刀；配件需縫合。']];items.forEach(([name,desc],i)=>{const row=v8Text('div','','material'),body=v8Text('div');body.append(v8Text('b',name),v8Text('p',desc));row.append(v8Text('span','0'+(i+1)),body);main.append(row)});t13ImportedInfo(main);t13Credit(main);if(isCube())main.append(v8Text('p',CUBE_ASSEMBLY,'note'));if(v8Shape()==='bee')main.append(v8Text('p',BEE_FACE,'note'));const time=v8Text('div','','time');time.append(v8Text('strong','新手約 '+v8Time(m.stitches,5)+'\n熟手約 '+v8Time(m.stitches,18)),v8Text('p','估算假設：新手每分鐘 5 針、熟手每分鐘 18 針，向上取至 5 分鐘；不含組裝，未實測。','muted'));main.append(time);bottom.append(v8Button('材料備齊，開始跟鉤 →',()=>v8Go('follow'),'primary','v8-main'));return;}
+      if(v8.route==='lesson'){const lesson=V8_LESSONS[v8.lesson],{main,bottom}=v8Shell(lesson.name+'，分 4 步。');const tabs=v8Text('div','','lesson-tabs');for(const [key,l]of Object.entries(V8_LESSONS))tabs.append(v8Button(l.name,()=>{v8.lesson=key;v8Render()},key===v8.lesson?'selected':''));const menu=v8Text('details');menu.append(v8Text('summary','更換針法'),tabs);main.append(menu);const list=v8Text('ol','','steps');lesson.steps.forEach((text,i)=>{const li=v8Text('li');li.append(v8Text('b','0'+(i+1)),v8Text('span',text));list.append(li)});main.append(list);const video=v8Text('div','','video');const verified=V8_VIDEOS[v8.lesson];if(verified){const a=v8Text('a','教學影片：'+verified.channel+' ↗','link');a.href=verified.url;a.target='_blank';a.rel='noopener noreferrer';video.append(a,v8Text('p',verified.note,'muted'));}main.append(video);if(lesson.source){const source=v8Text('a','文字核對來源 ↗','link');source.href=lesson.source;source.target='_blank';source.rel='noopener noreferrer';video.append(source);}if(!video.childElementCount)video.remove();bottom.append(v8Button(v8.returnTo==='follow'?'回到第 '+(follow.round+1)+' 圈 →':'回到首頁 →',()=>v8Go(v8.returnTo),'primary','v8-main'));return;}
+      if(v8.route==='advanced'){v8Shell('');document.getElementById('v8-app').querySelector('.v8-content').remove();document.getElementById('v8-app').querySelector('.bottom').remove();const top=document.getElementById('v8-app').querySelector('.top');top.lastChild.remove();top.append(v8Button('設定／匯出',()=>document.getElementById('btn-open-settings').click(),'link'),v8Button('自己畫／照片',()=>document.getElementById('btn-open-sketch').click(),'link'));resizeViewport();state.visibleStep=state.totalSteps;applyGrowthVisibility();camCtrl.autoFrame();camCtrl.radius=camCtrl.tRadius;camCtrl.target.copy(camCtrl.tTarget);camCtrl.update();renderer.render(scene,camera);return;}
+    }
+    function v8RefreshFollow(){if(!v8.ready||v8.busy)return;const p=state.parts.find(p=>p.id===follow.part)||state.parts[0],i=follow.round,m=parseRoundString(p.rounds[i],p.color),all=state.parts.every(p=>p.rounds.every((_,i)=>state.checkedRounds.has(p.id+':'+i)));const {main,bottom}=v8Shell(all?'接著，組裝作品。':'','03');main.append(v8Text('p','現在鉤 '+partLabel(p)+' · 第 '+(state.parts.indexOf(p)+1)+'／'+state.parts.length+' 個零件','muted'));
+      if(p.imported){const problems=t13ImportIssues(p,i);if(problems.length)main.append(v8Text('p','本圈需核對：'+problems.join('；'),'import-error'));main.append(v8Text('p','零件位置請看原織圖。','note'));}if(isCube()||v8Shape()==='bee')main.append(v8Text('p',isCube()?'3D 為示意；眼鼻位置與組裝見材料頁。':BEE_FACE,'note'));if(all){t13ImportedInfo(main);t13Credit(main);if(isCube()||v8Shape()==='bee')main.append(v8Text('p',isCube()?CUBE_ASSEMBLY:BEE_FACE,'note'));main.append(v8Text('p','一般做法 · 尚待實體試鉤確認','note'));const list=v8Text('ol','','steps');const key=v8Shape(),extra={pear:'主體收口前填棉；末圈尾線收緊，葉片壓扁不填棉。',bee:'兩片翅膀壓扁不填棉，主體收口前填棉；依記號圈核對黃黑換色。',mushroom:'傘由中央下側向外增加，再向頂端收小；柄頂與傘起針中央對齊。',bunny:'兩耳直立，先比對正面左右位置再固定；螺旋圈的高度差需手動對齊。',vase:'瓶口保持開放，底部起針環收緊；不預設填棉，非盛水容器。'};const steps=[isCube()?CUBE_ASSEMBLY:extra[key]||'先依零件表核對位置與方向。',...state.parts.filter(p=>p.attach).map(p=>partLabel(p)+'：'+assemblyText(p)),'跨鄰近數針縫牢配件，最後固定與藏線；縫合範圍、填棉量待試鉤。'];steps.forEach((s,i)=>{const li=v8Text('li');li.append(v8Text('b',String(i+1).padStart(2,'0')),v8Text('span',s));list.append(li)});main.append(list,v8Button('看縫合與收尾',()=>v8Learn('sew'),'link'));bottom.append(v8Button('回到我的作品 →',()=>v8Go('home'),'primary','v8-main'));return;}
+      const heading=v8Text('div','','followhead');heading.append(v8Text('span','第'),v8Text('strong',String(i+1).padStart(2,'0'),'big'),v8Text('span','圈／共 '+p.rounds.length+' 圈','muted'));main.append(heading);const model=v8Text('div','','model');model.append(v8Text('p','鉤完這圈會長這樣','muted'),v8Photo(v8Image((state.compiledParts.find(c=>c.part.id===p.id)?.stepOffset||0)+i+1),'鉤完這圈後的模型預覽'));main.append(model);
+      let ring=i===0;if(p.imported&&i===0){try{ring=readImportRound(p.imported.rows[0].raw,0,p.imported.units).foundation;}catch{ring=false;}if(!ring)main.append(v8Text('p','起針方式請依原織圖；此處不代為假設環形起針。','note'));}let plain=v8PlainRound(p.rounds[i],ring);if(p.imported){const original=p.imported.rows[i];if(original&&original.canonical===p.rounds[i]){const m=original.raw.normalize('NFKC').match(/(?:^|:)\s*\(([^()]+)\)\s*[*x×]\s*(\d+)\s*(?:\(\d+\))?\s*$/i);if(m){try{const inner=readImportRound(m[1],0,p.imported.units),n=Number(m[2]),short=v8PlainRound(inner.canonical,false);if(n>0&&n<=120&&!inner.issues.length&&short.ok&&short.consume*n===plain.consume&&short.produce*n===plain.produce){plain={...plain,text:'重複 '+n+' 次：【'+short.text.replace(/這圈共.*$/,'')+'】這圈共 '+plain.produce+' 針。'};}}catch{}}}}main.append(v8Text('p',plain.text,'instruction'));
+      main.append(v8Text('p','標準寫法：'+p.rounds[i],'standard muted'));
+      const actions=v8Text('div','','stitch-actions');plain.lessons.forEach(lesson=>actions.append(v8Button(V8_LESSONS[lesson].name+' · 看做法 ↗',()=>v8Learn(lesson),'action')));main.append(actions);
+      const counter=v8Text('div','','counter');counter.append(v8Button('−',()=>document.getElementById('follow-minus').click(),'', 'v8-minus'),v8Text('strong',follow.count+'／'+m.produce+' 針'),v8Button('＋',()=>document.getElementById('follow-plus').click(),'', 'v8-plus'));main.append(counter);
+      const tools=v8Text('div','','tools'),label=v8Text('label'),check=document.createElement('input');check.type='checkbox';check.checked=follow.wantLock;check.onchange=()=>{const old=document.getElementById('follow-wake');old.checked=check.checked;old.dispatchEvent(new Event('change'));setTimeout(()=>{note.textContent=document.getElementById('follow-wake-note').textContent},100)};label.append(check,document.createTextNode('螢幕常亮'));tools.append(label,v8Button('上一圈',()=>document.getElementById('follow-back').click(),'link'));main.append(tools);const note=v8Text('p',document.getElementById('follow-wake-note').textContent,'muted');main.append(note);
+      bottom.append(v8Button('這圈完成 →',()=>document.getElementById('follow-next').click(),'primary','v8-main'));}
+    function initV8(){
+      state.autoRotate=false;state.isPlaying=false;scene.children.filter(o=>o.isMesh||o===gridHelper).forEach(o=>o.visible=false);
+      gridHelper.clear();gridHelper.add(new THREE.GridHelper(30,30,0xA8B8CA,0xE5EEF8));const app=document.createElement('main');app.id='v8-app';document.body.prepend(app);v8PresetImages();v8.ready=true;setFollow(false);v8Go('home');
+      const imageButton=v8Button('匯出模型圖片 PNG',()=>{renderer.render(scene,camera);const a=document.createElement('a');a.download='crochet3d-v8.png';a.href=renderer.domElement.toDataURL('image/png');a.click()},'g-btn');document.getElementById('btn-export-obj').parentElement.append(imageButton);
+      if(window.__crochet)Object.assign(window.__crochet,{v8,v8Go,v8New,v8Image,migrateV8,v8Metrics,followJump,camCtrl,v8PlainRound,v8WorkName,v8Time,pasted,parseImport,readImportRound,t13ConfirmImport,t13Reparse,t13ImportIssues,isCube,t13FaceVisibility,CUBE_CREDIT,CUBE_ASSEMBLY,BEE_FACE});
+    }
+
     // Boot
+    migrateV8();
     initThree();
     initSketchStudio();
     bindEvents();
     if (!loadSavedProject()) loadPreset('pear');
     initFollow();
+    initV8();
     requestAnimationFrame(animate);
   </script>
 </body>
