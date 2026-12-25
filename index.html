@@ -656,7 +656,34 @@ html{height:auto!important;min-height:100%;overflow:auto!important}body{height:a
 html,body{width:auto!important;min-width:0!important}
 </style><style id="t12-copy-style">
 #v8-app .instruction{font-size:22px;overflow-wrap:break-word}#v8-app .standard{font-size:16px;overflow-wrap:anywhere}#v8-app .stitch-actions{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}#v8-app .stitch-actions .action{width:auto;flex:1 1 140px;font-size:18px;min-height:48px;padding:8px}#v8-app .model{grid-template-columns:128px minmax(0,1fr)}#v8-app .model p{white-space:nowrap;font-size:16px;letter-spacing:0}#v8-app .time strong{font-size:24px;display:block;line-height:1.5;white-space:pre-line}
-</style><style id="t13-ui-style">#v8-app textarea,#v8-app input:not([type=checkbox]){display:block;width:100%;max-width:100%;font:16px/1.5 'Microsoft JhengHei',sans-serif;padding:10px;border:1px solid #A8B8CA;border-radius:3px;background:white;color:#151B24}#v8-app textarea{resize:vertical}#v8-app pre{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.5 sans-serif}#v8-app .import-row{border-top:1px solid #A8B8CA;padding:12px 0;overflow-wrap:anywhere}#v8-app .import-error{color:#9A241B;background:#FFF3ED;padding:10px;border-left:4px solid #9A241B;font-size:16px;overflow-wrap:anywhere}#v8-app .import-part{margin-top:20px}#v8-app .import-accept{display:flex;gap:10px;align-items:center;padding:12px 0;font-size:16px}#v8-app button:disabled{opacity:.5;cursor:not-allowed}#v8-app .grid{grid-template-columns:repeat(3,minmax(0,1fr))}#v8-app .source-credit{font-size:16px;overflow-wrap:anywhere}</style></head>
+</style><style id="t13-ui-style">#v8-app textarea,#v8-app input:not([type=checkbox]){display:block;width:100%;max-width:100%;font:16px/1.5 'Microsoft JhengHei',sans-serif;padding:10px;border:1px solid #A8B8CA;border-radius:3px;background:white;color:#151B24}#v8-app textarea{resize:vertical}#v8-app pre{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.5 sans-serif}#v8-app .import-row{border-top:1px solid #A8B8CA;padding:12px 0;overflow-wrap:anywhere}#v8-app .import-error{color:#9A241B;background:#FFF3ED;padding:10px;border-left:4px solid #9A241B;font-size:16px;overflow-wrap:anywhere}#v8-app .import-part{margin-top:20px}#v8-app .import-accept{display:flex;gap:10px;align-items:center;padding:12px 0;font-size:16px}#v8-app button:disabled{opacity:.5;cursor:not-allowed}#v8-app .grid{grid-template-columns:repeat(3,minmax(0,1fr))}#v8-app .source-credit{font-size:16px;overflow-wrap:anywhere}</style>
+<style id="t15-style">
+#v8-app .top button,#v8-app .link{min-height:44px}#v8-app .v8-content,#v8-app .bottom,#v8-app .top{max-width:1120px}
+#palette-popover{position:fixed!important;inset:50% auto auto 50%!important;transform:translate(-50%,-50%);width:min(360px,calc(100vw - 32px))!important;z-index:1000;background:#fff!important;padding:16px!important}#palette-popover button,#custom-color-picker{min-width:44px;min-height:44px}#palette-swatches{grid-template-columns:repeat(6,minmax(0,1fr))}#palette-swatches [aria-pressed=true]{outline:3px solid #144D88;outline-offset:2px}
+.round-row .chk-btn{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;flex:0 0 44px;font-size:24px!important;display:grid;place-items:center}.round-row{min-height:64px;height:auto!important;gap:8px!important}.round-row .count{flex-shrink:0;white-space:nowrap}#part-tabs{display:flex;overflow-x:auto;flex-wrap:nowrap;padding-right:24px}#part-tabs .g-tab{flex-shrink:0;white-space:nowrap}#part-tabs:after{content:'›';position:sticky;right:0;background:white;align-self:center;padding:8px}
+.pp-foot>div:last-child{display:flex;overflow-x:auto;justify-content:flex-start}.pp-foot>div:last-child>div{flex-wrap:nowrap!important}.pp-foot button{flex-shrink:0;min-height:44px}.pp-foot #edit-target span{display:none}#settings-drawer>div>div:first-child{flex-shrink:0;position:sticky;top:0;z-index:2}#btn-close-settings{min-width:44px;min-height:44px}#v8-app:has(#import-text) .bottom{position:sticky;bottom:var(--keyboard-gap,0px);background:white;z-index:20}
+@media(min-width:820px){#settings-drawer{right:auto!important;width:350px;background:white!important}body:has(#settings-drawer:not(.hidden)) #workspace{margin-left:350px}body:has(#settings-drawer:not(.hidden)) #viewport-pane{flex-basis:40%!important}}
+@media(max-width:819px){#tool-col{display:flex!important;flex-direction:row!important;top:8px!important;right:8px!important;left:auto!important;gap:4px!important}#tool-col button{min-width:44px!important;width:44px!important;min-height:44px!important;height:44px!important;font-size:12px!important}#viewport-pane{flex:0 0 30vh!important;max-height:40vh!important}#workspace{min-height:0!important}#pattern-pane{min-height:0!important}#pattern-list-wrap{min-height:240px;overflow:auto}#settings-drawer>div{max-width:none!important;width:100%!important}#settings-drawer{z-index:1000!important}.round-row{flex-wrap:wrap!important}.round-row .row-actions{margin-left:auto}.pp-foot{padding:6px!important}#v8-app .rail span{white-space:normal!important}}
+</style><style id="t15b-style">
+#divider-bar button,.g-tab,.tok-round{background:#fff!important;color:#144D88!important;border:1px solid #144D88!important;border-radius:3px!important;box-shadow:none!important}#divider-bar button{min-width:64px;min-height:44px}.round-row:not(.asm-row){display:grid!important;grid-template-columns:44px minmax(0,1fr) 96px;align-items:center;min-height:64px!important}.round-row .tok-count{white-space:nowrap;justify-self:end;font-size:14px!important}.round-row .row-body{overflow-wrap:anywhere}.round-row .row-acts{grid-column:2/4;justify-self:end}.round-row .chk-btn.is-checked{background:#144D88!important;color:white!important}#v8-app .link{min-width:44px}#pattern-list-wrap{overflow-x:hidden}.g-tab{min-height:44px}
+@media(max-width:819px){#viewport-pane{flex-basis:23vh!important}#pattern-pane .round-row span{font-size:14px!important}.round-row .row-acts{display:none!important}.round-row:not(.asm-row){min-height:56px!important}#pattern-list-wrap{min-height:280px}.pp-foot .g-btn{height:44px;min-height:44px!important}}
+</style><style>#tool-col{max-height:none!important;overflow:visible!important}#edit-target-label{border:0!important;border-radius:0!important;background:transparent!important;color:#144D88!important}.tok-count{align-self:center}#sketch-modal .sdemo-btn:before{content:"示範 · "}</style><style>.round-row:not(.asm-row) .row-body{white-space:nowrap;overflow-x:auto;overflow-y:hidden}.round-row:not(.asm-row){height:56px!important;min-height:56px!important}.round-row .row-acts{display:none!important}</style><style id="t15c-style">
+#three-container{position:absolute!important;inset:62px 0 80px!important;height:auto!important}#three-container canvas{width:100%!important;height:100%!important}#v8-app{max-width:1168px!important}#v8-app>.top,#v8-app>.v8-content,#v8-app>.bottom{width:100%;max-width:1120px!important}body.v8-advanced #v8-app{max-width:1440px!important;padding-inline:0}body.v8-advanced #v8-app>.top{max-width:none!important;padding-inline:16px}
+@media(min-width:1000px){#v8-app .v8-content{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:32px;align-content:start}#v8-app .v8-content>h1,#v8-app .v8-content>.rail{grid-column:1/-1}#v8-app[data-route=home] .hero{grid-column:1;grid-row:3/9}#v8-app[data-route=select] .grid{grid-column:1;grid-row:3/8}#v8-app[data-route=follow] .model{grid-column:1;grid-row:4/9;height:330px}#v8-app[data-route=follow] .model img{height:310px}#v8-app[data-route=import] .v8-content,#v8-app[data-route=import-check] .v8-content{display:block}}
+@media(max-width:819px){#viewport-pane{flex:0 0 34vh!important;max-height:40vh!important}#pattern-list-wrap{min-height:224px!important}#three-container{inset:54px 0 68px!important}.pp-foot #edit-target{display:none!important}#part-tabs .g-tab{padding:4px!important}#pattern-pane .pp-head{padding:4px!important}}
+#color-mask{display:none;position:fixed;inset:0;background:#15243566;z-index:999}body:has(#palette-popover:not(.hidden)) #color-mask{display:block}#palette-popover{padding-top:60px!important}#palette-popover>button{position:absolute;right:12px;top:8px}#palette-popover>div:first-of-type{position:absolute;left:16px;top:18px;width:calc(100% - 100px)}#palette-popover>div:first-of-type input{position:fixed;bottom:10px;right:16px}#current-color-label{font-size:14px;margin:12px 50px 0 0}#palette-swatches button{font-size:24px;font-weight:bold;text-shadow:0 0 2px white;color:#151B24}
+#settings-drawer,#settings-drawer>div,#settings-drawer>div>div{background:white!important;color:#151B24!important;border-color:#A8B8CA!important}#settings-drawer .g-ribbon,#settings-drawer .g-label,#settings-drawer .ribbon-wrap{background:white!important;border:0!important;box-shadow:none!important;color:#144D88!important;border-radius:0!important}#settings-drawer .g-ribbon:before,#settings-drawer .g-ribbon:after{display:none!important}#settings-drawer .g-outline{-webkit-text-stroke:0!important;text-shadow:none!important;color:#144D88!important}#settings-drawer button{background:#fff!important;color:#144D88!important;border:1px solid #144D88!important;border-radius:3px!important;box-shadow:none!important}#settings-drawer input,#settings-drawer select{accent-color:#144D88;border-color:#A8B8CA!important;background:#fff!important;color:#151B24!important}input[type=range]{accent-color:#144D88}input[type=range]::-webkit-slider-thumb{background:#144D88!important;border:1px solid #144D88!important;box-shadow:none!important}input[type=range]::-webkit-slider-runnable-track{background:#E5EEF8!important;border:1px solid #A8B8CA!important}input[type=checkbox]{accent-color:#144D88}#divider-bar .handle{background:#A8B8CA!important;border:0!important}.row-body{mask-image:linear-gradient(to right,#000 0%,#000 90%,transparent 100%)}
+</style><style>#settings-drawer div,#settings-drawer span{border-color:#A8B8CA!important;border-radius:3px!important;box-shadow:none!important}#settings-drawer .ribbon-wrap{border:0!important}#divider-bar>div{background:#A8B8CA!important;border:0!important;border-radius:2px!important}#settings-drawer input[type=range]::-webkit-slider-runnable-track,input[type=range]::-webkit-slider-runnable-track{height:6px!important}#v8-app[data-route=follow] .model{grid-template-columns:100px minmax(0,1fr)}</style><style>#settings-drawer *:before,#settings-drawer *:after{border-color:#A8B8CA!important;background-color:transparent!important}#settings-drawer .text-stage-muted{color:#4D5968!important}#growth-slider{border:0!important;background:transparent!important}</style><style id="t15d-style">
+input[type=range],#settings-drawer input[type=range]{height:44px!important;min-height:44px!important;background:transparent!important;border:0!important;padding:0!important}
+input[type=range]::-webkit-slider-runnable-track{height:6px!important;box-sizing:border-box!important;border:1px solid #A8B8CA!important;border-radius:3px!important;background:#E5EEF8!important}
+input[type=range]::-webkit-slider-thumb{box-sizing:border-box!important;width:22px!important;height:22px!important;margin-top:-9px!important;background:#144D88!important;border:1px solid #144D88!important;box-shadow:none!important}
+input[type=range]::-moz-range-track{height:6px;box-sizing:border-box;background:#E5EEF8;border:1px solid #A8B8CA;border-radius:3px}input[type=range]::-moz-range-thumb{box-sizing:border-box;width:22px;height:22px;background:#144D88;border:1px solid #144D88;box-shadow:none}
+#settings-drawer .vstyle-btn[aria-pressed=true],#btn-autorotate[aria-pressed=true]{background:#E5EEF8!important;border:3px solid #144D88!important;font-weight:bold}
+#settings-drawer .vstyle-btn[aria-pressed=true]:after{content:' ✓';color:#144D88!important}
+#custom-color-row{display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid #A8B8CA;margin-top:12px;padding-top:8px;font-size:16px;color:#144D88}
+#palette-popover #custom-color-picker{position:static!important;inset:auto!important;width:48px!important;height:44px!important;min-width:48px;min-height:44px;margin:0!important;flex:none}
+#palette-popover #current-color-label{margin:12px 0 0!important}
+</style></head>
 <body class="flex flex-col h-screen w-screen overflow-hidden antialiased">
 
   <!-- ===================================================================== -->
@@ -957,8 +984,8 @@ html,body{width:auto!important;min-width:0!important}
         <section class="space-y-2.5">
           <div class="g-label">3D 針目呈現風格</div>
           <div class="grid grid-cols-2 gap-2">
-            <button data-style="plump" class="vstyle-btn is-active">🧸 飽滿立體</button>
-            <button data-style="cross" class="vstyle-btn">✖️ 玩偶十字短針</button>
+            <button data-style="plump" class="vstyle-btn is-active" aria-pressed="true">🧸 飽滿立體</button>
+            <button data-style="cross" class="vstyle-btn" aria-pressed="false">✖️ 玩偶十字短針</button>
           </div>
           <div class="space-y-3 pt-1">
             <div>
@@ -1509,25 +1536,12 @@ html,body{width:auto!important;min-width:0!important}
     // Each undo step keeps the ticks too, so inserting/deleting rounds can be undone cleanly
     function pushUndo() {
       follow.editBefore={parts:JSON.parse(JSON.stringify(state.parts)),checked:[...state.checkedRounds],part:state.activePartId,round:state.activeRoundIdx};
-      state.undoStack.push(JSON.stringify({ parts: state.parts, checked: [...state.checkedRounds] }));
+      state.redoStack=[];state.undoStack.push(JSON.stringify(t15Snapshot()));
       if (state.undoStack.length > 30) state.undoStack.shift();
     }
 
-    function performUndo() {
-      if (state.undoStack.length === 0) return showToast('沒有可復原的操作');
-      follow.editBefore=null; follow.editIndex=null;
-      const snap = JSON.parse(state.undoStack.pop());if(snap.importContext){const c=snap.importContext;state.workId=c.workId;state.presetKey=c.presetKey;state.activePartId=c.activePartId;state.activeRoundIdx=c.activeRoundIdx;Object.assign(follow,c.follow);}
-      state.parts = Array.isArray(snap) ? snap : snap.parts;
-      if (!Array.isArray(snap)) {
-        state.checkedRounds = new Set(snap.checked || []);
-        state.lastProgressPct = null;
-      }
-      if (!state.parts.find(p => p.id === state.activePartId)) {
-        state.activePartId = state.parts[0]?.id || null;
-      }
-      rebuildProject(false);
-      showToast('已復原上一步');
-    }
+    function t15Snapshot(){const counts={...follow.counts};if(follow.part)counts[follow.part+':'+follow.round]=follow.count;return {parts:state.parts,checked:[...state.checkedRounds],workId:state.workId,presetKey:state.presetKey,follow:{part:follow.part,round:follow.round,count:follow.count,counts,view:follow.view}};}
+    function performUndo(redo=false){redo=redo===true;const source=redo?(state.redoStack||[]):state.undoStack;if(!source.length)return showToast('沒有可'+(redo?'重做':'復原')+'的操作');const snap=JSON.parse(source.at(-1));const target=snap.importContext?.workId||snap.workId||snap.importContext?.presetKey||snap.presetKey;if(target&&!Object.hasOwn(PRESETS,target)&&!safeStore.getItem('crochet3d-work-v8:'+target)){source.pop();showToast('此作品已不存在，已略過復原／重做');return;}if(snap.workId!==undefined&&snap.workId!==state.workId&&!snap.importContext){source.length=0;return showToast('已切換作品，不能套用另一作品的復原');}source.pop();const current=t15Snapshot();if(snap.importContext)current.importContext={workId:current.workId,presetKey:current.presetKey,activePartId:state.activePartId,activeRoundIdx:state.activeRoundIdx,follow:current.follow};(redo?state.undoStack:(state.redoStack||=([]))).push(JSON.stringify(current));follow.editBefore=null;follow.editIndex=null;const parts=Array.isArray(snap)?snap:snap.parts,counts={...current.follow.counts};const targetFollow=snap.importContext?.follow||snap.follow;const cross=!!snap.importContext;if(cross){const c=snap.importContext;state.workId=c.workId;state.presetKey=c.presetKey;state.activePartId=c.activePartId;state.activeRoundIdx=c.activeRoundIdx;Object.assign(follow,c.follow);}else if(targetFollow){const ids=new Set([...state.parts,...parts].map(p=>p.id));for(const id of ids){const a=state.parts.find(p=>p.id===id)?.rounds||[],b=parts.find(p=>p.id===id)?.rounds||[];let cut=0;while(cut<Math.min(a.length,b.length)&&a[cut]===b[cut])cut++;if(cut===a.length&&cut===b.length)continue;for(const key of new Set([...Object.keys(counts),...Object.keys(targetFollow.counts||{})]))if(key.startsWith(id+':')&&Number(key.slice(id.length+1))>=cut){delete counts[key];if(Object.hasOwn(targetFollow.counts||{},key))counts[key]=targetFollow.counts[key];}}follow.counts=counts;follow.count=counts[follow.part+':'+follow.round]||0;}state.parts=parts;if(!Array.isArray(snap))state.checkedRounds=new Set(snap.checked||[]);if(!state.parts.some(p=>p.id===state.activePartId))state.activePartId=state.parts[0]?.id;rebuildProject(false);saveFollow();showToast(redo?'已重做':'已復原上一步');}
 
     /**************************************************************************
      * C. PATTERN PARSER & FORMATTER (SUPPORTS sc/inc/invdec & X/V/A)
@@ -1660,7 +1674,7 @@ html,body{width:auto!important;min-width:0!important}
         else { this.tTheta = 0.48; this.tPhi = 1.16; }
       },
 
-      autoFrame() {
+      autoFrame() {if(v8.ready&&v8.route==='advanced'){t15cFrame();return;}
         const box = new THREE.Box3();
         state.compiledParts.forEach(cp => {
           if (cp.group && cp.nodes.length > 0) box.expandByObject(cp.group);
@@ -1851,7 +1865,7 @@ html,body{width:auto!important;min-width:0!important}
     }
 
     function resizeViewport() {
-      const wrap = document.getElementById('viewport-pane');
+      const wrap = document.getElementById('three-container');
       if (!wrap || !renderer) return;
       const w = Math.max(10, wrap.clientWidth);
       const h = Math.max(10, wrap.clientHeight);
@@ -2233,7 +2247,7 @@ html,body{width:auto!important;min-width:0!important}
     function savedColor(v){if(safeColor(v)!==v)throw Error('顏色色碼格式不符');return v;}
     function savedArray(v,max){if(!Array.isArray(v)||v.length>max)throw Error('陣列超過上限或格式不符');return v;}
     function savedPoint(v){if(!v||typeof v!=='object')throw Error('座標格式不符');return {x:savedNumber(v.x,-10000,10000,260),y:savedNumber(v.y,-10000,10000,260)};}
-    function savedFollow(v={}){return {mode:v.mode===true,part:v.part==null?null:savedText(v.part,120),round:savedNumber(v.round,0,119,0,true),count:savedNumber(v.count,0,100000,0,true),signature:savedText(v.signature,200000,'')};}
+    function savedFollow(v={}){const counts=Object.create(null);for(const [k,n] of Object.entries(v.counts||{}).slice(0,600)){if(k.length<=140&&Number.isInteger(n)&&n>=0&&n<=100000)counts[k]=n;}return {counts,view:v.view&&typeof v.view==='object'?{part:savedText(v.view.part,120,''),round:savedNumber(v.view.round,0,119,0,true),step:savedNumber(v.view.step,0,600,0,true),scroll:savedNumber(v.view.scroll,0,100000,0,true)}:null,mode:v.mode===true,part:v.part==null?null:savedText(v.part,120),round:savedNumber(v.round,0,119,0,true),count:savedNumber(v.count,0,100000,0,true),signature:savedText(v.signature,200000,'')};}
     function validateParts(parts){let rounds=0,nodes=0;const ids=new Set();return savedArray(parts,12).map(p=>{if(!p||typeof p!=='object')throw Error('零件格式不符');const id=savedText(p.id,120);if(!id||ids.has(id))throw Error('零件識別重複或空白');ids.add(id);const r=savedArray(p.rounds,120).map(v=>{const raw=savedText(v,3000);nodes+=parseRoundString(raw,'#000000').produce;return raw;});rounds+=r.length;if(!r.length||rounds>600||nodes>12000)throw Error('最多 600 圈及 12000 針');const out={id,name:savedText(p.name,120),color:savedColor(p.color),shapeType:savedText(p.shapeType,40,'round'),rounds:r};if(p.patternSource==='craftybunnybun-cube-v1'){out.patternSource=p.patternSource;if(['body','leg0','leg1','leg2','leg3','earL','earR','tail'].includes(p.cubeRole))out.cubeRole=p.cubeRole;}if(p.userNamed!==undefined)out.userNamed=p.userNamed===true;if(p.imported){const m=p.imported;out.imported={units:m.units==='UK'?'UK':'US',notes:savedText(m.notes,40000),rows:savedArray(m.rows,120).map(r=>({raw:savedText(r.raw,1000),canonical:savedText(r.canonical,3000)}))};}if(p.attach){const a=p.attach;out.attach={targetId:savedText(a.targetId,120),round:savedNumber(a.round,1,120,1,true),stitch:savedNumber(a.stitch,0,1200,0,true),mode:savedText(a.mode,40,'side'),tiltDeg:savedNumber(a.tiltDeg,-360,360,0),note:savedText(a.note,1000)};}return out;});}
     function validateSaved(key,v){if(!v||typeof v!=='object'||Array.isArray(v))throw Error('存檔格式不符');
       if(key==='crochet3d-sketch-v8'){
@@ -2300,7 +2314,7 @@ html,body{width:auto!important;min-width:0!important}
         document.getElementById('sl-thick').value=state.thickness;document.getElementById('val-thick').textContent=state.thickness.toFixed(2)+'x';
         document.getElementById('sl-speed').value=state.playSpeed;document.getElementById('val-speed').textContent=state.playSpeed.toFixed(1)+' 圈/秒';
         document.getElementById('chk-grid').checked=state.showGrid;gridHelper.visible=shadowPlane.visible=state.showGrid;
-        document.querySelectorAll('.vstyle-btn').forEach(b=>b.classList.toggle('is-active',b.dataset.style===state.stitchStyle));
+        document.querySelectorAll('.vstyle-btn').forEach(b=>{const act=b.dataset.style===state.stitchStyle;b.classList.toggle('is-active',act);b.setAttribute('aria-pressed',String(act));});
         state.checkedRounds = new Set(Array.isArray(saved.checked) ? saved.checked : []);
         state.presetKey = saved.presetKey || '';
         state.activePartId = state.parts.find(p => p.id === saved.activePartId)?.id || state.parts[0].id;
@@ -2382,7 +2396,7 @@ html,body{width:auto!important;min-width:0!important}
       if (!part) { label.textContent = '—'; return; }
       const rIdx = (state.activeRoundIdx >= 0 && state.activeRoundIdx < part.rounds.length)
         ? state.activeRoundIdx : part.rounds.length - 1;
-      label.textContent = `${part.name} R${rIdx + 1}`;
+      label.textContent = `${partLabel(part)} R${rIdx + 1}`;
     }
 
     /**************************************************************************
@@ -2549,10 +2563,10 @@ html,body{width:auto!important;min-width:0!important}
     }
 
     // Apply visibility up to state.visibleStep & highlight current round in UI
-    function applyGrowthVisibility() {
+    function applyGrowthVisibility() {if(v8.ready&&v8.route==='advanced')requestAnimationFrame(()=>t15cFrame());
       t13FaceVisibility();const step = Math.round(state.visibleStep);
       const slider = document.getElementById('growth-slider');
-      slider.max = Math.max(1, state.totalSteps);
+      slider.min = 1;slider.max = Math.max(1, state.totalSteps);
       slider.value = step;
 
       let currentLabel = '全部';
@@ -2586,6 +2600,7 @@ html,body{width:auto!important;min-width:0!important}
       }
 
       // Sync highlight in pattern list
+      if (state.isPlaying) return;
       if (highlightPartId && step < state.totalSteps) {
         if (state.activePartId !== highlightPartId && !state.rawMode) {
           state.activePartId = highlightPartId;
@@ -2627,7 +2642,7 @@ html,body{width:auto!important;min-width:0!important}
         const isAct = part.id === state.activePartId;
         const btn = document.createElement('button');
         btn.className = 'g-tab' + (isAct ? ' is-active' : '');
-        btn.innerHTML = `<span class="sw" style="background:${escapeHtml(safeColor(part.color))}"></span><span>${escapeHtml(part.name)}</span><span class="rc">${part.rounds.length}R</span>`;
+        btn.innerHTML = `<span class="sw" style="background:${escapeHtml(safeColor(part.color))}"></span><span>${escapeHtml(partLabel(part))}</span><span class="rc">${part.rounds.length}R</span>`;
         btn.addEventListener('click', () => {
           if (part.id === state.activePartId) return; // keep the element so a double-click lands
           state.activePartId = part.id;
@@ -2643,7 +2658,7 @@ html,body{width:auto!important;min-width:0!important}
       });
     }
 
-    function renderPatternList() {
+    function renderPatternList() {let actions=document.getElementById('t15-round-actions');if(!actions){actions=document.createElement('div');actions.id='t15-round-actions';actions.style.display='contents';document.querySelector('.pp-foot>div:last-child>div').append(actions);}actions.replaceChildren();
       const wrap = document.getElementById('pattern-list-wrap');
       wrap.innerHTML = '';
 
@@ -2668,9 +2683,9 @@ html,body{width:auto!important;min-width:0!important}
           <div class="row-body flex-1 min-w-0 break-words">
             <span class="tok-round">${row.label}</span>
             <span class="ml-1">${highlightPatternText(escapeHtml(row.raw))}</span>
-            <span class="tok-count ml-1">（合計 ${row.produce} 針）</span>
+            
           </div>
-          <div class="row-acts">
+          <span class="tok-count">合計 ${row.produce} 針</span><div class="row-acts">
             <button class="row-act" data-act="above" title="在這一圈上方插入一圈">＋上</button>
             <button class="row-act" data-act="below" title="在這一圈下方插入一圈">＋下</button>
             <button class="row-act del" data-act="delete" title="刪除這一圈" aria-label="刪除這一圈">🗑</button>
@@ -2706,10 +2721,10 @@ html,body{width:auto!important;min-width:0!important}
           state.visibleStep = cp.stepOffset + row.endIdx + 1;
           applyGrowthVisibility();
           highlightActiveRowInDOM(part.id, row.endIdx);
-          syncEditTarget();
+          syncEditTarget();renderPatternList();
         });
 
-        wrap.appendChild(div);
+        if(state.activeRoundIdx>=row.startIdx&&state.activeRoundIdx<=row.endIdx){for(const button of div.querySelectorAll('.row-act')){button.classList.add('g-btn');actions.append(button);}}wrap.appendChild(div);
       });
 
       // Render Assembly Section (just like 草圖工作室 screenshot!)
@@ -2947,7 +2962,7 @@ html,body{width:auto!important;min-width:0!important}
       document.addEventListener('visibilitychange',()=>{if(document.hidden)suspendSketch();});window.addEventListener('pagehide',suspendSketch);window.addEventListener('blur',suspendSketch);
       new ResizeObserver(()=>{renderSketchCanvas();}).observe(document.getElementById('sketch-canvas-box'));
       matchMedia('(pointer: coarse)').addEventListener('change',()=>syncTouchMode());
-      loadDemoSketch('pear');sketch.ready=true;
+      sketch.strokes=[];sketch.ready=true;
       try{const saved=JSON.parse(safeStore.getItem(SKETCH_KEY));if(saved&&Array.isArray(saved.strokes)&&saved.startPt&&saved.endPt){const photo=saved.photoData;delete saved.photoData;Object.assign(sketch,saved);if(photo){const token={};sketch.photoRestoreToken=token;sketch.photoLoading=true;const img=new Image();img.onload=()=>{if(sketch.photoRestoreToken!==token)return;if(img.width>4096||img.height>4096||img.width*img.height>16000000){sketch.photoLoading=false;safeStore.block(SKETCH_KEY);storageWarning();return;}sketch.photoImg=img;sketch.photoLoading=false;document.getElementById('photo-controls').classList.remove('hidden');renderSketchCanvas();saveSketch();};img.onerror=()=>{if(sketch.photoRestoreToken!==token)return;sketch.photoLoading=false;safeStore.block(SKETCH_KEY);storageWarning();document.getElementById('draft-status').textContent='照片還原失敗，請重新上傳';};img.src=photo;}restoreSketch(sketchSnapshot());}}catch{}
       syncTouchMode();
       // Parameter/demo/photo changes also persist without requiring a completed stroke.
@@ -3367,13 +3382,13 @@ html,body{width:auto!important;min-width:0!important}
     }
 
     function syncAutoRotateBtn() {
-      document.getElementById('btn-autorotate').classList.toggle('is-active', state.autoRotate);
+      document.getElementById('btn-autorotate').classList.toggle('is-active', state.autoRotate);document.getElementById('btn-autorotate').setAttribute('aria-pressed',String(state.autoRotate));
     }
 
     function togglePlayback() {
       state.isPlaying = !state.isPlaying;
       if (state.isPlaying && state.visibleStep >= state.totalSteps) {
-        state.visibleStep = 0;
+        state.visibleStep = 1;
         state.playAccum = 0;
       }
       syncPlayButtons();
@@ -3381,7 +3396,7 @@ html,body{width:auto!important;min-width:0!important}
 
     function showToast(msg) {
       if(follow.cancelToast){follow.cancelToast=false;return;}
-      const t = document.getElementById('toast');
+      const t = document.getElementById('toast');t.classList.remove('hidden');
       document.getElementById('toast-msg').textContent = msg;
       t.classList.remove('translate-y-10', 'opacity-0');
       clearTimeout(t._tid);
@@ -3547,11 +3562,7 @@ html,body{width:auto!important;min-width:0!important}
       document.getElementById('btn-apply-raw').addEventListener('click', () => {
         const part = state.parts.find(p => p.id === state.activePartId);
         if (!part) return;
-        pushUndo();
-        const lines = document.getElementById('raw-pattern-textarea').value
-          .split('\n')
-          .map(l => l.replace(/^R\d+[:：\s]+/i, '').trim())
-          .filter(Boolean);
+        const raw=document.getElementById('raw-pattern-textarea').value;let lineCount=1,limitError=raw.length>40000?'織圖總長上限 40000 字':'';if(!limitError){for(let i=0;i<raw.length;i++){if(raw[i]==='\n'&&++lineCount>600){limitError='最多 600 行';break;}}}if(limitError){let error=document.getElementById('raw-validation');if(!error){error=document.createElement('p');error.id='raw-validation';document.getElementById('pattern-raw-wrap').append(error);}error.textContent=limitError;showToast(limitError+'，作品未變更');return;}const errors=[],lines=[];let previous=0;raw.split('\n').forEach((line,i)=>{try{if(!line.trim())throw Error('不可空白');const r=readImportRound(line,previous,'US');if(r.issues.length)throw Error(r.issues.join('；'));if(r.produce<1||r.produce>600)throw Error('合計須為 1–600 針');previous=r.produce;lines.push(r.canonical);}catch(e){errors.push('第 '+(i+1)+' 行：'+e.message);}});if(!lines.length&&!errors.length)errors.push('第 1 行：不可空白');try{validateParts(state.parts.map(p=>p===part?{...p,rounds:lines}:p));}catch(e){errors.push(e.message);}let error=document.getElementById('raw-validation');if(!error){error=document.createElement('p');error.id='raw-validation';error.style.whiteSpace='pre-wrap';document.getElementById('pattern-raw-wrap').append(error);}error.textContent=errors.join('\n');if(errors.length){showToast('織圖未套用，請修正列出的錯誤');return;}pushUndo();
         if (lines.length) {
           part.rounds = lines;
           rebuildProject(false, true);
@@ -3560,8 +3571,8 @@ html,body{width:auto!important;min-width:0!important}
       });
 
       // Palette Popover
-      const palPop = document.getElementById('palette-popover');
-      const swWrap = document.getElementById('palette-swatches');
+      const palPop = document.getElementById('palette-popover');const mask=document.createElement('div');mask.id='color-mask';mask.onclick=()=>palPop.classList.add('hidden');document.body.append(mask);const currentColor=document.createElement('p');currentColor.id='current-color-label';palPop.append(currentColor);
+      const swWrap = document.getElementById('palette-swatches');const closeColor=document.createElement('button');closeColor.type='button';closeColor.textContent='關閉';closeColor.setAttribute('aria-label','關閉毛線顏色');closeColor.onclick=()=>palPop.classList.add('hidden');palPop.prepend(closeColor);
       YARN_PALETTE.forEach(item => {
         const b = document.createElement('button');
         b.className = 'w-7 h-7 rounded-[9px] border-2 border-[#5B3B28] hover:scale-110 transition';
@@ -3574,11 +3585,11 @@ html,body{width:auto!important;min-width:0!important}
           pushUndo();
           part.color = item.hex;
           rebuildProject(false, false);
-          palPop.classList.add('hidden');
+          palPop.classList.add('hidden');showToast('已更新毛線顏色');
         });
         swWrap.appendChild(b);
       });
-      const picker = document.getElementById('custom-color-picker');
+      const picker = document.getElementById('custom-color-picker');const customLabel=document.createElement('label');customLabel.id='custom-color-row';customLabel.append(document.createTextNode('自訂'),picker);palPop.append(customLabel);
       picker.addEventListener('focus', () => pushUndo()); // one undo step per picker session
       let pickerTimer = null;
       picker.addEventListener('input', (e) => {
@@ -3590,7 +3601,7 @@ html,body{width:auto!important;min-width:0!important}
       });
       document.getElementById('btn-palette').addEventListener('click', (e) => {
         e.stopPropagation();
-        palPop.classList.toggle('hidden');
+        picker.value=state.parts.find(p=>p.id===state.activePartId)?.color||'#84CC16';for(const b of swWrap.children){b.setAttribute('aria-pressed',String(b.style.backgroundColor===(()=>{const x=document.createElement('i');x.style.color=picker.value;return x.style.color})()));}palPop.classList.toggle('hidden');currentColor.textContent='目前顏色：'+picker.value.toUpperCase()+(YARN_PALETTE.some(x=>x.hex.toLowerCase()===picker.value.toLowerCase())?'':'（自訂色）');for(const b of swWrap.children){const selected=b.style.backgroundColor===picker.style.color;b.textContent='';b.style.color='';}const normalized=document.createElement('i');normalized.style.backgroundColor=picker.value;for(const b of swWrap.children){const selected=b.style.backgroundColor===normalized.style.backgroundColor;b.setAttribute('aria-pressed',String(selected));b.textContent=selected?'✓':'';}
       });
       document.addEventListener('click', (e) => {
         if (!palPop.contains(e.target) && e.target.id !== 'btn-palette') palPop.classList.add('hidden');
@@ -3633,7 +3644,7 @@ html,body{width:auto!important;min-width:0!important}
           sketch.tool = b.dataset.stool;
           document.querySelectorAll('.stool-btn').forEach(x => {
             const act = x.dataset.stool === sketch.tool;
-            x.classList.toggle('is-active', act);
+            x.classList.toggle('is-active', act);x.setAttribute('aria-pressed',String(act));
           });
           document.getElementById('sketch-hint').textContent =
             sketch.tool === 'points'
@@ -3746,8 +3757,8 @@ html,body{width:auto!important;min-width:0!important}
       });
 
       // Settings Drawer
-      const openSettings = () => document.getElementById('settings-drawer').classList.remove('hidden');
-      const closeSettings = () => document.getElementById('settings-drawer').classList.add('hidden');
+      const openSettings = () => {const panel=document.getElementById('settings-drawer');panel.classList.remove('hidden');requestAnimationFrame(()=>{resizeViewport();t15cFrame();});const walker=document.createTreeWalker(panel,NodeFilter.SHOW_TEXT);const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);for(const node of nodes){node.textContent=node.textContent.replace(/[\p{Extended_Pictographic}\uFE0F]/gu,'').replace(/\bPear\b/g,'梨子主體').replace(/\bStem\b/g,'果梗').replace(/\bLeaf\b/g,'葉子');}};
+      const closeSettings = () => {document.getElementById('settings-drawer').classList.add('hidden');requestAnimationFrame(()=>{resizeViewport();t15cFrame();});};
       document.getElementById('btn-open-settings').addEventListener('click', openSettings);
       document.getElementById('btn-more-toolbar').addEventListener('click', openSettings);
       document.getElementById('btn-close-settings').addEventListener('click', closeSettings);
@@ -3801,7 +3812,7 @@ html,body{width:auto!important;min-width:0!important}
       document.getElementById('btn-export-txt').addEventListener('click', () => {
         const out = buildPatternText();
         downloadBlob(out, `crochet-pattern-${Date.now()}.txt`, 'text/plain;charset=utf-8');
-        showToast('已匯出織圖 (.txt)');
+
       });
 
       document.getElementById('btn-export-obj').addEventListener('click', () => {
@@ -3825,7 +3836,7 @@ html,body{width:auto!important;min-width:0!important}
           });
         });
         downloadBlob(out, `crochet3d-v8-${Date.now()}.obj`, 'text/plain;charset=utf-8');
-        showToast('已匯出多零件 3D 模型 (.obj)');
+
       });
 
       // Keyboard shortcuts
@@ -3840,7 +3851,7 @@ html,body{width:auto!important;min-width:0!important}
         if (e.target.tagName === 'TEXTAREA' || e.target.tagName === 'INPUT') return;
         if (e.key === 'f' || e.key === 'F') camCtrl.autoFrame();
         if (e.key === ' ') { e.preventDefault(); togglePlayback(); }
-        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); if(!document.getElementById('sketch-modal').classList.contains('hidden')) sketchHistory(e.shiftKey); else performUndo(); }
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); if(!document.getElementById('sketch-modal').classList.contains('hidden')) sketchHistory(e.shiftKey); else performUndo(e.shiftKey); }
       });
     }
 
@@ -3849,16 +3860,16 @@ html,body{width:auto!important;min-width:0!important}
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url; a.download = filename; a.click();
-      URL.revokeObjectURL(url);
+      URL.revokeObjectURL(url);showToast('已匯出 '+filename);
     }
 
     function loadPreset(key) {
       if(state.parts.length) archiveWork();
       follow.editBefore=null;follow.editIndex=null;
       let stored;try{stored=JSON.parse(safeStore.getItem("crochet3d-work-v8:"+key));}catch{}
-      if(stored){state.workId=key;if(stored.settings&&HOOK_SPECS[stored.settings.hookSize]){state.hookSize=stored.settings.hookSize;document.getElementById("hook-select").value=state.hookSize;}state.parts=stored.parts;state.checkedRounds=new Set(stored.checked);state.presetKey=key;state.activePartId=stored.activePartId||stored.parts[0].id;Object.assign(follow,stored.follow||{});state.undoStack=[];rebuildProject(true,true);syncPresetTiles();return;}
+      if(stored){state.workId=key;if(stored.settings&&HOOK_SPECS[stored.settings.hookSize]){state.hookSize=stored.settings.hookSize;document.getElementById("hook-select").value=state.hookSize;}state.parts=stored.parts;state.checkedRounds=new Set(stored.checked);state.presetKey=key;state.activePartId=stored.activePartId||stored.parts[0].id;follow.counts={};Object.assign(follow,stored.follow||{});state.undoStack=[];rebuildProject(true,true);syncPresetTiles();return;}
       const preset = PRESETS[key] || PRESETS.pear;
-      state.workId='';follow.part=null;follow.round=0;follow.count=0;state.undoStack=[];
+      state.workId='';follow.part=null;follow.round=0;follow.count=0;follow.counts={};state.undoStack=[];
       state.parts = JSON.parse(JSON.stringify(preset.parts));
       state.activePartId = state.parts[0].id;
       state.activeRoundIdx = state.parts[0].rounds.length - 1;
@@ -3901,24 +3912,25 @@ html,body{width:auto!important;min-width:0!important}
     if(new URLSearchParams(location.search).has('test')) window.__crochet={state,sketch,PRESETS,parseRoundString,validatePart,formatBalancedRound,solveCrochetPatternFromSketch,loadDemoSketch,loadPreset,buildPatternText,assemblyText,attachmentLocation,sketchTransform,sketchPosition,renderSketchCanvas,saveSketch,saveProject,performUndo,loadSavedProject,animate};
     const follow={mode:false,part:null,round:0,count:0,signature:'',dirty:true,lock:null,wantLock:false};
     function followSignature(){return JSON.stringify(state.parts.map(p=>[p.id,p.rounds]));}
-    function saveFollow(){try{safeStore.setItem('crochet3d-follow-v8',JSON.stringify({mode:follow.mode,part:follow.part,round:follow.round,count:follow.count,signature:follow.signature}));saveProject();}catch{}}
-    function archiveWork(){if(!state.parts.length)return;try{safeStore.setItem('crochet3d-work-v8:'+(state.workId||state.presetKey||'custom'),JSON.stringify({parts:state.parts,checked:[...state.checkedRounds],activePartId:state.activePartId,settings:{hookSize:state.hookSize},follow:{part:follow.part,round:follow.round,count:follow.count}}));}catch{}}
+    function saveFollow(){try{follow.counts||={};if(follow.part)follow.counts[follow.part+':'+follow.round]=follow.count;safeStore.setItem('crochet3d-follow-v8',JSON.stringify({mode:follow.mode,part:follow.part,round:follow.round,count:follow.count,counts:follow.counts,view:follow.view,signature:follow.signature}));saveProject();archiveWork();}catch{}}
+    function archiveWork(){if(!state.parts.length)return;try{safeStore.setItem('crochet3d-work-v8:'+(state.workId||state.presetKey||'custom'),JSON.stringify({parts:state.parts,checked:[...state.checkedRounds],activePartId:state.activePartId,settings:{hookSize:state.hookSize},follow:{part:follow.part,round:follow.round,count:follow.count,counts:follow.counts,view:follow.view}}));}catch{}}
     function reconcileFollow(){const old=follow.editBefore;if(!old)return;follow.editBefore=null;const cuts=[];for(const p of old.parts){const next=state.parts.find(q=>q.id===p.id);let n=next?0:0;if(next){while(n<Math.min(p.rounds.length,next.rounds.length)&&p.rounds[n]===next.rounds[n])n++;if(n===p.rounds.length&&n===next.rounds.length)continue;}if(follow.editIndex?.id===p.id)n=follow.editIndex.index;cuts.push({id:p.id,name:p.name,index:n});}follow.editIndex=null;
+      const counted=Object.keys(follow.counts||{}).filter(k=>(follow.counts[k]>0)&&cuts.some(c=>k.startsWith(c.id+':')&&Number(k.slice(c.id.length+1))>=c.index));
       const removed=old.checked.filter(key=>cuts.some(c=>key.startsWith(c.id+':')&&Number(key.slice(c.id.length+1))>=c.index));
-      if(removed.length&&!confirm('修改將取消以下已完成圈：\n'+cuts.map(c=>c.name+'：'+removed.filter(k=>k.startsWith(c.id+':')).map(k=>'R'+(Number(k.slice(c.id.length+1))+1)).join('、')).filter(t=>!t.endsWith('：')).join('\n')+'\n其他零件及修改圈之前的進度保留。是否繼續？')){state.parts=old.parts;state.checkedRounds=new Set(old.checked);state.activePartId=old.part;state.activeRoundIdx=old.round;state.undoStack.pop();follow.cancelToast=true;return;}
-      if(cuts.length){state.checkedRounds=new Set(old.checked.filter(k=>!cuts.some(c=>k.startsWith(c.id+':')&&Number(k.slice(c.id.length+1))>=c.index)));if(cuts.some(c=>c.id===follow.part&&follow.round>=c.index))follow.count=0;}
+      if((removed.length||counted.length)&&!confirm('修改將清除受影響圈的打勾與計數：\n'+cuts.map(c=>c.name+'：'+removed.filter(k=>k.startsWith(c.id+':')).map(k=>'R'+(Number(k.slice(c.id.length+1))+1)).join('、')).filter(t=>!t.endsWith('：')).join('\n')+'\n其他零件及修改圈之前的進度保留。是否繼續？')){state.parts=old.parts;state.checkedRounds=new Set(old.checked);state.activePartId=old.part;state.activeRoundIdx=old.round;state.undoStack.pop();follow.cancelToast=true;return;}
+      if(cuts.length){for(const key of counted)delete follow.counts[key];state.checkedRounds=new Set(old.checked.filter(k=>!cuts.some(c=>k.startsWith(c.id+':')&&Number(k.slice(c.id.length+1))>=c.index)));if(cuts.some(c=>c.id===follow.part&&follow.round>=c.index))follow.count=0;}
       follow.signature=followSignature();
     }
 
     function followChinese(raw){return raw.replace(/\b(invdec|dec|sc|inc|hdc|dc|ch|sl)\b/gi,m=>({sc:'短針',inc:'加針',invdec:'隱形減針',dec:'減針',hdc:'中長針',dc:'長針',ch:'鎖針',sl:'引拔針'})[m.toLowerCase()]).replace(/\)\s*\*\s*(\d+)/g,') 重複 $1 次');}
-    function followJump(id,index){follow.part=id;follow.round=index;follow.count=0;saveFollow();renderFollow();}
+    function followJump(id,index){follow.counts||={};if(follow.part)follow.counts[follow.part+':'+follow.round]=follow.count;follow.part=id;follow.round=index;follow.count=follow.counts[id+':'+index]||0;saveFollow();renderFollow();}
     function renderFollow(){if(!follow.mode)return;const p=state.parts.find(p=>p.id===follow.part)||state.parts[0];if(!p)return;follow.part=p.id;follow.round=Math.max(0,Math.min(follow.round,p.rounds.length-1));const i=follow.round,m=parseRoundString(p.rounds[i],p.color),$=id=>document.getElementById(id);
       $('follow-parts').innerHTML=state.parts.map(p=>`<option value="${escapeHtml(p.id)}">${escapeHtml(partLabel(p))}</option>`).join('');$('follow-parts').value=p.id;
       const done=p.rounds.filter((_,i)=>state.checkedRounds.has(p.id+':'+i)).length;$('follow-progress').textContent=`已完成 ${done}／${p.rounds.length} 圈，正在鉤第 ${i+1} 圈`;
       $('follow-before').textContent=i?'上一圈 R'+i+'：'+followChinese(p.rounds[i-1]):'這是此零件第一圈';
       $('follow-current').innerHTML=`<h2>${escapeHtml(partLabel(p))} · R${i+1}</h2><p>${escapeHtml(followChinese(compactRound(p.rounds[i])))}</p><b>合計 ${m.produce} 針</b><div>${state.checkedRounds.has(p.id+':'+i)?'✓ 已勾選完成':''}</div>`;
       $('follow-after').textContent=i+1<p.rounds.length?'下一圈 R'+(i+2)+'：'+followChinese(p.rounds[i+1]):'這是此零件最後一圈';
-      $('follow-plus').textContent='＋';$('follow-number').textContent=`${follow.count}／${m.produce}`;$('follow-count-note').textContent=follow.count>=m.produce?'已達本圈合計，請自行確認後按「這圈完成」。':'';
+      $('follow-back').disabled=i===0;$('follow-plus').textContent='＋';$('follow-number').textContent=`${follow.count}／${m.produce}`;$('follow-count-note').textContent=follow.count>=m.produce?'已達本圈合計，請自行確認後按「這圈完成」。':'';
       $('follow-notice').textContent='';$('follow-raw-text').textContent=p.rounds[i];
       $('follow-list').innerHTML=p.rounds.map((r,j)=>`<button data-round="${j}">R${j+1}：${escapeHtml(followChinese(r))}（${parseRoundString(r,p.color).produce} 針）</button>`).join('');$('follow-list').querySelectorAll('button').forEach(b=>b.onclick=()=>followJump(p.id,Number(b.dataset.round)));
       const all=state.parts.every(p=>p.rounds.every((_,i)=>state.checkedRounds.has(p.id+':'+i)));$('follow-assembly').hidden=!all;$('follow-assembly').replaceChildren();if(all){const title=document.createElement('h3');title.textContent='組裝定位（順序與針法待確認）';$('follow-assembly').append(title);const list=document.createElement('ul');for(const part of state.parts.filter(p=>p.attach)){const li=document.createElement('li'),target=state.parts.find(p=>p.id===part.attach.targetId);li.textContent=partLabel(part)+'：縫至 '+(target?partLabel(target):'未知零件')+' R'+part.attach.round+'，'+attachmentLocation(part)+'；縫合方向、範圍與實際先後待確認。';list.append(li);}$('follow-assembly').append(list);document.getElementById('toast')?.classList.add('hidden');}
@@ -3927,13 +3939,13 @@ html,body{width:auto!important;min-width:0!important}
     async function followWake(){const el=document.getElementById('follow-wake-note');if(!follow.wantLock||!follow.mode){if(follow.lock)await follow.lock.release();follow.lock=null;el.textContent='常亮已關閉';return;}if(!isSecureContext||!navigator.wakeLock){el.textContent='此連線不支援常亮（需 HTTPS 或 localhost）；請從手機設定調整螢幕關閉時間。';return;}try{follow.lock=await navigator.wakeLock.request('screen');el.textContent='常亮已開啟';follow.lock.addEventListener('release',()=>{follow.lock=null;el.textContent='常亮已釋放';});}catch{el.textContent='無法開啟常亮，請從手機設定調整螢幕關閉時間。';}}
     function setFollow(on){refreshWorkOptions();follow.mode=on;document.body.classList.toggle('following',on);document.getElementById('mode-design').setAttribute('aria-pressed',String(!on));document.getElementById('mode-follow').setAttribute('aria-pressed',String(on));if(on){reconcileFollow();follow.signature=followSignature();renderFollow();}else{renderPatternList();updateProgress();follow.dirty=true;resizeViewport();}saveFollow();followWake();}
     function initFollow(){const bar=document.createElement('nav');bar.id='mode-switch';bar.innerHTML='<button class="g-btn" id="mode-design">設計</button><button class="g-btn" id="mode-follow">跟鉤</button>';document.body.prepend(bar);const works=document.createElement('select');works.id='saved-works';works.setAttribute('aria-label','作品');const wl=document.createElement('label');wl.className='works-label';wl.textContent='作品 ';wl.append(works);bar.append(wl);works.onfocus=refreshWorkOptions;refreshWorkOptions();works.onchange=()=>{if(works.value){loadPreset(works.value);if(follow.mode)renderFollow();}};const panel=document.createElement('section');panel.id='follow-panel';panel.innerHTML=`<div id="follow-scroll"><label>零件 <select id="follow-parts"></select></label> <b id="follow-progress"></b><p id="follow-notice" role="status"></p><div id="follow-before" class="follow-neighbor"></div><article id="follow-current"></article><div id="follow-after" class="follow-neighbor"></div><details id="follow-raw"><summary>原始寫法</summary><div id="follow-raw-text"></div></details><div id="follow-counter"><button id="follow-minus" aria-label="減一針">−</button><strong id="follow-number"></strong><button id="follow-plus" aria-label="加一針"></button></div><p id="follow-count-note" role="status"></p><details><summary>整份織圖／跳圈</summary><div id="follow-list"></div></details><details><summary>目前圈 3D 輔助預覽</summary><img id="follow-model" alt="目前圈累積模型"></details><label><input type="checkbox" id="follow-wake"> 螢幕保持常亮</label><p id="follow-wake-note"></p><p id="follow-assembly" hidden></p></div><footer id="follow-actions"><button id="follow-back">退回一圈</button><button id="follow-next">這圈完成</button></footer>`;document.body.append(panel);
-      const $=id=>document.getElementById(id);$('mode-design').onclick=()=>setFollow(false);$('mode-follow').onclick=()=>setFollow(true);$('follow-parts').onchange=e=>followJump(e.target.value,0);$('follow-plus').onclick=()=>{follow.count++;saveFollow();renderFollow();};$('follow-minus').onclick=()=>{follow.count=Math.max(0,follow.count-1);saveFollow();renderFollow();};$('follow-back').onclick=()=>followJump(follow.part,Math.max(0,follow.round-1));$('follow-next').onclick=()=>{const p=state.parts.find(p=>p.id===follow.part);const before=p.rounds.every((_,i)=>state.checkedRounds.has(p.id+':'+i));state.checkedRounds.add(p.id+':'+follow.round);if(!before&&p.rounds.every((_,i)=>state.checkedRounds.has(p.id+':'+i)))showToast('🎉 '+p.name+' 完成！');if(follow.round<p.rounds.length-1)followJump(p.id,follow.round+1);else{const next=state.parts.find(p=>p.rounds.some((_,i)=>!state.checkedRounds.has(p.id+':'+i)));if(next)followJump(next.id,next.rounds.findIndex((_,i)=>!state.checkedRounds.has(next.id+':'+i)));else{saveFollow();renderFollow();}}};$('follow-wake').onchange=e=>{follow.wantLock=e.target.checked;followWake();};document.addEventListener('visibilitychange',()=>{if(!document.hidden&&follow.wantLock)followWake();});
+      const $=id=>document.getElementById(id);$('mode-design').onclick=()=>setFollow(false);$('mode-follow').onclick=()=>setFollow(true);$('follow-parts').onchange=e=>followJump(e.target.value,0);$('follow-plus').onclick=()=>{const p=state.parts.find(p=>p.id===follow.part),m=parseRoundString(p.rounds[follow.round]);const uncertain=p.imported&&t13ImportIssues(p,follow.round).length;if(follow.count>=m.produce&&!uncertain){showToast('已達本圈 '+m.produce+' 針，請確認後完成本圈');return;}follow.count++;if(follow.count>=m.produce)showToast(uncertain?'此圈針數需核對，請依原織圖確認':'已達本圈合計');saveFollow();renderFollow();};$('follow-minus').onclick=()=>{follow.count=Math.max(0,follow.count-1);saveFollow();renderFollow();};$('follow-back').onclick=()=>followJump(follow.part,Math.max(0,follow.round-1));$('follow-next').onclick=()=>{const p=state.parts.find(p=>p.id===follow.part);const before=p.rounds.every((_,i)=>state.checkedRounds.has(p.id+':'+i));state.checkedRounds.add(p.id+':'+follow.round);if(!before&&p.rounds.every((_,i)=>state.checkedRounds.has(p.id+':'+i)))showToast('🎉 '+p.name+' 完成！');if(follow.round<p.rounds.length-1)followJump(p.id,follow.round+1);else{const next=state.parts.find(p=>p.rounds.some((_,i)=>!state.checkedRounds.has(p.id+':'+i)));if(next)followJump(next.id,next.rounds.findIndex((_,i)=>!state.checkedRounds.has(next.id+':'+i)));else{saveFollow();renderFollow();}}};$('follow-wake').onchange=e=>{follow.wantLock=e.target.checked;followWake();};document.addEventListener('visibilitychange',()=>{if(!document.hidden&&follow.wantLock)followWake();});
       try{const saved=JSON.parse(safeStore.getItem('crochet3d-follow-v8'));if(saved)Object.assign(follow,saved);}catch{}reconcileFollow();follow.signature=followSignature();setFollow(follow.mode);if(window.__crochet)Object.assign(window.__crochet,{follow,setFollow,compactRound,rebuildProject,pushUndo,insertRound,deleteRound});
     }
 
-    function refreshWorkOptions(){const select=document.getElementById('saved-works');if(!select)return;const current=state.workId||state.presetKey||'custom';select.replaceChildren();const keys=new Set([current,...safeStore.keys().filter(k=>k.startsWith('crochet3d-work-v8:')).map(k=>k.slice(18))]);for(const key of keys){let data;try{data=JSON.parse(safeStore.getItem('crochet3d-work-v8:'+key));}catch{}const part=key===current?state.parts[0]:data?.parts?.[0];const op=document.createElement('option');op.value=key;op.textContent=(key.startsWith('legacy-')?'舊作品 · ':'')+(part?partLabel(part):key);select.append(op);}select.value=current;}
+    function refreshWorkOptions(){const select=document.getElementById('saved-works');if(!select)return;const current=state.workId||state.presetKey||'custom';select.replaceChildren();const keys=new Set([current,...safeStore.keys().filter(k=>k.startsWith('crochet3d-work-v8:')).map(k=>k.slice(18))]);for(const key of keys){let data;try{data=JSON.parse(safeStore.getItem('crochet3d-work-v8:'+key));}catch{}const part=key===current?state.parts[0]:data?.parts?.[0];const op=document.createElement('option');op.value=key;op.textContent=(key.startsWith('legacy-')?'舊作品 · ':'')+t15WorkLabel(key,data);select.append(op);}select.value=current;}
     function compactRound(raw){const m=parseRoundString(raw,'#000000');if(!m.ops.length)return raw;const tokens=m.ops.map(o=>o.sym.toLowerCase());if(tokens.every(t=>t===tokens[0]))return tokens[0]+" "+tokens.length;for(let size=1;size<=tokens.length/2;size++){if(tokens.length%size)continue;if(tokens.every((t,i)=>t===tokens[i%size])){const group=[];for(let i=0;i<size;){let j=i+1;while(j<size&&tokens[j]===tokens[i])j++;group.push(tokens[i]+(j-i>1?' '+(j-i):''));i=j;}return '('+group.join(', ')+')*'+tokens.length/size;}}return raw;}
-    function partLabel(p){const names={'Pear':'梨子主體','Stem':'果梗','Leaf':'葉子','Bee Body':'蜜蜂主體','Wing L':'左翅膀','Wing R':'右翅膀','Head':'兔頭','Ear L':'左耳','Ear R':'右耳','Stalk':'菇柄','Cap':'菇傘','Vase':'花瓶'};return p.userNamed?p.name:(names[p.name]||p.name);}
+    function partLabel(p){const names={'Body':'主體','Tail':'尾巴','Ear':'耳朵','Leg':'腳','Pear':'梨子主體','Stem':'果梗','Leaf':'葉子','Bee Body':'蜜蜂主體','Wing L':'左翅膀','Wing R':'右翅膀','Head':'兔頭','Ear L':'左耳','Ear R':'右耳','Stalk':'菇柄','Cap':'菇傘','Vase':'花瓶'};return p.userNamed?p.name:(names[p.name]||p.name);}
     if(window.__crochet)Object.assign(window.__crochet,{safeStore,validateSaved,validateParts});
 ﻿    let migrationFailed=false;
     function migrateV8(){
@@ -4026,7 +4038,7 @@ html,body{width:auto!important;min-width:0!important}
     function t13ImportWarnings(){return state.parts.flatMap(p=>p.rounds.map((_,i)=>({part:p.name,round:i+1,issues:t13ImportIssues(p,i)}))).filter(r=>r.issues.length);}
     function t13ConfirmImport(){if(!pasted.draft||pasted.error||pasted.dirty)return;recheckImport(pasted.draft);if(pasted.draft.issueCount&&!pasted.accept)return;const stamp=Date.now();
       const parts=pasted.draft.parts.map((p,i)=>({id:'import-'+stamp+'-'+i,name:p.name||'零件 '+(i+1),userNamed:true,color:YARN_PALETTE[i%YARN_PALETTE.length].hex,shapeType:'round',rounds:p.rows.map(r=>r.canonical),imported:{units:pasted.units,notes:pasted.draft.notes,rows:p.rows.map(r=>({raw:r.raw,canonical:r.canonical}))}}));
-      validateParts(parts);archiveWork();state.undoStack.push(JSON.stringify({parts:state.parts,checked:[...state.checkedRounds],importContext:{workId:state.workId,presetKey:state.presetKey,activePartId:state.activePartId,activeRoundIdx:state.activeRoundIdx,follow:{part:follow.part,round:follow.round,count:follow.count}}}));if(state.undoStack.length>30)state.undoStack.shift();follow.editBefore=null;follow.editIndex=null;state.parts=parts;state.workId='import-'+stamp;state.presetKey='custom';state.checkedRounds=new Set();state.activePartId=parts[0].id;state.activeRoundIdx=0;follow.part=parts[0].id;follow.round=0;follow.count=0;state.isPlaying=false;rebuildProject(true,true);saveProject();saveFollow();v8Go('prepare');
+      validateParts(parts);archiveWork();state.undoStack.push(JSON.stringify({...t15Snapshot(),importContext:{workId:state.workId,presetKey:state.presetKey,activePartId:state.activePartId,activeRoundIdx:state.activeRoundIdx,follow:{part:follow.part,round:follow.round,count:follow.count,counts:follow.counts,view:follow.view}}}));if(state.undoStack.length>30)state.undoStack.shift();follow.editBefore=null;follow.editIndex=null;state.parts=parts;state.redoStack=[];state.workId='import-'+stamp;state.presetKey='custom';state.checkedRounds=new Set();state.activePartId=parts[0].id;state.activeRoundIdx=0;follow.part=parts[0].id;follow.round=0;follow.count=0;follow.counts={};state.isPlaying=false;rebuildProject(true,true);saveProject();saveFollow();v8Go('prepare');
     }
     function t13Reparse(){const draft=JSON.parse(JSON.stringify(pasted.draft));if(draft.notes.length+draft.parts.reduce((n,p)=>n+p.name.length+p.rows.reduce((n,r)=>n+r.raw.length,0),0)>40000)throw Error('織圖總長上限 40000 字');let total=0;for(const part of draft.parts){let prev=0;part.rows=part.rows.map(old=>{const r=readImportRound(old.raw,prev,pasted.units);prev=r.produce;total+=r.produce;return {...r,label:old.label,line:old.line};});}if(total>12000)throw Error('全作品最多 12000 針');pasted.accept=false;pasted.draft=recheckImport(draft);pasted.dirty=false;}
     function t13RenderImport(){const review=v8.route==='import-check',{main,bottom}=v8Shell(review?'檢查每一圈。':'貼上文字織圖。','01');main.append(v8Text('p','文字織圖最準；照片請先用手機文字辨識複製文字。符號圖目前看不懂。別人的織圖只存在你的瀏覽器，請勿公開轉傳。','note'));
@@ -4122,7 +4134,11 @@ html,body{width:auto!important;min-width:0!important}
         return {ok:true,text,lessons,consume,produce};
       }catch{return fallback;}
     }
-    function v8WorkName(){if(!isCube()&&v8Shape()==='bunny')return '小兔（舊款）';return V8_NAMES[v8Shape()]||'自訂作品';}
+
+    function t15DeleteWork(id){if(Object.hasOwn(PRESETS,id))return;const key='crochet3d-work-v8:'+id,raw=safeStore.getItem(key);if(!raw)return;const data=JSON.parse(raw),name=t15WorkLabel(id,data);if(!confirm('刪除作品「'+name+'」及其全部進度？'))return;try{clearTimeout(saveTimer);localStorage.removeItem(safeStore.physical(key));localStorage.removeItem(key);const keep=raw=>{try{const snap=JSON.parse(raw);return ![snap.workId,snap.presetKey,snap.importContext?.workId,snap.importContext?.presetKey].includes(id);}catch{return false;}};state.undoStack=state.undoStack.filter(keep);state.redoStack=(state.redoStack||[]).filter(keep);if(id===(state.workId||state.presetKey)){state.parts=[];loadPreset('pear');saveFollow();}refreshWorkOptions();v8Render();showToast('已刪除作品「'+name+'」');}catch(e){showToast('刪除未完成：'+e.message);}}
+    function t15WorkLabel(id,data){if(id===(state.workId||state.presetKey))return v8WorkName();const parts=data?.parts||[];if(parts.some(p=>p.imported))return '貼上作品';if(parts.some(p=>p.patternSource))return '方塊兔';const ids=parts.map(p=>p.id);return data?.workName||(ids.includes('pear')?'梨子':ids.includes('wingL')?'蜜蜂':ids.includes('cap')?'蘑菇':ids.includes('earL')?'小兔（舊款）':ids.includes('vase')?'花瓶':'自訂草圖作品');}
+    function t15cFrame(){if(!renderer)return;rootGroup.updateMatrixWorld(true);const box=new THREE.Box3();state.compiledParts.forEach(cp=>cp.roundMeshes.filter(m=>m.visible).forEach(m=>box.expandByObject(m)));if(box.isEmpty())return;const size=box.getSize(new THREE.Vector3()),center=box.getCenter(new THREE.Vector3()),radius=size.length()/2;camCtrl.tTarget.copy(center);camCtrl.target.copy(center);const angle=Math.min(camera.fov*Math.PI/360,Math.atan(Math.tan(camera.fov*Math.PI/360)*camera.aspect));camCtrl.tRadius=Math.max(.8,radius/Math.sin(angle)*1.18);camCtrl.radius=camCtrl.tRadius;camCtrl.update();renderer.render(scene,camera);}
+    function v8WorkName(){if(state.workName)return state.workName;if(state.parts.some(p=>p.imported))return '貼上作品';if(!v8Shape())return '自訂草圖作品';if(!isCube()&&v8Shape()==='bunny')return '小兔（舊款）';return V8_NAMES[v8Shape()]||'自訂作品';}
     function v8Time(stitches,rate){const minutes=Math.max(5,Math.ceil(stitches/rate/5)*5),hours=Math.floor(minutes/60),rest=minutes%60;return (hours?hours+' 小時':'')+(rest?(hours?' ':'')+rest+' 分鐘':'');}
 
     function v8Image(step=state.totalSteps){
@@ -4138,24 +4154,24 @@ html,body{width:auto!important;min-width:0!important}
     function v8Metrics(){const box=new THREE.Box3().setFromObject(rootGroup),size=box.getSize(new THREE.Vector3()),spec=HOOK_SPECS[state.hookSize]||HOOK_SPECS['3.0'];let stitches=0,yarn=0;state.compiledParts.forEach(cp=>cp.nodes.forEach(n=>{stitches++;yarn+=n.yarn}));return {height:size.y*spec.cm*1.05,metres:yarn*spec.yarnM,grams:yarn*spec.yarnM*spec.gPerM,minutes:Math.max(5,Math.round(stitches/18)),stitches};}
     function v8PresetImages(){const old={parts:state.parts,activePartId:state.activePartId,checkedRounds:state.checkedRounds,presetKey:state.presetKey,workId:state.workId,visibleStep:state.visibleStep};v8.busy=true;for(const key of Object.keys(PRESETS)){state.parts=JSON.parse(JSON.stringify(PRESETS[key].parts));state.activePartId=state.parts[0].id;state.checkedRounds=new Set();rebuildProject(true,true);v8.thumbs[key]=v8Image();v8.heights[key]=new THREE.Box3().setFromObject(rootGroup).getSize(new THREE.Vector3()).y;}Object.assign(state,old);rebuildProject(true,true);v8.busy=false;}
     function v8Shape(){if(isCube())return 'bunny';const ids=state.parts.map(p=>p.id);return ids.includes('pear')?'pear':ids.includes('wingL')?'bee':ids.includes('cap')?'mushroom':ids.includes('earL')?'bunny':ids.includes('vase')?'vase':null;}
-    function v8New(){archiveWork();state.parts=JSON.parse(JSON.stringify(PRESETS[v8.shape].parts));state.workId='new-'+v8.shape+'-'+Date.now();state.presetKey=v8.shape;state.activePartId=state.parts[0].id;state.activeRoundIdx=0;state.checkedRounds=new Set();state.undoStack=[];state.hookSize=v8.hook;document.getElementById('hook-select').value=v8.hook;follow.part=state.parts[0].id;follow.round=0;follow.count=0;follow.editBefore=null;state.isPlaying=false;state.autoRotate=false;rebuildProject(true,true);saveFollow();v8Go('prepare');}
-    function v8Go(route){v8.route=route;document.body.classList.toggle('v8-advanced',route==='advanced');if(route!=='follow'&&follow.mode)setFollow(false);if(route==='follow')setFollow(true);v8Render();window.scrollTo(0,0);}
+    function v8New(){archiveWork();state.parts=JSON.parse(JSON.stringify(PRESETS[v8.shape].parts));state.workId='new-'+v8.shape+'-'+Date.now();state.presetKey=v8.shape;state.activePartId=state.parts[0].id;state.activeRoundIdx=0;state.checkedRounds=new Set();state.undoStack=[];state.hookSize=v8.hook;document.getElementById('hook-select').value=v8.hook;follow.part=state.parts[0].id;follow.round=0;follow.count=0;follow.counts={};follow.editBefore=null;state.isPlaying=false;state.autoRotate=false;rebuildProject(true,true);saveFollow();v8Go('prepare');}
+    function v8Go(route){if(v8.route==='advanced'){follow.view={part:state.activePartId,round:state.activeRoundIdx,step:state.visibleStep,scroll:document.getElementById('pattern-list-wrap').scrollTop};saveFollow();}if(route!=='advanced'){state.isPlaying=false;syncPlayButtons();}v8.route=route;document.body.classList.toggle('v8-advanced',route==='advanced');if(route!=='follow'&&follow.mode)setFollow(false);if(route==='follow')setFollow(true);v8Render();window.scrollTo(0,0);}
     function v8Button(label,fn,cls='secondary',id){const b=document.createElement('button');b.type='button';b.textContent=label;b.className=cls;if(id)b.id=id;b.onclick=fn;return b;}
     function v8Text(tag,text,cls=''){const el=document.createElement(tag);el.textContent=text;el.className=cls;return el;}
     function v8Photo(url,alt){const img=document.createElement('img');img.src=url;img.alt=alt;return img;}
-    function v8Shell(title,rail){const root=document.getElementById('v8-app');root.replaceChildren();const top=v8Text('nav','','top');top.append(v8Button(v8.route==='home'?'鉤一個':'‹ 返回',()=>v8Go(v8.route==='lesson'?v8.returnTo:'home'),'link','v8-back'),v8Button('進階',()=>v8Go('advanced'),'link','v8-advanced'));root.append(top);const main=v8Text('section','','v8-content');if(rail){const r=v8Text('div','','rail');r.append(v8Text('strong',rail),v8Text('span','選造型　／　準備　／　跟鉤'));main.append(r)}if(title)main.append(v8Text('h1',title));root.append(main);const bottom=v8Text('footer','','bottom');root.append(bottom);return {root,main,bottom};}
+    function v8Shell(title,rail){const root=document.getElementById('v8-app');root.dataset.route=v8.route;root.replaceChildren();const top=v8Text('nav','','top');top.append(v8Button(v8.route==='home'?'鉤一個':'‹ 返回',()=>v8Go(v8.route==='lesson'?v8.returnTo:v8.route==='import'?'select':'home'),'link','v8-back'),v8Button('進階',()=>v8Go('advanced'),'link','v8-advanced'));root.append(top);const main=v8Text('section','','v8-content');if(rail){const r=v8Text('div','','rail');r.append(v8Text('strong',rail),v8Text('span','選造型　／　準備　／　跟鉤'));main.append(r)}if(title)main.append(v8Text('h1',title));root.append(main);const bottom=v8Text('footer','','bottom');root.append(bottom);return {root,main,bottom};}
     function v8Learn(key){v8.returnTo=v8.route;v8.lesson=key;v8Go('lesson');}
     function v8Render(){if(!v8.ready)return;
       if(v8.route==='import'||v8.route==='import-check'){t13RenderImport();return;}if(v8.route==='follow'){v8RefreshFollow();return;}
-      const hasProgress=state.checkedRounds.size>0||follow.count>0;
-      if(v8.route==='home'){const {main,bottom}=v8Shell(hasProgress?'接著鉤，\n一次完成一圈。':'從一個外形，\n開始鉤。');main.querySelector('h1').style.whiteSpace='pre-line';main.append(v8Text('p',hasProgress?'從上次的位置繼續。':'選外形，準備材料，再一次鉤一圈。','muted'));const hero=v8Text('div','','hero'),label=v8Text('div');label.append(v8Text('div',hasProgress?'已完成圈數':'從這裡開始','label'),v8Text('div',hasProgress?String(state.checkedRounds.size).padStart(2,'0'):'01','big'),v8Text('div',hasProgress?'／'+state.totalSteps+' 圈':'選一個外形','label'));hero.append(label,v8Photo(v8Image(), '目前作品完整模型'));main.append(hero);main.append(v8Text('h2',(state.workId||state.presetKey||'').startsWith('legacy-')?'舊作品 · '+v8WorkName():v8WorkName()));main.append(v8Text('p','約略高度 '+v8Metrics().height.toFixed(1)+' 公分 · 尚未實體試鉤','muted'));
-        const works=v8Text('details'),summary=v8Text('summary','我的作品');works.append(summary);refreshWorkOptions();const select=document.getElementById('saved-works').cloneNode(true);select.id='v8-works';select.onchange=()=>{loadPreset(select.value);v8Render();};works.append(select);main.append(works);
-        bottom.append(v8Button(hasProgress?'繼續上次 →':'做一個新的 →',()=>hasProgress?v8Go('follow'):v8Go('select'),'primary','v8-main'));if(hasProgress)bottom.append(v8Button('＋ 做一個新的',()=>v8Go('select')));bottom.append(v8Button('學針法',()=>v8Learn('sc'),'link'));return;
+      const hasProgress=!!state.workId||state.checkedRounds.size>0||follow.count>0;
+      if(v8.route==='home'){const {main,bottom}=v8Shell(hasProgress?'接著鉤，\n一次完成一圈。':'從一個外形，\n開始鉤。');main.querySelector('h1').style.whiteSpace='pre-line';main.append(v8Text('p',hasProgress?'從上次的位置繼續。':'選外形，準備材料，再一次鉤一圈。','muted'));const hero=v8Text('div','','hero'),label=v8Text('div');label.append(v8Text('div',hasProgress?'已完成圈數':'從這裡開始','label'),v8Text('div',hasProgress?String(state.checkedRounds.size).padStart(2,'0'):'01','big'),v8Text('div',hasProgress?'／'+state.totalSteps+' 圈':'選一個外形','label'));const currentImage=v8Photo(v8Image(), '目前作品完整模型');const imageLink=v8Button('',()=>v8Go('follow'),'link');imageLink.append(currentImage);hero.append(label,imageLink);main.append(hero);main.append(v8Text('h2',(state.workId||state.presetKey||'').startsWith('legacy-')?'舊作品 · '+v8WorkName():v8WorkName()));main.querySelector('h2').onclick=()=>v8Go('follow');main.querySelector('h2').tabIndex=0;main.querySelector('h2').onkeydown=e=>{if(e.key==='Enter')v8Go('follow')};if(hasProgress)main.append(v8Text('p','目前 '+partLabel(state.parts.find(p=>p.id===follow.part)||state.parts[0])+' 第 '+(follow.round+1)+' 圈','muted'));main.append(v8Text('p','約略高度 '+v8Metrics().height.toFixed(1)+' 公分 · 尚未實體試鉤','muted'));
+        const works=v8Text('details'),summary=v8Text('summary','我的作品');works.append(summary);refreshWorkOptions();const select=document.getElementById('saved-works').cloneNode(true);select.id='v8-works';select.onchange=()=>{loadPreset(select.value);v8Render();};works.append(select);for(const option of select.options){if(Object.hasOwn(PRESETS,option.value))continue;const del=v8Button('刪除「'+option.textContent+'」',()=>t15DeleteWork(option.value));del.dataset.deleteWork=option.value;works.append(del);}main.append(works);
+        bottom.append(v8Button(hasProgress?'繼續跟鉤 →':'做一個新的 →',()=>hasProgress?v8Go('follow'):v8Go('select'),'primary','v8-main'));if(hasProgress)bottom.append(v8Button('＋ 做一個新的',()=>v8Go('select')));bottom.append(v8Button('學針法',()=>v8Learn('sc'),'link'));return;
       }
       if(v8.route==='select'){const {main,bottom}=v8Shell('先選一個外形。','01');main.append(v8Text('p','點選圖片，再選約略完成高度。','muted'));const grid=v8Text('div','','grid');for(const [key,name]of Object.entries(V8_NAMES)){const b=v8Button('',()=>{v8.shape=key;v8Render()},'tile'+(key===v8.shape?' selected':''));b.dataset.shape=key;b.setAttribute('aria-pressed',String(key===v8.shape));b.append(v8Photo(v8.thumbs[key],name+'模型'),document.createTextNode(name));if(key===v8.shape)b.append(v8Text('span','✓','tick'));grid.append(b)}const actions=v8Text('div','','sizes');actions.append(v8Button('自己畫',()=>{document.getElementById('btn-open-sketch').click()},'tile','v8-draw'));actions.append(v8Button('貼上織圖',()=>{pasted.error='';v8Go('import')},'tile','v8-paste'));main.append(grid,actions,v8Text('p','文字織圖最準；照片先用手機文字辨識。符號圖目前看不懂。別人的織圖僅存本機，請勿公開轉傳。','note'),v8Text('h2','約略完成高度'));const sizes=v8Text('div','','sizes');for(const hook of ['2.5','3.0','5.0']){const cm=v8.heights[v8.shape]*HOOK_SPECS[hook].cm*1.05;const b=v8Button('約 '+cm.toFixed(1)+' 公分',()=>{v8.hook=hook;v8Render()},hook===v8.hook?'selected':'');b.dataset.hook=hook;b.setAttribute('aria-pressed',String(hook===v8.hook));sizes.append(b)}main.append(sizes,v8Text('p','同一份織圖，靠線材與鉤針改變大小；目前建議 '+v8.hook+' mm，請配合線標與試片。線粗無法由模型確定。','note'));t13Credit(main,true);bottom.append(v8Button('下一步：準備材料 →',v8New,'primary','v8-main'));return;}
       if(v8.route==='prepare'){const {main,bottom}=v8Shell('準備好，再開始。','02'),m=v8Metrics();main.append(v8Text('p',v8WorkName()+' · 約 '+m.height.toFixed(1)+' 公分','muted'));const colors=new Set(state.compiledParts.flatMap(p=>p.nodes.map(n=>n.color)));const items=[['毛線',colors.size+' 色；約 '+m.metres.toFixed(1)+' m／'+m.grams.toFixed(0)+' g。線粗依線標搭配鉤針。'],['鉤針',state.hookSize+' mm；以線標與試片為準。'],['填充棉',v8Shape()==='vase'?'花瓶不預設填棉；非盛水容器。':'主體少量分次填入；重量待試鉤。'],['記號圈與縫針','準備記號圈、縫針與剪刀；配件需縫合。']];items.forEach(([name,desc],i)=>{const row=v8Text('div','','material'),body=v8Text('div');body.append(v8Text('b',name),v8Text('p',desc));row.append(v8Text('span','0'+(i+1)),body);main.append(row)});t13ImportedInfo(main);t13Credit(main);if(isCube())main.append(v8Text('p',CUBE_ASSEMBLY,'note'));if(v8Shape()==='bee')main.append(v8Text('p',BEE_FACE,'note'));const time=v8Text('div','','time');time.append(v8Text('strong','新手約 '+v8Time(m.stitches,5)+'\n熟手約 '+v8Time(m.stitches,18)),v8Text('p','估算假設：新手每分鐘 5 針、熟手每分鐘 18 針，向上取至 5 分鐘；不含組裝，未實測。','muted'));main.append(time);bottom.append(v8Button('材料備齊，開始跟鉤 →',()=>v8Go('follow'),'primary','v8-main'));return;}
       if(v8.route==='lesson'){const lesson=V8_LESSONS[v8.lesson],{main,bottom}=v8Shell(lesson.name+'，分 4 步。');const tabs=v8Text('div','','lesson-tabs');for(const [key,l]of Object.entries(V8_LESSONS))tabs.append(v8Button(l.name,()=>{v8.lesson=key;v8Render()},key===v8.lesson?'selected':''));const menu=v8Text('details');menu.append(v8Text('summary','更換針法'),tabs);main.append(menu);const list=v8Text('ol','','steps');lesson.steps.forEach((text,i)=>{const li=v8Text('li');li.append(v8Text('b','0'+(i+1)),v8Text('span',text));list.append(li)});main.append(list);const video=v8Text('div','','video');const verified=V8_VIDEOS[v8.lesson];if(verified){const a=v8Text('a','教學影片：'+verified.channel+' ↗','link');a.href=verified.url;a.target='_blank';a.rel='noopener noreferrer';video.append(a,v8Text('p',verified.note,'muted'));}main.append(video);if(lesson.source){const source=v8Text('a','文字核對來源 ↗','link');source.href=lesson.source;source.target='_blank';source.rel='noopener noreferrer';video.append(source);}if(!video.childElementCount)video.remove();bottom.append(v8Button(v8.returnTo==='follow'?'回到第 '+(follow.round+1)+' 圈 →':'回到首頁 →',()=>v8Go(v8.returnTo),'primary','v8-main'));return;}
-      if(v8.route==='advanced'){v8Shell('');document.getElementById('v8-app').querySelector('.v8-content').remove();document.getElementById('v8-app').querySelector('.bottom').remove();const top=document.getElementById('v8-app').querySelector('.top');top.lastChild.remove();top.append(v8Button('設定／匯出',()=>document.getElementById('btn-open-settings').click(),'link'),v8Button('自己畫／照片',()=>document.getElementById('btn-open-sketch').click(),'link'));resizeViewport();state.visibleStep=state.totalSteps;applyGrowthVisibility();camCtrl.autoFrame();camCtrl.radius=camCtrl.tRadius;camCtrl.target.copy(camCtrl.tTarget);camCtrl.update();renderer.render(scene,camera);return;}
+      if(v8.route==='advanced'){v8Shell('');document.getElementById('v8-app').querySelector('.v8-content').remove();document.getElementById('v8-app').querySelector('.bottom').remove();const top=document.getElementById('v8-app').querySelector('.top');top.lastChild.remove();top.append(v8Button('設定／匯出',()=>document.getElementById('btn-open-settings').click(),'link'),v8Button('自己畫／照片',()=>document.getElementById('btn-open-sketch').click(),'link'));resizeViewport();const view=follow.view;const cp=state.compiledParts.find(cp=>cp.part.id===(view?.part||follow.part||state.activePartId))||state.compiledParts[0];state.activePartId=cp.part.id;state.activeRoundIdx=Math.min(view?.round??(follow.part===cp.part.id?follow.round:0),cp.part.rounds.length-1);state.visibleStep=view?.step??(cp.stepOffset+state.activeRoundIdx+1);applyGrowthVisibility();renderPartTabs();renderPatternList();document.getElementById('pattern-list-wrap').scrollTop=view?.scroll||0;camCtrl.autoFrame();camCtrl.radius=camCtrl.tRadius;camCtrl.target.copy(camCtrl.tTarget);camCtrl.update();renderer.render(scene,camera);return;}
     }
     function v8RefreshFollow(){if(!v8.ready||v8.busy)return;const p=state.parts.find(p=>p.id===follow.part)||state.parts[0],i=follow.round,m=parseRoundString(p.rounds[i],p.color),all=state.parts.every(p=>p.rounds.every((_,i)=>state.checkedRounds.has(p.id+':'+i)));const {main,bottom}=v8Shell(all?'接著，組裝作品。':'','03');main.append(v8Text('p','現在鉤 '+partLabel(p)+' · 第 '+(state.parts.indexOf(p)+1)+'／'+state.parts.length+' 個零件','muted'));
       if(p.imported){const problems=t13ImportIssues(p,i);if(problems.length)main.append(v8Text('p','本圈需核對：'+problems.join('；'),'import-error'));main.append(v8Text('p','零件位置請看原織圖。','note'));}if(isCube()||v8Shape()==='bee')main.append(v8Text('p',isCube()?'3D 為示意；眼鼻位置與組裝見材料頁。':BEE_FACE,'note'));if(all){t13ImportedInfo(main);t13Credit(main);if(isCube()||v8Shape()==='bee')main.append(v8Text('p',isCube()?CUBE_ASSEMBLY:BEE_FACE,'note'));main.append(v8Text('p','一般做法 · 尚待實體試鉤確認','note'));const list=v8Text('ol','','steps');const key=v8Shape(),extra={pear:'主體收口前填棉；末圈尾線收緊，葉片壓扁不填棉。',bee:'兩片翅膀壓扁不填棉，主體收口前填棉；依記號圈核對黃黑換色。',mushroom:'傘由中央下側向外增加，再向頂端收小；柄頂與傘起針中央對齊。',bunny:'兩耳直立，先比對正面左右位置再固定；螺旋圈的高度差需手動對齊。',vase:'瓶口保持開放，底部起針環收緊；不預設填棉，非盛水容器。'};const steps=[isCube()?CUBE_ASSEMBLY:extra[key]||'先依零件表核對位置與方向。',...state.parts.filter(p=>p.attach).map(p=>partLabel(p)+'：'+assemblyText(p)),'跨鄰近數針縫牢配件，最後固定與藏線；縫合範圍、填棉量待試鉤。'];steps.forEach((s,i)=>{const li=v8Text('li');li.append(v8Text('b',String(i+1).padStart(2,'0')),v8Text('span',s));list.append(li)});main.append(list,v8Button('看縫合與收尾',()=>v8Learn('sew'),'link'));bottom.append(v8Button('回到我的作品 →',()=>v8Go('home'),'primary','v8-main'));return;}
@@ -4164,17 +4180,18 @@ html,body{width:auto!important;min-width:0!important}
       main.append(v8Text('p','標準寫法：'+p.rounds[i],'standard muted'));
       const actions=v8Text('div','','stitch-actions');plain.lessons.forEach(lesson=>actions.append(v8Button(V8_LESSONS[lesson].name+' · 看做法 ↗',()=>v8Learn(lesson),'action')));main.append(actions);
       const counter=v8Text('div','','counter');counter.append(v8Button('−',()=>document.getElementById('follow-minus').click(),'', 'v8-minus'),v8Text('strong',follow.count+'／'+m.produce+' 針'),v8Button('＋',()=>document.getElementById('follow-plus').click(),'', 'v8-plus'));main.append(counter);
-      const tools=v8Text('div','','tools'),label=v8Text('label'),check=document.createElement('input');check.type='checkbox';check.checked=follow.wantLock;check.onchange=()=>{const old=document.getElementById('follow-wake');old.checked=check.checked;old.dispatchEvent(new Event('change'));setTimeout(()=>{note.textContent=document.getElementById('follow-wake-note').textContent},100)};label.append(check,document.createTextNode('螢幕常亮'));tools.append(label,v8Button('上一圈',()=>document.getElementById('follow-back').click(),'link'));main.append(tools);const note=v8Text('p',document.getElementById('follow-wake-note').textContent,'muted');main.append(note);
+      const tools=v8Text('div','','tools'),label=v8Text('label'),check=document.createElement('input');check.type='checkbox';check.checked=follow.wantLock;check.onchange=()=>{const old=document.getElementById('follow-wake');old.checked=check.checked;old.dispatchEvent(new Event('change'));setTimeout(()=>{note.textContent=document.getElementById('follow-wake-note').textContent},100)};label.append(check,document.createTextNode('螢幕常亮'));const back=v8Button('上一圈',()=>document.getElementById('follow-back').click(),'link');back.disabled=i===0;tools.append(label,back);main.append(tools);const note=v8Text('p',document.getElementById('follow-wake-note').textContent,'muted');main.append(note);
       bottom.append(v8Button('這圈完成 →',()=>document.getElementById('follow-next').click(),'primary','v8-main'));}
     function initV8(){
       state.autoRotate=false;state.isPlaying=false;scene.children.filter(o=>o.isMesh||o===gridHelper).forEach(o=>o.visible=false);
       gridHelper.clear();gridHelper.add(new THREE.GridHelper(30,30,0xA8B8CA,0xE5EEF8));const app=document.createElement('main');app.id='v8-app';document.body.prepend(app);v8PresetImages();v8.ready=true;setFollow(false);v8Go('home');
-      const imageButton=v8Button('匯出模型圖片 PNG',()=>{renderer.render(scene,camera);const a=document.createElement('a');a.download='crochet3d-v8.png';a.href=renderer.domElement.toDataURL('image/png');a.click()},'g-btn');document.getElementById('btn-export-obj').parentElement.append(imageButton);
-      if(window.__crochet)Object.assign(window.__crochet,{v8,v8Go,v8New,v8Image,migrateV8,v8Metrics,followJump,camCtrl,v8PlainRound,v8WorkName,v8Time,pasted,parseImport,readImportRound,t13ConfirmImport,t13Reparse,t13ImportIssues,isCube,t13FaceVisibility,CUBE_CREDIT,CUBE_ASSEMBLY,BEE_FACE});
+      const imageButton=v8Button('匯出模型圖片 PNG',()=>{renderer.render(scene,camera);const a=document.createElement('a');a.download='crochet3d-v8.png';a.href=renderer.domElement.toDataURL('image/png');a.click();showToast('已匯出 '+a.download)},'g-btn');document.getElementById('btn-export-obj').parentElement.append(imageButton);
+      if(window.__crochet)Object.assign(window.__crochet,{t15DeleteWork,archiveWork,saveFollow,togglePlayback,applyGrowthVisibility,v8,v8Go,v8New,v8Image,migrateV8,v8Metrics,followJump,camCtrl,v8PlainRound,v8WorkName,v8Time,pasted,parseImport,readImportRound,t13ConfirmImport,t13Reparse,t13ImportIssues,isCube,t13FaceVisibility,CUBE_CREDIT,CUBE_ASSEMBLY,BEE_FACE});
     }
 
     // Boot
-    migrateV8();
+    migrateV8(); // The existing completion marker prevents repeat migration.
+    if(window.visualViewport){const adjust=()=>document.documentElement.style.setProperty('--keyboard-gap',Math.max(0,innerHeight-visualViewport.height-visualViewport.offsetTop)+'px');visualViewport.addEventListener('resize',adjust);visualViewport.addEventListener('scroll',adjust);adjust();}
     initThree();
     initSketchStudio();
     bindEvents();
